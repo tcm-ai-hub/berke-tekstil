@@ -34,5 +34,5 @@ products:
   - { key: home,   img: fason/ev-tekstili.jpg }
   - { key: baby,   img: fason/bebek.jpg }
   - { key: hoodie, img: fason/hoodie.jpg }
-  - { key: bags,   img: "" }
+  - { key: bags,   img: fason/canta-kalemlik.jpg }
   - { key: hotel,  img: fason/otel-banyo.jpg }
