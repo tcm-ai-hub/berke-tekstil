@@ -23,15 +23,11 @@ form_endpoint: ""
 # Dosya yoksa "fallback" kullanılır; o da yoksa sahne marka renginde yazı paneliyle gösterilir (boş/bozuk alan olmaz).
 # Aynı görseli iki sahnede kullanmayın.
 journey_film: story/journey.mp4
-journey_cuts: [0, 1.29, 2.667, 4, 5.292, 6.625, 8, 10]
+journey_cuts: [0, 1.29, 2.583, 4.583]
 journey:
-  - { file: story/s01, fallback: "" }
-  - { file: story/s02, fallback: "" }
-  - { file: story/s03, fallback: "" }
-  - { file: story/s04, fallback: "" }
-  - { file: story/s05, fallback: "" }
-  - { file: story/s06, fallback: "" }
-  - { file: story/s07, fallback: "" }
+  - { file: story/f01, fallback: "" }
+  - { file: story/f02, fallback: "" }
+  - { file: story/f03, fallback: "" }
 
 # Ürün grupları: sıralama burada. img boşsa doku yer tutucusu görünür.
 products:

@@ -1,6 +1,6 @@
 lang: tr
 meta:
-  home_title: Berke Tekstil · Private label tekstil üretimi, Denizli
+  home_title: Berke Tekstil · Fason ve private label tekstil üretimi, Denizli
   home_desc: 'Denizli’de private label ve fason tekstil üretimi: ev tekstili, bebek giyim, hoodie ve sweatshirt, çanta ve kalemlik, otel ve banyo. Fikirden numuneye, kumaştan bitmiş ürüne.'
 ui:
   skip: İçeriğe geç
@@ -47,7 +47,7 @@ hero:
     sewing: Dikim ve nakış
     product: Ürün
     packing: Paket
-  eyebrow: PRIVATE LABEL TEXTILE MANUFACTURING · DENİZLİ, TÜRKİYE
+  eyebrow: FASON VE PRIVATE LABEL TEKSTİL ÜRETİMİ · DENİZLİ
   cta_collections: Koleksiyonları keşfet
   cta_talk: Projenizi konuşalım
   pause: Videoyu durdur
@@ -506,9 +506,9 @@ film:
   - - Ürün
     - Markanızın etiketiyle.
 lux:
-  statement: Pamuktan markanıza.
-  tagline: Doğal. Özenli. Zarif.
-  intro: Berke Tekstil, Denizli’de markalar için tekstil üretir. Lifi, ipliği ve kumaşı seçer; numuneyi çıkarır, onayınızla üretir ve markanızın etiketiyle teslim ederiz.
+  statement: Markanız için fason üretim.
+  tagline: Tasarım sizden, üretim bizden.
+  intro: Berke Tekstil, Denizli’de markalar için fason ve private label tekstil üretimi yapar. Kumaşı birlikte seçer; numuneyi çıkarır, kesim, dikim, nakış ve paketlemeyi üstlenir, markanızın etiketiyle teslim ederiz.
   facts_h: Denizli’de, 1995’ten beri.
   facts:
   - - '1995'
@@ -517,21 +517,18 @@ lux:
     - Berke Tekstil
   - - '5'
     - Ürün grubu, tek üretim ortağı
-  fibres_h: Lif ve doku
+  fibres_h: Kumaş ve uygulama
   fibres_p: Her ürün doğru kumaşla başlar. Koleksiyonunuz için kumaşı birlikte seçer, numuneyle onaylarız.
   fibres:
-  - - Pamuk lifi
-    - Yumuşak, nefes alan, cilt dostu.
-    - fiber.jpg
   - - Müslin
     - Hafif, katmanlı, bebek tekstilinin vazgeçilmezi.
     - gauze.jpg
   - - Havlu
     - Emici ilmekler, nakışa hazır yüzey.
     - towel.jpg
-  - - İplik
-    - Kumaşın tutumu ipliğin inceliğinde saklıdır.
-    - yarn.jpg
+  - - Nakış
+    - Logo, monogram ve bordür kendi atölyemizde.
+    - monogram.jpg
   proof_e: Atölye
   proof_h: İmzanız, iplikle.
   proof_p: Logo, monogram ve bordür kendi atölyemizde işlenir. Her parça onaylı numunenin standardında; kumaşı kalıba göre planlar, boşlukları değerlendiririz.
@@ -581,26 +578,32 @@ scroll:
   Pamuktan markanıza.'
 journey:
   scenes:
-  - label: Pamuk
-    text: Her şey bir pamuk lifiyle başlar.
-  - label: Hasat
-    text: 'Özenle yetişir.
+  - label: Fason üretim
+    text: 'Tasarım sizden,
 
-      Sabırla toplanır.'
-  - label: Lif
-    text: 'Lif temizlenir,
-
-      ipliğe hazırlanır.'
-  - label: İplik
-    text: Lif, ipliğe dönüşür.
-  - label: Kumaş
-    text: İplik, kumaşa dönüşür.
-  - label: Üretim
-    text: 'Kumaş, markanız için
+      üretim bizden.'
+  - label: Kesim ve dikim
+    text: 'Kumaşınız, markanız için
 
       şekillenir.'
-  - label: Ürün
-    text: Pamuktan markanıza.
-  final: Pamuktan markanıza.
+  - label: Teslim
+    text: 'Markanızın etiketiyle,
+
+      numuneden seriye.'
+  final: Markanız için fason üretim.
   cta: Projenizi konuşalım
   scroll: Kaydırın
+services:
+  eyebrow: Fason üretim
+  h: İhtiyacınıza göre üretim.
+  note: İplik ya da kumaş üretmiyoruz. Uzmanlığımız kumaştan sonrası; tasarımınızı numuneden seri üretime taşırız.
+  items:
+  - - Numune ve Ar-Ge
+    - Ar-Ge dosyanızdan, çiziminizden ya da örnek ürününüzden numune çıkarır, onayınıza sunarız.
+  - - Kesim ve dikim
+    - Kumaşı kalıba göre planlar, her parçayı onaylı numunenin standardında üretiriz.
+  - - Nakış, baskı ve etiket
+    - Logo, monogram ve bordür kendi atölyemizde işlenir; baskı ve dokuma etiket uygulanır.
+  - - Paket ve sevkiyat
+    - Markanıza özel etiket ve ambalajla paketler, anlaşmalı kargo ile sevk ederiz.
+  steps_h: Numuneden sevkiyata

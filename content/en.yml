@@ -1,6 +1,6 @@
 lang: en
 meta:
-  home_title: Berke Tekstil · Private label textile manufacturing, Türkiye
+  home_title: Berke Tekstil · Contract & private label textile manufacturing, Türkiye
   home_desc: 'Private label and contract textile manufacturing in Denizli, Türkiye: home textiles, babywear, hoodies and sweatshirts, bags and pencil cases, hotel and bath. From idea to sample, from fabric to finished product.'
 ui:
   skip: Skip to content
@@ -47,7 +47,7 @@ hero:
     sewing: Sewing & embroidery
     product: Product
     packing: Packing
-  eyebrow: PRIVATE LABEL TEXTILE MANUFACTURING · DENİZLİ, TÜRKİYE
+  eyebrow: CONTRACT & PRIVATE LABEL TEXTILE MANUFACTURING · DENİZLİ
   cta_collections: Explore collections
   cta_talk: Let’s talk about your project
   pause: Pause video
@@ -506,9 +506,9 @@ film:
   - - Product
     - Under your label.
 lux:
-  statement: From cotton to your brand.
-  tagline: Natural. Careful. Refined.
-  intro: Berke Tekstil makes textiles for brands in Denizli, Türkiye. We choose the fibre, yarn and fabric, make the sample, produce on your approval and deliver under your label.
+  statement: Contract manufacturing for your brand.
+  tagline: Your design, our production.
+  intro: Berke Tekstil is a contract and private label textile manufacturer in Denizli, Türkiye. We choose the fabric with you, make the sample, take on cutting, sewing, embroidery and packing, and deliver under your label.
   facts_h: In Denizli, since 1995.
   facts:
   - - '1995'
@@ -517,21 +517,18 @@ lux:
     - Berke Tekstil
   - - '5'
     - Product groups, one partner
-  fibres_h: Fibre and texture
+  fibres_h: Fabric and finishing
   fibres_p: Every product starts with the right fabric. We choose it together for your collection and approve it with a sample.
   fibres:
-  - - Cotton fibre
-    - Soft, breathable, kind to skin.
-    - fiber.jpg
   - - Muslin
     - Light and layered, a babywear essential.
     - gauze.jpg
   - - Terry
     - Absorbent loops, a surface ready for embroidery.
     - towel.jpg
-  - - Yarn
-    - A fabric’s hand lies in the fineness of its yarn.
-    - yarn.jpg
+  - - Embroidery
+    - Logos, monograms and borders in our own atelier.
+    - monogram.jpg
   proof_e: Atelier
   proof_h: Your signature, in thread.
   proof_p: Logos, monograms and borders are stitched in our own atelier. Every piece meets the approved sample; we plan fabric to the pattern and put the gaps to use.
@@ -581,26 +578,32 @@ scroll:
   From cotton to your brand.'
 journey:
   scenes:
-  - label: Cotton
-    text: It all starts with a cotton fibre.
-  - label: Harvest
-    text: 'Grown with care.
+  - label: Contract manufacturing
+    text: 'Your design,
 
-      Harvested with patience.'
-  - label: Fibre
-    text: 'Fibre is cleaned
-
-      and prepared for spinning.'
-  - label: Yarn
-    text: Fibre becomes yarn.
-  - label: Fabric
-    text: Yarn becomes fabric.
-  - label: Production
-    text: 'Fabric takes shape
+      our production.'
+  - label: Cutting & sewing
+    text: 'Your fabric takes shape
 
       for your brand.'
-  - label: Product
-    text: From cotton to your brand.
-  final: From cotton to your brand.
+  - label: Delivery
+    text: 'Under your label,
+
+      from sample to series.'
+  final: Contract manufacturing for your brand.
   cta: Let’s talk about your project
   scroll: Scroll
+services:
+  eyebrow: Contract manufacturing
+  h: Production built around your needs.
+  note: We don’t spin yarn or weave fabric. Our expertise starts where the fabric ends; we take your design from sample to series production.
+  items:
+  - - Sample & R&D
+    - We make a sample from your R&D file, sketch or sample product and send it for your approval.
+  - - Cutting & sewing
+    - We plan fabric to the pattern and make every piece to the standard of the approved sample.
+  - - Embroidery, print & labels
+    - Logos, monograms and borders are stitched in our own atelier; prints and woven labels applied.
+  - - Packing & shipment
+    - Packed with your own labels and packaging, shipped with partner carriers.
+  steps_h: From sample to shipment

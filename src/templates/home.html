@@ -40,6 +40,14 @@
 </div>
 </section>
 
+{% set V = L.services %}
+<section class="svc" id="services" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="svc-head"><div><p class="eyebrow">{{ V.eyebrow }}</p><h2 class="h2 serif" id="svc-h">{{ V.h }}</h2></div><p class="svc-note">{{ V.note }}</p></div>
+<ol class="svc-grid">{% for t, d in V['items'] %}<li><span class="svc-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ol>
+<div class="svc-steps"><p class="svc-steps-h">{{ V.steps_h }}</p><ol>{% for s, o in L.quality.steps %}<li><b>{{ '%02d' % loop.index }}</b>{{ s }}</li>{% endfor %}</ol></div>
+</div>
+</section>
 <section class="sec" id="about">
 <div class="wrap">
 <div class="lx-head"><h2 class="h2 serif">{{ X.fibres_h }}</h2><p class="lead">{{ X.fibres_p }}</p></div>
