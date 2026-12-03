@@ -268,7 +268,7 @@ products:
     title: Babywear Manufacturer in Türkiye · Private Label · Berke Tekstil
     desc: 'Private label babywear manufacturing in Türkiye: muslin swaddles, bodysuits, sleepsuits and accessories with your own labels and packaging.'
     lead: Collection manufacturing for babywear brands. For products worn next to the skin we choose fabric and trims with you, and deliver with clean seams and your own labels.
-    hero_img: baby-muslin-hero.jpg
+    hero_img: fason/bebek.jpg
     tiles:
     - - Muslin swaddles & blankets
       - Swaddles, multi-use cloths and light blankets.
@@ -383,7 +383,7 @@ products:
     title: Hotel Textiles & Logo Towel Manufacturer · Berke Tekstil
     desc: Logo towels, bathrobes and bed linen for hotels; embroidery in our own atelier, sample and bulk production.
     lead: Towels, bathrobes and bed linen for hotels and hospitality brands. We embroider your hotel's logo in our own atelier and move to bulk on sample approval.
-    hero_img: monogram.jpg
+    hero_img: fason/otel-banyo.jpg
     tiles:
     - - Towel sets
       - Hand, face, bath and pool towels.
@@ -619,6 +619,7 @@ brand:
   - MARKANIZ
   - IHRE MARKE
   label_sub: Made in Türkiye
+  img_alt: A blank burgundy woven label being sewn onto a grey hoodie collar
   cta: Request a sample
   cta2: See our services
 process:

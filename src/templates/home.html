@@ -5,20 +5,14 @@
 {% block main %}
 {% set B = L.brand %}
 <section id="top" class="bh">
-<div class="wrap bh-in">
+<div class="bh-in">
 <div class="bh-copy">
 <p class="eyebrow">{{ B.eyebrow }}</p>
 <h1 class="bh-h">{% for l in B.h %}<span>{{ l }}</span>{% endfor %}</h1>
 <p class="bh-lead">{{ B.lead }}</p>
 <div class="actions"><a href="#rfq" class="btn btn-red">{{ B.cta }}</a><a href="#services" class="u">{{ B.cta2 }}</a></div>
 </div>
-<div class="bh-art" aria-hidden="true">
-<svg class="bh-seam" viewBox="0 0 600 600" preserveAspectRatio="none"><path d="M-20 470 C 140 420, 220 330, 300 300 S 520 170, 640 120"/></svg>
-<div class="wl" data-label="{{ B.label|join('|') }}">
-<span class="wl-t">{{ B.label[0] }}</span>
-<span class="wl-s">{{ B.label_sub }}</span>
-</div>
-</div>
+<figure class="bh-img"><img src="/assets/media/fason/atolye-etiket.jpg" alt="{{ B.img_alt }}" fetchpriority="high"></figure>
 </div>
 </section>
 
@@ -44,19 +38,15 @@
 </div>
 </section>
 
-<section class="lx-split">
-<video data-loop src="/assets/media/stitch.mp4" poster="/assets/media/stitch-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
-<div class="lx-split-c"><p class="eyebrow">{{ X.proof_e }}</p><h2 class="h2 serif">{{ X.proof_h }}</h2><p class="lead">{{ X.proof_p }}</p></div>
-</section>
 
-<section class="sec" id="products">
+<section class="coll" id="products">
 <div class="wrap">
-<div class="lx-head"><p class="eyebrow">{{ X.coll_e }}</p><h2 class="h2 serif">{{ X.coll_h }}</h2></div>
-<div class="offers">
+<div class="coll-head"><p class="eyebrow">{{ X.coll_e }}</p><h2 class="h2 serif">{{ X.coll_h }}</h2></div>
+<div class="coll-grid">
 {% for p in S.products %}{% set P = L.products[p.key] %}
-<a href="{{ purl(lang, p.key) }}" class="offer">
-{% if p.img %}<img src="/assets/media/{{ p.img }}" alt="{{ P.name }}" loading="lazy">{% else %}<span class="type-tile"><span class="serif">{{ P.name }}</span></span>{% endif %}
-<b class="serif">{{ P.name }}</b><span>{{ P.short }}</span>
+<a href="{{ purl(lang, p.key) }}" class="ci ci-{{ p.key }}{% if not p.img %} ci-text{% endif %}">
+{% if p.img %}<span class="ci-img"><img src="/assets/media/{{ p.img }}" alt="{{ P.name }}" loading="lazy"></span>{% endif %}
+<span class="ci-cap"><span class="ci-n">{{ '%02d' % loop.index }}</span><b>{{ P.name }}</b><span class="ci-d">{{ P.short }}</span><span class="ci-go" aria-hidden="true">→</span></span>
 </a>
 {% endfor %}
 </div>

@@ -31,8 +31,8 @@ journey:
 
 # Ürün grupları: sıralama burada. img boşsa doku yer tutucusu görünür.
 products:
-  - { key: home,   img: towel.jpg }
-  - { key: baby,   img: baby-muslin-card.jpg }
-  - { key: hoodie, img: "" }
+  - { key: home,   img: fason/ev-tekstili.jpg }
+  - { key: baby,   img: fason/bebek.jpg }
+  - { key: hoodie, img: fason/hoodie.jpg }
   - { key: bags,   img: "" }
-  - { key: hotel,  img: monogram.jpg }
+  - { key: hotel,  img: fason/otel-banyo.jpg }

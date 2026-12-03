@@ -268,7 +268,7 @@ products:
     title: Bebek Giyim Üreticisi · Private Label · Berke Tekstil
     desc: 'Türkiye''de private label bebek giyim üretimi: müslin örtü, body, tulum ve aksesuarda markaya özel etiket ve ambalaj.'
     lead: Bebek giyim markaları için koleksiyon üretimi. Cilde temas eden ürünlerde kumaş ve aksesuarı sizinle birlikte seçer, temiz dikiş ve markanıza özel etiketle teslim ederiz.
-    hero_img: baby-muslin-hero.jpg
+    hero_img: fason/bebek.jpg
     tiles:
     - - Müslin örtü ve battaniye
       - Kundak, çok amaçlı örtü ve hafif battaniye.
@@ -383,7 +383,7 @@ products:
     title: Otel Tekstili ve Logolu Havlu Üretimi · Berke Tekstil
     desc: Oteller için logolu havlu, bornoz ve yatak tekstili üretimi; kendi atölyemizde nakış, numune ve seri üretim.
     lead: Oteller ve konaklama markaları için havlu, bornoz ve yatak tekstili. Otel logonuzu kendi atölyemizde işliyor, numune onayıyla seri üretime geçiyoruz.
-    hero_img: monogram.jpg
+    hero_img: fason/otel-banyo.jpg
     tiles:
     - - Havlu seti
       - El, yüz, banyo ve havuz havlusu.
@@ -619,6 +619,7 @@ brand:
   - YOUR BRAND
   - IHRE MARKE
   label_sub: Made in Türkiye
+  img_alt: Gri bir kapüşonlunun yakasına boş vişne dokuma etiket dikiliyor
   cta: Numune iste
   cta2: Hizmetleri görün
 process:
