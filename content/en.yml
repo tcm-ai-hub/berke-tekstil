@@ -607,3 +607,26 @@ services:
   - - Packing & shipment
     - Packed with your own labels and packaging, shipped with partner carriers.
   steps_h: From sample to shipment
+
+brand:
+  eyebrow: Contract & private label textile manufacturing · Denizli
+  h:
+  - Your brand.
+  - Our production.
+  lead: Berke Tekstil is a contract and private label textile manufacturer in Denizli, Türkiye. We take on production from sample to shipment; only your brand appears on the product.
+  label:
+  - YOUR BRAND
+  - MARKANIZ
+  - IHRE MARKE
+  label_sub: Made in Türkiye
+  cta: Request a sample
+  cta2: See our services
+process:
+  eyebrow: Process
+  h: From sample to shipment, every step in view.
+  lead: Sample approval, production progress, inspection results and shipping status are reported to you regularly.
+  you_get: You receive
+own:
+  eyebrow: Our own brand
+  h: Fronte Home
+  p: While manufacturing for brands, we also grow our own home textile brand, Fronte Home. That’s why we know what makes a product sell.

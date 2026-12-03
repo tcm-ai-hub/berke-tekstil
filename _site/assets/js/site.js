@@ -72,6 +72,23 @@
     }
   }
 
+
+  // woven label: rotate brand placeholder text
+  var wl = $(".wl");
+  if (wl && !reduce) {
+    var words = (wl.dataset.label || "").split("|"), wi = 0, wt = $(".wl-t", wl);
+    if (words.length > 1) setInterval(function () {
+      wt.classList.add("out");
+      setTimeout(function () { wi = (wi + 1) % words.length; wt.textContent = words[wi]; wt.classList.remove("out"); }, 450);
+    }, 2600);
+  }
+  // reveal process steps
+  var rvs = $$(".rv");
+  if (rvs.length) {
+    if (reduce || !("IntersectionObserver" in window)) rvs.forEach(function (e) { e.classList.add("in"); });
+    else { var rio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); } }); }, { rootMargin: "0px 0px -15% 0px" }); rvs.forEach(function (e) { rio.observe(e); }); }
+  }
+
   // opening film: auto-advancing scenes cotton → product
   var fm = $("[data-film]");
   if (fm) {

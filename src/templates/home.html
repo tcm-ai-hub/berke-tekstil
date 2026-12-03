@@ -3,34 +3,23 @@
 {% set F = L.film %}{% set X = L.lux %}
 {% block bodyclass %}home{% endblock %}
 {% block main %}
-<section class="journey" data-journey data-cuts="{{ S.journey_cuts|join(',') }}" aria-label="{{ L.journey.final }}">
-<div class="jy-stage">
-{% set N = S.journey|length %}
-<video class="jy-film" data-src="/assets/media/{{ S.journey_film }}" poster="/assets/media/{{ S.journey[0].file }}.jpg" muted playsinline preload="none" aria-hidden="true"></video>
-{% for j in S.journey %}{% set sc = L.journey.scenes[loop.index0] %}{% set m = media(j.file) %}
-<div class="jy-scene{% if loop.first %} on{% endif %}" data-i="{{ loop.index0 }}">
-<div class="jy-media">{% if m %}<img src="/assets/media/{{ m.src }}" alt="" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>{% endif %}</div>
-<div class="jy-copy">
-<p class="jy-n">{{ '%02d' % loop.index }} — {{ sc.label }}</p>
-<p class="jy-t">{{ sc.text|replace('\n','<br>')|safe }}</p>
-{% if loop.last %}<a href="#rfq" class="btn btn-paper jy-cta">{{ L.journey.cta }}</a>{% endif %}
+{% set B = L.brand %}
+<section id="top" class="bh">
+<div class="wrap bh-in">
+<div class="bh-copy">
+<p class="eyebrow">{{ B.eyebrow }}</p>
+<h1 class="bh-h">{% for l in B.h %}<span>{{ l }}</span>{% endfor %}</h1>
+<p class="bh-lead">{{ B.lead }}</p>
+<div class="actions"><a href="#rfq" class="btn btn-red">{{ B.cta }}</a><a href="#services" class="u">{{ B.cta2 }}</a></div>
+</div>
+<div class="bh-art" aria-hidden="true">
+<svg class="bh-seam" viewBox="0 0 600 600" preserveAspectRatio="none"><path d="M-20 470 C 140 420, 220 330, 300 300 S 520 170, 640 120"/></svg>
+<div class="wl" data-label="{{ B.label|join('|') }}">
+<span class="wl-t">{{ B.label[0] }}</span>
+<span class="wl-s">{{ B.label_sub }}</span>
 </div>
 </div>
-{% endfor %}
-<div class="jy-progress" aria-hidden="true"><span class="jy-count">01 / {{ '%02d' % N }}</span><span class="jy-bar"><i></i></span></div>
-<p class="jy-cue">{{ L.journey.scroll }}</p>
 </div>
-</section>
-
-<section id="top" class="lx-hero wrap">
-<div class="lx-hero-copy">
-<p class="eyebrow caps">{{ L.hero.eyebrow }}</p>
-<h1 class="serif">{{ X.statement }}</h1>
-<p class="lx-tag serif">{{ X.tagline }}</p>
-<p class="lead">{{ X.intro }}</p>
-<div class="actions"><a href="#products" class="btn btn-ink">{{ L.hero.cta_collections }}</a><a href="#rfq" class="u">{{ L.hero.cta_talk }}</a></div>
-</div>
-<video class="lx-hero-img" data-loop src="/assets/media/fabric.mp4" poster="/assets/media/fabric-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
 </section>
 
 <section class="lx-facts">
@@ -45,24 +34,19 @@
 <div class="wrap">
 <div class="svc-head"><div><p class="eyebrow">{{ V.eyebrow }}</p><h2 class="h2 serif" id="svc-h">{{ V.h }}</h2></div><p class="svc-note">{{ V.note }}</p></div>
 <ol class="svc-grid">{% for t, d in V['items'] %}<li><span class="svc-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ol>
-<div class="svc-steps"><p class="svc-steps-h">{{ V.steps_h }}</p><ol>{% for s, o in L.quality.steps %}<li><b>{{ '%02d' % loop.index }}</b>{{ s }}</li>{% endfor %}</ol></div>
 </div>
 </section>
-<section class="sec" id="about">
-<div class="wrap">
-<div class="lx-head"><h2 class="h2 serif">{{ X.fibres_h }}</h2><p class="lead">{{ X.fibres_p }}</p></div>
-<div class="swatches">{% for t, d, img in X.fibres %}<figure><img src="/assets/media/{{ img }}" alt="{{ t }}" loading="lazy"><figcaption><b class="serif">{{ t }}</b>{{ d }}</figcaption></figure>{% endfor %}</div>
+{% set R = L.process %}
+<section class="proc" id="about">
+<div class="wrap proc-in">
+<div class="proc-head"><p class="eyebrow">{{ R.eyebrow }}</p><h2 class="h2 serif">{{ R.h }}</h2><p class="lead">{{ R.lead }}</p></div>
+<ol class="proc-list">{% for t, o in L.quality.steps %}<li class="rv"><span class="proc-n">{{ '%02d' % loop.index }}</span><div><h3>{{ t }}</h3><p><b>{{ R.you_get }}</b> {{ o }}</p></div></li>{% endfor %}</ol>
 </div>
 </section>
 
 <section class="lx-split">
 <video data-loop src="/assets/media/stitch.mp4" poster="/assets/media/stitch-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
 <div class="lx-split-c"><p class="eyebrow">{{ X.proof_e }}</p><h2 class="h2 serif">{{ X.proof_h }}</h2><p class="lead">{{ X.proof_p }}</p></div>
-</section>
-
-<section class="lx-split rev" id="quality">
-<img src="/assets/media/baby-muslin-hero.jpg" alt="" loading="lazy">
-<div class="lx-split-c"><p class="eyebrow">{{ X.feat_e }}</p><h2 class="h2 serif">{{ X.feat_h }}</h2><ul class="feat">{% for f in X.feat %}<li>{{ f }}</li>{% endfor %}</ul></div>
 </section>
 
 <section class="sec" id="products">
@@ -79,8 +63,12 @@
 </div>
 </section>
 
+{% set O = L.own %}
+<section class="own" id="quality">
+<div class="wrap own-in"><p class="eyebrow">{{ O.eyebrow }}</p><h2 class="own-h">{{ O.h }}</h2><p class="lead">{{ O.p }}</p></div>
+</section>
+
 <section class="lx-close">
-<img src="/assets/media/gauze.jpg" alt="" loading="lazy">
 <div class="wrap lx-close-c">
 <h2 class="serif">{{ X.close_h }}</h2>
 <p>{{ X.close_p }}</p>

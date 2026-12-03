@@ -607,3 +607,26 @@ services:
   - - Paket ve sevkiyat
     - Markanıza özel etiket ve ambalajla paketler, anlaşmalı kargo ile sevk ederiz.
   steps_h: Numuneden sevkiyata
+
+brand:
+  eyebrow: Fason ve private label tekstil üretimi · Denizli
+  h:
+  - Sizin markanız.
+  - Bizim üretimimiz.
+  lead: Berke Tekstil, Denizli’de markalar için fason ve private label tekstil üretir. Numuneden sevkiyata üretimi biz üstleniriz; ürünün üzerinde yalnızca sizin markanız yer alır.
+  label:
+  - MARKANIZ
+  - YOUR BRAND
+  - IHRE MARKE
+  label_sub: Made in Türkiye
+  cta: Numune iste
+  cta2: Hizmetleri görün
+process:
+  eyebrow: Süreç
+  h: Numuneden sevkiyata, her adım görünür.
+  lead: Numune onayı, üretim ilerlemesi, kontrol sonuçları ve sevkiyat durumu size düzenli olarak raporlanır.
+  you_get: Size gelen
+own:
+  eyebrow: Kendi markamız
+  h: Fronte Home
+  p: Markalar için üretirken kendi ev tekstili markamız Fronte Home’u da büyütüyoruz. Bir ürünü neyin sattırdığını bu yüzden biliyoruz.
