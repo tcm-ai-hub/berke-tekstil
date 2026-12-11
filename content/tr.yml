@@ -541,8 +541,11 @@ lux:
   - Markanıza özel etiket ve ambalaj
   - Her adımda fotoğraflı bilgilendirme
   - Anlaşmalı kargo ile sevkiyat
-  coll_e: Koleksiyonlar
-  coll_h: Beş ürün grubu.
+  coll_e: Ne üretiyoruz
+  coll_h: Bunlar başlangıç noktası.
+  coll_p: En çok ürettiğimiz gruplar aşağıda. Aradığınız ürün listede yoksa tasarımınızı ya da örnek ürününüzü gönderin; üretilebilirliğini numuneyle birlikte değerlendirelim.
+  coll_own_t: Sizin ürününüz
+  coll_own_d: Tasarımınızı ya da örnek ürününüzü gönderin, numuneyle başlayalım.
   close_h: Sıra sizin tasarımınızda.
   close_p: Ar-Ge dosyanızı, çiziminizi ya da örnek ürününüzü gönderin; numunesini en kısa sürede çıkaralım. İstanbul’dan Almanya’ya, markalarla çalışıyoruz.
   close_cta: Projenizi konuşalım

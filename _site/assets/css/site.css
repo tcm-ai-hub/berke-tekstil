@@ -777,3 +777,10 @@ body{background:#FFF;color:var(--navy);font-weight:400}
 @media (max-width:900px){.coll-grid .ci{grid-column:auto !important;grid-row:auto !important;margin-top:0 !important}}
 #products.coll{display:block}
 .coll-grid .ci-bags{grid-column:6 / span 7;grid-row:3}
+.coll-p{max-width:40em;margin:20px 0 0;font-size:17px;line-height:1.6;color:rgba(255,255,255,.7)}
+.coll-grid .ci-bags{grid-column:1 / span 7;grid-row:3}
+.coll-grid .ci-own{grid-column:9 / span 4;grid-row:3;align-self:end;border:1px solid var(--line-d);padding:0 28px 8px;transition:border-color .3s,background .3s}
+.ci-own .ci-cap{border-top:0;margin-top:0;padding-top:28px}
+.ci-own b{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.03em}
+.ci-own .ci-n{font-size:20px}
+.ci-own:hover{border-color:var(--wine-hi);background:rgba(169,45,80,.08)}
