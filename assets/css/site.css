@@ -801,3 +801,6 @@ body{background:#FFF;color:var(--navy);font-weight:400}
 .bh-img::before{content:"";position:absolute;inset:auto 0 0 0;height:40%;z-index:1;background:linear-gradient(0deg,rgba(15,24,42,.75),rgba(15,24,42,0));pointer-events:none}
 @media (prefers-reduced-motion:reduce){.bh-s{transition:none;transform:none}}
 @media (max-width:900px){.bh-cap{bottom:18px}}
+.bh-s:nth-of-type(3),.bh-s:nth-of-type(4){transform:none}
+.bh-s:nth-of-type(3),.bh-s:nth-of-type(4){object-position:68% 58%}
+.bh-cap{text-transform:none;letter-spacing:.08em;font-size:13px}
