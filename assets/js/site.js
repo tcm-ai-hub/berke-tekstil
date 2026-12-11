@@ -74,6 +74,11 @@
 
 
 
+
+  // home header: transparent over hero, solid after
+  var hh = document.body.classList.contains("home") && $(".site-h"), bh = $(".bh");
+  if (hh && bh) { var sh = function () { hh.classList.toggle("solid", bh.getBoundingClientRect().bottom < 90); }; sh(); addEventListener("scroll", sh, { passive: true }); }
+
   // hero slides: craftsmanship -> your label -> made in turkiye
   var hs = $("[data-slides]");
   if (hs) {

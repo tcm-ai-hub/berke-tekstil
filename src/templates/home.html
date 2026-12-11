@@ -12,7 +12,7 @@
 <p class="bh-lead">{{ B.lead }}</p>
 <div class="actions"><a href="#rfq" class="btn btn-red">{{ B.cta }}</a><a href="#services" class="u">{{ B.cta2 }}</a></div>
 </div>
-<figure class="bh-img" data-slides>{% set ns = namespace(n=0) %}{% for sl in S.hero_slides %}{% set m = media(sl.file) %}{% set src = m.src if m else sl.fallback %}{% if src %}{% set ns.n = ns.n + 1 %}<img class="bh-s{% if ns.n == 1 %} on{% endif %}" src="/assets/media/{{ src }}" alt="{{ B.slides[loop.index0] }}" data-cap="{{ B.slides[loop.index0] }}"{% if ns.n == 1 %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>{% endif %}{% endfor %}
+<figure class="bh-img" data-slides>{% set ns = namespace(n=0) %}{% for sl in S.hero_slides %}{% set m = media(sl.file) %}{% set src = m.src if m else sl.fallback %}{% if src %}{% set ns.n = ns.n + 1 %}{% set mob = media(sl.file ~ "-m") %}<picture class="bh-s{% if ns.n == 1 %} on{% endif %}" data-cap="{{ B.slides[loop.index0] }}">{% if mob %}<source media="(max-width: 900px)" srcset="/assets/media/{{ mob.src }}">{% endif %}<img src="/assets/media/{{ src }}" alt="{{ B.slides[loop.index0] }}"{% if ns.n == 1 %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></picture>{% endif %}{% endfor %}
 <figcaption class="bh-cap" aria-hidden="true"><span class="bh-cap-t">{{ B.slides[0] }}</span><span class="bh-dots"></span></figcaption></figure>
 </div>
 </section>
