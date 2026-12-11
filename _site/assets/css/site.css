@@ -804,3 +804,34 @@ body{background:#FFF;color:var(--navy);font-weight:400}
 .bh-s:nth-of-type(3),.bh-s:nth-of-type(4){transform:none}
 .bh-s:nth-of-type(3),.bh-s:nth-of-type(4){object-position:68% 58%}
 .bh-cap{text-transform:none;letter-spacing:.08em;font-size:13px}
+
+/* v16 · tam ekran açılış: görseller arka planda, yazı solda */
+.bh{position:relative;min-height:100vh;padding:0}
+.bh-in{display:block;position:static;min-height:100vh}
+.bh-img{position:absolute;inset:0;margin:0;min-height:0;z-index:0}
+.bh-s,.bh-s:nth-of-type(3),.bh-s:nth-of-type(4){object-position:center;}
+.bh-s:nth-of-type(3){transform:scale(1.06)}
+.bh-s.on:nth-of-type(3){transform:scale(1)}
+.bh-img::after{background:linear-gradient(90deg,rgba(15,24,42,.92) 0%,rgba(15,24,42,.72) 30%,rgba(15,24,42,.15) 58%,rgba(15,24,42,0) 75%)}
+.bh-img::before{height:30%}
+.bh-copy{position:relative;z-index:2;max-width:calc(560px + max(48px,(100vw - 1264px)/2));min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:120px;padding-bottom:120px}
+.bh-cap{left:max(48px,calc((100vw - 1264px)/2));right:max(48px,calc((100vw - 1264px)/2))}
+@media (max-width:900px){
+  .bh,.bh-in,.bh-copy{min-height:100svh}
+  .bh-copy{justify-content:flex-end;padding:96px 20px 96px;max-width:none}
+  .bh-img{aspect-ratio:auto}
+  .bh-s{object-position:72% 50%}
+  .bh-img::after{background:linear-gradient(0deg,rgba(15,24,42,.95) 0%,rgba(15,24,42,.8) 42%,rgba(15,24,42,.1) 75%)}
+  .bh-cap{left:20px;right:20px;bottom:28px}
+}
+@media (max-width:900px){
+  .bh-img{bottom:auto;height:58svh}
+  .bh-s:nth-of-type(1){object-position:82% 50%}
+  .bh-s:nth-of-type(2){object-position:86% 45%}
+  .bh-s:nth-of-type(3){object-position:83% 50%}
+  .bh-img::after{background:linear-gradient(0deg,var(--photo) 0%,rgba(15,24,42,0) 40%)}
+  .bh-img::before{display:none}
+  .bh-cap{bottom:auto;top:calc(58svh - 44px)}
+  .bh-copy{padding-top:calc(58svh + 16px);padding-bottom:88px;justify-content:flex-start}
+}
+@media (max-width:900px){.bh-s:nth-of-type(3){object-position:97% 50%}}
