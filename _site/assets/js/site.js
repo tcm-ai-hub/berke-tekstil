@@ -73,6 +73,23 @@
   }
 
 
+
+  // hero slides: craftsmanship -> your label -> made in turkiye
+  var hs = $("[data-slides]");
+  if (hs) {
+    var sl = $$(".bh-s", hs), ct = $(".bh-cap-t", hs), dots = $(".bh-dots", hs), cur = 0, DUR = 5500;
+    sl.forEach(function () { var i = document.createElement("i"); i.appendChild(document.createElement("b")); dots.appendChild(i); });
+    var ds = $$("i", dots);
+    var show = function (n) {
+      sl[cur].classList.remove("on"); cur = n; sl[cur].classList.add("on");
+      ct.classList.add("out"); setTimeout(function () { ct.textContent = sl[cur].dataset.cap; ct.classList.remove("out"); }, 400);
+      ds.forEach(function (d, i) { d.className = i < cur ? "done" : ""; });
+      if (!reduce) { void ds[cur].offsetWidth; ds[cur].style.setProperty("--dur", DUR + "ms"); ds[cur].className = "run"; }
+    };
+    if (sl.length > 1 && !reduce) { show(0); setInterval(function () { show((cur + 1) % sl.length); }, DUR); }
+    else if (ds[0]) ds[0].className = "done";
+  }
+
   // woven label: rotate brand placeholder text
   var wl = $(".wl");
   if (wl && !reduce) {

@@ -623,6 +623,10 @@ brand:
   - IHRE MARKE
   label_sub: Made in Türkiye
   img_alt: Gri bir kapüşonlunun yakasına boş vişne dokuma etiket dikiliyor
+  slides:
+  - El işçiliği
+  - Sizin etiketiniz
+  - Made in Türkiye
   cta: Numune iste
   cta2: Hizmetleri görün
 process:

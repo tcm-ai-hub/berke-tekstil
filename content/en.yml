@@ -623,6 +623,10 @@ brand:
   - IHRE MARKE
   label_sub: Made in Türkiye
   img_alt: A blank burgundy woven label being sewn onto a grey hoodie collar
+  slides:
+  - Craftsmanship
+  - Your label
+  - Made in Türkiye
   cta: Request a sample
   cta2: See our services
 process:

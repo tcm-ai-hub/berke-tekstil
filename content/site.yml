@@ -36,3 +36,8 @@ products:
   - { key: hoodie, img: fason/hoodie.jpg }
   - { key: bags,   img: fason/canta-kalemlik.jpg }
   - { key: hotel,  img: fason/otel-banyo.jpg }
+# açılış: sırayla geçen görseller (file yoksa fallback; ikisi de yoksa sahne atlanır)
+hero_slides:
+  - { file: hero/01-el-iscilik,      fallback: fason/atolye-etiket.jpg }
+  - { file: hero/02-etiket,          fallback: fason/hoodie.jpg }
+  - { file: hero/03-made-in-turkiye, fallback: "" }
