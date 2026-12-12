@@ -411,27 +411,27 @@ products:
   spa:
     slug: deniz-spa
     name: Deniz & Spa
-    short: Plaj havlusu, peştemal, spa bornozu ve havlusu; markanıza özel etiket ve nakışla.
+    short: Kapüşonlu havlu panço ve sauna eteği; markanıza özel etiket, baskı ve nakışla.
     chips:
-    - Plaj havlusu
-    - Peştemal
-    - Spa bornozu
-    - Spa havlusu
-    title: Plaj ve Spa Tekstili Üretimi · Private Label · Berke Tekstil
-    desc: Plaj havlusu, peştemal ve spa tekstili için private label üretim; markaya özel etiket, nakış ve ambalaj.
-    lead: Plaj, otel havuzu ve spa markaları için havlu, peştemal ve bornoz. Renk, ölçü ve logo sizden; numune onayıyla seri üretime geçiyoruz.
+    - Panço
+    - Sauna eteği
+    - Baskılı havlu
+    - Nakış
+    title: Panço ve Sauna Eteği Üretimi · Private Label · Berke Tekstil
+    desc: Çocuk ve yetişkin havlu panço, sauna eteği için private label üretim; baskı, nakış, markaya özel etiket ve ambalaj.
+    lead: Plaj, havuz ve spa markaları için kapüşonlu havlu panço ve sauna eteği. Desen, renk, ölçü ve logo sizden; numune onayıyla seri üretime geçiyoruz.
     tiles:
-    - - Plaj havlusu
-      - Geniş ölçü, renkli ya da çizgili.
+    - - Havlu panço
+      - Kapüşonlu, çocuk ve yetişkin bedenleri; baskılı ya da düz.
       - ''
-    - - Peştemal
-      - Hafif, hızlı kuruyan dokuma.
+    - - Sauna eteği
+      - Cepli, nakışlı ya da düz; farklı renklerde.
       - ''
-    - - Spa bornozu
-      - Waffle ve havlu bornoz.
+    - - Baskı
+      - Karakter ve desen baskısı.
       - ''
-    - - Spa havlusu
-      - Masaj ve kabin havlusu.
+    - - Nakış
+      - İsim, logo ve yazı nakışı.
       - ''
     options:
     - - Nakış
@@ -653,6 +653,6 @@ own:
   h: Fronte Home
   p: Markalar için üretirken kendi ev tekstili markamız Fronte Home’u da büyütüyoruz. Bir ürünü neyin sattırdığını bu yüzden biliyoruz.
 social:
-  ig: "Instagram'da takip edin"
-  map: "Haritada aç"
-  wa: "WhatsApp'tan yazın"
+  ig: Instagram'da takip edin
+  map: Haritada aç
+  wa: WhatsApp'tan yazın

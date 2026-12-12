@@ -33,7 +33,8 @@ env.globals.update(S=S, purl=purl, media=media)
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "name": S["brand"], "url": S["base_url"],
        "email": S["company"]["email"], "telephone": S["company"]["phone"],
-       "address": {"@type": "PostalAddress", "streetAddress": S["company"]["address"], "addressCountry": "TR"}}
+       "address": {"@type": "PostalAddress", "streetAddress": S["company"]["address"], "addressCountry": "TR"},
+       "logo": S["base_url"].rstrip("/") + "/assets/icon-192.png", "sameAs": [S["company"]["instagram"]]}
 
 
 def write(path, html):
@@ -45,6 +46,7 @@ def write(path, html):
 
 shutil.rmtree(OUT, ignore_errors=True)
 shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
+shutil.copy(os.path.join(ROOT, "assets", "favicon.ico"), os.path.join(OUT, "favicon.ico"))
 urls = []
 for lang, L in LANGS.items():
     common = dict(lang=lang, L=L, home=home_url(lang), org_ld=json.dumps(ORG, ensure_ascii=False))

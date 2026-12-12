@@ -411,27 +411,27 @@ products:
   spa:
     slug: beach-spa
     name: Beach & Spa
-    short: Beach towels, peshtemals, spa robes and towels with your own labels and embroidery.
+    short: Hooded towel ponchos and sauna wraps with your own labels, prints and embroidery.
     chips:
-    - Beach towel
-    - Peshtemal
-    - Spa robe
-    - Spa towel
-    title: Beach and Spa Textile Manufacturing · Private Label · Berke Tekstil
-    desc: Private label manufacturing of beach towels, peshtemals and spa textiles with your own labels, embroidery and packaging.
-    lead: Towels, peshtemals and robes for beach, hotel pool and spa brands. You set colour, size and logo; we move to series production after sample approval.
+    - Poncho
+    - Sauna wrap
+    - Printed towel
+    - Embroidery
+    title: Towel Poncho and Sauna Wrap Manufacturing · Private Label · Berke Tekstil
+    desc: Private label manufacturing of kids and adult towel ponchos and sauna wraps; printing, embroidery, your own labels and packaging.
+    lead: Hooded towel ponchos and sauna wraps for beach, pool and spa brands. You set pattern, colour, size and logo; we move to series production after sample approval.
     tiles:
-    - - Beach towel
-      - Large sizes, solid or striped.
+    - - Towel poncho
+      - Hooded, kids and adult sizes; printed or plain.
       - ''
-    - - Peshtemal
-      - Light, quick-drying weave.
+    - - Sauna wrap
+      - With pocket, embroidered or plain; in several colours.
       - ''
-    - - Spa robe
-      - Waffle and terry robes.
+    - - Print
+      - Character and pattern printing.
       - ''
-    - - Spa towel
-      - Massage and cabin towels.
+    - - Embroidery
+      - Name, logo and lettering embroidery.
       - ''
     options:
     - - Embroidery
@@ -653,6 +653,6 @@ own:
   h: Fronte Home
   p: While manufacturing for brands, we also grow our own home textile brand, Fronte Home. That’s why we know what makes a product sell.
 social:
-  ig: "Follow on Instagram"
-  map: "Open in Maps"
-  wa: "Message us on WhatsApp"
+  ig: Follow on Instagram
+  map: Open in Maps
+  wa: Message us on WhatsApp
