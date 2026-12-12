@@ -11,6 +11,9 @@ company:
   phone: "+90 530 540 87 95"
   whatsapp: "905419026900"   # wa.me için, başında + olmadan
   whatsapp_label: "+90 541 902 69 00"
+  instagram: "https://www.instagram.com/berketextile/"
+  instagram_handle: "@berketextile"
+  maps_q: "Berke Tekstil, Akçeşme Mah. 2608 Sk. No:5, Merkezefendi, Denizli"
   email: info@berketekstil.com
   address: "Akçeşme Mah. 2608 Sk. No:5, Merkezefendi, Denizli, Türkiye"
 
@@ -32,10 +35,11 @@ journey:
 # Ürün grupları: sıralama burada. img boşsa doku yer tutucusu görünür.
 products:
   - { key: home,   img: fason/ev-tekstili.jpg }
-  - { key: baby,   img: fason/bebek.jpg }
+  - { key: hotel,  img: fason/otel-banyo.jpg }
+  - { key: baby,   img: fason/bebek-musl.jpg }
   - { key: hoodie, img: fason/hoodie.jpg }
   - { key: bags,   img: fason/canta-kalemlik.jpg }
-  - { key: hotel,  img: fason/otel-banyo.jpg }
+  - { key: spa,    img: "" }
 # açılış: sırayla geçen görseller (file yoksa fallback; ikisi de yoksa sahne atlanır)
 hero_slides:
   - { file: hero/01-el-iscilik,      fallback: "" }

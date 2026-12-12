@@ -259,29 +259,30 @@ products:
   baby:
     slug: babywear
     name: Babywear
-    short: From muslin swaddles to bodysuits and sleepsuits. Fabric, trims and labels chosen with your brand.
+    short: Muslins, swaddles, blankets, bath mitts and ponchos. Fabric, trims and labels chosen with your brand.
     chips:
-    - Muslin swaddles
-    - Bodysuits
-    - Sleepsuits
-    - Accessories
-    title: Babywear Manufacturer in Türkiye · Private Label · Berke Tekstil
-    desc: 'Private label babywear manufacturing in Türkiye: muslin swaddles, bodysuits, sleepsuits and accessories with your own labels and packaging.'
-    lead: Collection manufacturing for babywear brands. For products worn next to the skin we choose fabric and trims with you, and deliver with clean seams and your own labels.
-    hero_img: fason/bebek.jpg
+    - Muslin
+    - Swaddle
+    - Blanket
+    - Bath mitt
+    - Poncho
+    title: Baby Textile Manufacturer · Private Label · Berke Tekstil
+    desc: 'Private label baby textile manufacturing in Türkiye: muslins, swaddles, blankets, bath mitts and ponchos with your own labels and packaging.'
+    lead: Muslins, swaddles, blankets, bath mitts and ponchos for baby brands. For products that touch the skin we choose fabric and trims with you and deliver clean seams under your own label.
+    hero_img: fason/bebek-musl.jpg
     tiles:
-    - - Muslin swaddles & blankets
-      - Swaddles, multi-use cloths and light blankets.
+    - - Muslin & swaddle
+      - Multi-layer muslin wraps and swaddles.
       - baby-muslin-tile.jpg
-    - - Bodysuits
-      - Everyday essentials, made to your brand's pattern.
-      - baby-bodysuit.jpg
-    - - Sleepsuits & pyjamas
-      - Sleep and loungewear collections.
-      - baby-sleepsuit.jpg
-    - - Bibs, hats, accessories
-      - Small pieces that complete a set.
-      - baby-accessories.jpg
+    - - Blanket
+      - Light muslin and cotton blankets.
+      - ''
+    - - Bath mitt
+      - Soft mitts for baby bath time.
+      - ''
+    - - Poncho
+      - Hooded towel ponchos.
+      - ''
     care_h: What we pay attention to in babywear
     care:
     - - Fabric
@@ -374,28 +375,63 @@ products:
   hotel:
     slug: hotel-bath
     name: Hotel & Bath
-    short: Towels, bathrobes and bed linen for hotels and hospitality brands, with logo embroidery.
+    short: Towels, bathrobes, duvet cover sets and slippers for hotels and hospitality brands, with logo embroidery.
     chips:
     - Towels
     - Bathrobes
-    - Bed linen
+    - Duvet cover sets
+    - Slippers
     - Logo embroidery
     title: Hotel Textiles & Logo Towel Manufacturer · Berke Tekstil
-    desc: Logo towels, bathrobes and bed linen for hotels; embroidery in our own atelier, sample and bulk production.
-    lead: Towels, bathrobes and bed linen for hotels and hospitality brands. We embroider your hotel's logo in our own atelier and move to bulk on sample approval.
+    desc: Logo towels, bathrobes, duvet cover sets and slippers for hotels; embroidery in our own atelier, sampling and series production.
+    lead: Towels, bathrobes, duvet cover sets and slippers for hotels and hospitality brands. We embroider your logo in our own atelier and move to series production after sample approval.
     hero_img: fason/otel-banyo.jpg
     tiles:
-    - - Towel sets
+    - - Towel set
       - Hand, face, bath and pool towels.
       - towel.jpg
-    - - Bathrobes
-      - Waffle and terry, with or without logo.
+    - - Bathrobe
+      - Waffle and terry robes, plain or with logo.
       - monogram.jpg
-    - - Bed linen
+    - - Duvet cover set
       - Duvet covers, sheets and pillowcases.
       - ''
-    - - Logo & monogram
-      - Your hotel's logo in the colour of the room.
+    - - Slippers
+      - Hotel slippers, plain or with logo.
+      - ''
+    options:
+    - - Embroidery
+      - Logos, monograms and borders, in our own atelier.
+    - - Colour & size
+      - To your hotel standard.
+    - - Labels
+      - Hotel or supplier labels.
+    - - Shipping
+      - Option to pack by room or floor.
+  spa:
+    slug: beach-spa
+    name: Beach & Spa
+    short: Beach towels, peshtemals, spa robes and towels with your own labels and embroidery.
+    chips:
+    - Beach towel
+    - Peshtemal
+    - Spa robe
+    - Spa towel
+    title: Beach and Spa Textile Manufacturing · Private Label · Berke Tekstil
+    desc: Private label manufacturing of beach towels, peshtemals and spa textiles with your own labels, embroidery and packaging.
+    lead: Towels, peshtemals and robes for beach, hotel pool and spa brands. You set colour, size and logo; we move to series production after sample approval.
+    tiles:
+    - - Beach towel
+      - Large sizes, solid or striped.
+      - ''
+    - - Peshtemal
+      - Light, quick-drying weave.
+      - ''
+    - - Spa robe
+      - Waffle and terry robes.
+      - ''
+    - - Spa towel
+      - Massage and cabin towels.
       - ''
     options:
     - - Embroidery
@@ -408,7 +444,7 @@ products:
       - Option to pack by room or floor.
 collections:
   eyebrow: Collections
-  h: Five product groups, one production partner.
+  h: Six product groups, one production partner.
   intro: From home textiles to babywear, from hoodies to pencil cases. Each group with its own fabric, pattern and finish; all at one table, on one schedule.
   more: View collection
   custom: A product that isn’t listed? Send us your design.
@@ -427,25 +463,9 @@ craft:
     - Under your label, ready to ship.
 process:
   eyebrow: Process
-  h: From idea to shipment in five steps.
-  lead: When a step is complete you hear from us, with photos and inspection results. When you have a question, you have one contact.
+  h: From sample to shipment, every step in view.
+  lead: Sample approval, production progress, inspection results and shipping status are reported to you regularly.
   you_get: You receive
-  steps:
-  - - Design / idea
-    - Your R&D file, sketch, tech pack or a sample product. We choose fabric and trims together.
-    - Materials list
-  - - Sample
-    - See it, touch it and try it before approval.
-    - Sample photos and approval
-  - - Production
-    - To the approved sample’s standard, on the planned schedule.
-    - Delivery schedule
-  - - Quality control
-    - In-line and final checks; problems are solved before they reach your warehouse.
-    - Inspection results
-  - - Packing & shipment
-    - Labels, packing and cartons to your procedure; shipped with partner carriers.
-    - Dispatch and tracking details
 about_extra:
   markets: From Istanbul to Germany, we work with brands looking for a partner to make their own collection.
 request:
@@ -515,7 +535,7 @@ lux:
     - Experience rooted in Denizli textiles
   - - '2015'
     - Berke Tekstil
-  - - '5'
+  - - '6'
     - Product groups, one partner
   fibres_h: Fabric and finishing
   fibres_p: Every product starts with the right fabric. We choose it together for your collection and approve it with a sample.
@@ -610,7 +630,6 @@ services:
   - - Packing & shipment
     - Packed with your own labels and packaging, shipped with partner carriers.
   steps_h: From sample to shipment
-
 brand:
   eyebrow: Contract & private label textile manufacturing · Denizli
   h:
@@ -629,12 +648,11 @@ brand:
   - Your label
   cta: Request a sample
   cta2: See our services
-process:
-  eyebrow: Process
-  h: From sample to shipment, every step in view.
-  lead: Sample approval, production progress, inspection results and shipping status are reported to you regularly.
-  you_get: You receive
 own:
   eyebrow: Our own brand
   h: Fronte Home
   p: While manufacturing for brands, we also grow our own home textile brand, Fronte Home. That’s why we know what makes a product sell.
+social:
+  ig: "Follow on Instagram"
+  map: "Open in Maps"
+  wa: "Message us on WhatsApp"

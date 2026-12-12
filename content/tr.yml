@@ -259,29 +259,30 @@ products:
   baby:
     slug: bebek-giyim
     name: Bebek Giyim
-    short: Müslin örtüden body ve tulumlara. Kumaş, aksesuar ve etiket markanızla birlikte seçilir.
+    short: Müslin, kundak, battaniye, kese ve panço. Kumaş, aksesuar ve etiket markanızla birlikte seçilir.
     chips:
-    - Müslin örtü
-    - Body
-    - Tulum
-    - Aksesuar
-    title: Bebek Giyim Üreticisi · Private Label · Berke Tekstil
-    desc: 'Türkiye''de private label bebek giyim üretimi: müslin örtü, body, tulum ve aksesuarda markaya özel etiket ve ambalaj.'
-    lead: Bebek giyim markaları için koleksiyon üretimi. Cilde temas eden ürünlerde kumaş ve aksesuarı sizinle birlikte seçer, temiz dikiş ve markanıza özel etiketle teslim ederiz.
-    hero_img: fason/bebek.jpg
+    - Müslin
+    - Kundak
+    - Battaniye
+    - Kese
+    - Panço
+    title: Bebek Tekstili Üreticisi · Private Label · Berke Tekstil
+    desc: 'Türkiye''de private label bebek tekstili üretimi: müslin, kundak, battaniye, kese ve panço; markaya özel etiket ve ambalaj.'
+    lead: Bebek markaları için müslin, kundak, battaniye, kese ve panço üretimi. Cilde temas eden ürünlerde kumaş ve aksesuarı sizinle birlikte seçer, temiz dikiş ve markanıza özel etiketle teslim ederiz.
+    hero_img: fason/bebek-musl.jpg
     tiles:
-    - - Müslin örtü ve battaniye
-      - Kundak, çok amaçlı örtü ve hafif battaniye.
+    - - Müslin ve kundak
+      - Çok katlı müslin örtü ve kundak.
       - baby-muslin-tile.jpg
-    - - Body
-      - Günlük temel parçalar, markanızın kalıbıyla.
-      - baby-bodysuit.jpg
-    - - Tulum ve pijama
-      - Uyku ve ev giyimi koleksiyonları.
-      - baby-sleepsuit.jpg
-    - - Önlük, şapka, aksesuar
-      - Setleri tamamlayan küçük parçalar.
-      - baby-accessories.jpg
+    - - Battaniye
+      - Hafif müslin ve pamuk battaniye.
+      - ''
+    - - Kese
+      - Bebek banyosu için yumuşak kese.
+      - ''
+    - - Panço
+      - Kapüşonlu havlu panço.
+      - ''
     care_h: Bebek tekstilinde dikkat ettiklerimiz
     care:
     - - Kumaş
@@ -374,15 +375,16 @@ products:
   hotel:
     slug: otel-banyo
     name: Otel & Banyo
-    short: Oteller ve konaklama markaları için havlu, bornoz ve yatak tekstili; logolu nakışla.
+    short: Oteller ve konaklama markaları için havlu, bornoz, nevresim takımı ve terlik; logolu nakışla.
     chips:
     - Havlu
     - Bornoz
-    - Nevresim
+    - Nevresim takımı
+    - Terlik
     - Logolu nakış
     title: Otel Tekstili ve Logolu Havlu Üretimi · Berke Tekstil
-    desc: Oteller için logolu havlu, bornoz ve yatak tekstili üretimi; kendi atölyemizde nakış, numune ve seri üretim.
-    lead: Oteller ve konaklama markaları için havlu, bornoz ve yatak tekstili. Otel logonuzu kendi atölyemizde işliyor, numune onayıyla seri üretime geçiyoruz.
+    desc: Oteller için logolu havlu, bornoz, nevresim takımı ve terlik üretimi; kendi atölyemizde nakış, numune ve seri üretim.
+    lead: Oteller ve konaklama markaları için havlu, bornoz, nevresim takımı ve terlik. Otel logonuzu kendi atölyemizde işliyor, numune onayıyla seri üretime geçiyoruz.
     hero_img: fason/otel-banyo.jpg
     tiles:
     - - Havlu seti
@@ -391,11 +393,45 @@ products:
     - - Bornoz
       - Waffle ve havlu bornoz, logolu ya da düz.
       - monogram.jpg
-    - - Yatak tekstili
+    - - Nevresim takımı
       - Nevresim, çarşaf ve yastık kılıfı.
       - ''
-    - - Logo ve monogram
-      - Otel logonuz, odanın renginde iplikle.
+    - - Terlik
+      - Otel terliği, logolu ya da düz.
+      - ''
+    options:
+    - - Nakış
+      - Logo, monogram ve bordür; kendi atölyemizde.
+    - - Renk ve ölçü
+      - Otel standardınıza göre ölçü ve renk.
+    - - Etiket
+      - Otel ya da tedarikçi etiketi.
+    - - Sevkiyat
+      - Oda ya da kat bazında paketleme seçeneği.
+  spa:
+    slug: deniz-spa
+    name: Deniz & Spa
+    short: Plaj havlusu, peştemal, spa bornozu ve havlusu; markanıza özel etiket ve nakışla.
+    chips:
+    - Plaj havlusu
+    - Peştemal
+    - Spa bornozu
+    - Spa havlusu
+    title: Plaj ve Spa Tekstili Üretimi · Private Label · Berke Tekstil
+    desc: Plaj havlusu, peştemal ve spa tekstili için private label üretim; markaya özel etiket, nakış ve ambalaj.
+    lead: Plaj, otel havuzu ve spa markaları için havlu, peştemal ve bornoz. Renk, ölçü ve logo sizden; numune onayıyla seri üretime geçiyoruz.
+    tiles:
+    - - Plaj havlusu
+      - Geniş ölçü, renkli ya da çizgili.
+      - ''
+    - - Peştemal
+      - Hafif, hızlı kuruyan dokuma.
+      - ''
+    - - Spa bornozu
+      - Waffle ve havlu bornoz.
+      - ''
+    - - Spa havlusu
+      - Masaj ve kabin havlusu.
       - ''
     options:
     - - Nakış
@@ -408,7 +444,7 @@ products:
       - Oda ya da kat bazında paketleme seçeneği.
 collections:
   eyebrow: Koleksiyonlar
-  h: Beş ürün grubu, tek üretim ortağı.
+  h: Altı ürün grubu, tek üretim ortağı.
   intro: Ev tekstilinden bebek giyime, hoodie’den kalemliğe. Her grup kendi kumaşı, kalıbı ve bitişiyle; hepsi aynı masada, aynı takvimle.
   more: Koleksiyonu gör
   custom: Listede olmayan bir ürün mü? Tasarımınızı gönderin.
@@ -427,25 +463,9 @@ craft:
     - Markanızın etiketiyle, sevkiyata hazır.
 process:
   eyebrow: Süreç
-  h: Fikirden sevkiyata beş adım.
-  lead: Her adım tamamlandığında fotoğraflar ve kontrol sonuçlarıyla bilgi alırsınız. Sorunuz olduğunda tek muhatabınız var.
+  h: Numuneden sevkiyata, her adım görünür.
+  lead: Numune onayı, üretim ilerlemesi, kontrol sonuçları ve sevkiyat durumu size düzenli olarak raporlanır.
   you_get: Size gelen
-  steps:
-  - - Tasarım / fikir
-    - Ar-Ge dosyanız, çiziminiz, teknik föyünüz ya da örnek ürününüz. Kumaş ve aksesuarı birlikte seçeriz.
-    - Malzeme listesi
-  - - Numune
-    - Ürünü onaydan önce görür, dokunur, denersiniz.
-    - Numune fotoğrafları ve onay
-  - - Üretim
-    - Onaylı numunenin standardında, planlanan takvimle.
-    - Termin planı
-  - - Kalite kontrol
-    - Ara ve final kontroller; sorun deponuza ulaşmadan çözülür.
-    - Kontrol sonuçları
-  - - Paketleme ve sevkiyat
-    - Etiket, paket ve koli prosedürünüze göre; anlaşmalı kargoyla.
-    - Sevk ve kargo takip bilgisi
 about_extra:
   markets: İstanbul’dan Almanya’ya, kendi koleksiyonunu üretecek bir ortak arayan markalarla çalışıyoruz.
 request:
@@ -515,7 +535,7 @@ lux:
     - Denizli tekstilinde başlayan deneyim
   - - '2015'
     - Berke Tekstil
-  - - '5'
+  - - '6'
     - Ürün grubu, tek üretim ortağı
   fibres_h: Kumaş ve uygulama
   fibres_p: Her ürün doğru kumaşla başlar. Koleksiyonunuz için kumaşı birlikte seçer, numuneyle onaylarız.
@@ -610,7 +630,6 @@ services:
   - - Paket ve sevkiyat
     - Markanıza özel etiket ve ambalajla paketler, anlaşmalı kargo ile sevk ederiz.
   steps_h: Numuneden sevkiyata
-
 brand:
   eyebrow: Fason ve private label tekstil üretimi · Denizli
   h:
@@ -629,12 +648,11 @@ brand:
   - Sizin etiketiniz
   cta: Numune iste
   cta2: Hizmetleri görün
-process:
-  eyebrow: Süreç
-  h: Numuneden sevkiyata, her adım görünür.
-  lead: Numune onayı, üretim ilerlemesi, kontrol sonuçları ve sevkiyat durumu size düzenli olarak raporlanır.
-  you_get: Size gelen
 own:
   eyebrow: Kendi markamız
   h: Fronte Home
   p: Markalar için üretirken kendi ev tekstili markamız Fronte Home’u da büyütüyoruz. Bir ürünü neyin sattırdığını bu yüzden biliyoruz.
+social:
+  ig: "Instagram'da takip edin"
+  map: "Haritada aç"
+  wa: "WhatsApp'tan yazın"

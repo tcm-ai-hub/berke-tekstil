@@ -10,6 +10,8 @@
 <div><dt>{{ L.rfq.l_phone }}</dt><dd><a href="tel:{{ S.company.phone|replace(' ', '') }}">{{ S.company.phone }}</a></dd></div>
 <div><dt>{{ L.rfq.l_mail }}</dt><dd><a href="mailto:{{ S.company.email }}">{{ S.company.email }}</a></dd></div>
 <div><dt>{{ L.rfq.l_addr }}</dt><dd>{{ S.company.address }}</dd></div>
+<div class="map"><iframe title="{{ L.rfq.l_addr }}" src="https://maps.google.com/maps?q={{ S.company.maps_q|urlencode }}&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="u" href="https://www.google.com/maps/search/?api=1&query={{ S.company.maps_q|urlencode }}" target="_blank" rel="noopener">{{ L.social.map }} ↗</a></div>
+<div><dt>Instagram</dt><dd><a href="{{ S.company.instagram }}" target="_blank" rel="noopener">{{ S.company.instagram_handle }}</a></dd></div>
 </dl>
 {% if L.quick %}
 <details class="quick">
