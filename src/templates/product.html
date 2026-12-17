@@ -16,7 +16,7 @@
 
 <section class="sec paper2"><div class="wrap">
 <div class="sec-head"><h2 class="h2 serif">{{ L.ui.areas }}</h2></div>
-<div class="tiles">{% for t, d, img in P.tiles %}<div class="tile">{% if img %}<img src="/assets/media/{{ img }}" alt="{{ t }}" loading="lazy">{% else %}<div class="type-tile"><span class="serif">{{ t }}</span></div>{% endif %}<h3>{{ t }}</h3><p>{{ d }}</p></div>{% endfor %}</div>
+<div class="tiles{% if P.tiles|length == 5 %} t5{% endif %}">{% for t, d, img in P.tiles %}<div class="tile">{% if img %}<img src="/assets/media/{{ img }}" alt="{{ t }}" loading="lazy">{% else %}<div class="type-tile"><span class="serif">{{ t }}</span></div>{% endif %}<h3>{{ t }}</h3><p>{{ d }}</p></div>{% endfor %}</div>
 </div></section>
 
 {% if P.care %}<section class="sec"><div class="wrap">

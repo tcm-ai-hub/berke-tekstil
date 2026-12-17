@@ -192,6 +192,7 @@ fieldset legend{margin-bottom:12px}
 .p-hero .lead{margin-bottom:32px}
 .p-media{width:100%;aspect-ratio:5/4;object-fit:cover}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.tiles.t5{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
 .tile img,.tile .type-tile{width:100%;aspect-ratio:4/5;object-fit:cover}
 .tile .type-tile{background:#E2DBD0}
 .tile .type-tile .serif{font-size:24px}
@@ -254,7 +255,7 @@ fieldset legend{margin-bottom:12px}
   .report-row,.about,.planner,.rfq-grid,.p-hero,.opts-grid,.foot{grid-template-columns:minmax(0,1fr);gap:40px}
   .report-row{margin-top:64px}
   .pl-card{position:static}
-  .tiles,.care{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .tiles,.tiles.t5,.care{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .opts div{grid-template-columns:1fr;gap:2px}
   .form{padding:28px 20px}
   .row2{grid-template-columns:minmax(0,1fr)}
@@ -266,7 +267,7 @@ fieldset legend{margin-bottom:12px}
   .site-f{padding-bottom:54px}
 }
 @media (max-width:520px){
-  .tiles,.care{grid-template-columns:minmax(0,1fr)}
+  .tiles,.tiles.t5,.care{grid-template-columns:minmax(0,1fr)}
   .pl-sum div,.contact div{grid-template-columns:110px 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}

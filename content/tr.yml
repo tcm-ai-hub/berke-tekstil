@@ -399,6 +399,9 @@ products:
     - - Terlik
       - Otel terliği, logolu ya da düz.
       - tiles/02-04-otel-terligi.webp
+    - - Nakışlı nevresim takımı
+      - Kenar nakışlı nevresim, çarşaf ve yastık kılıfı.
+      - tiles/02-05-nakisli-nevresim-takimi.webp
     options:
     - - Nakış
       - Logo, monogram ve bordür; kendi atölyemizde.
@@ -433,6 +436,9 @@ products:
     - - Nakış
       - İsim, logo ve yazı nakışı.
       - tiles/06-04-nakis.webp
+    - - Saç bonesi
+      - Havlu saç bonesi ve saç bandı, logolu ya da düz.
+      - tiles/06-05-sac-bonesi.webp
     options:
     - - Nakış
       - Logo, monogram ve bordür; kendi atölyemizde.
