@@ -34,12 +34,12 @@ journey:
 
 # Ürün grupları: sıralama burada. img boşsa doku yer tutucusu görünür.
 products:
-  - { key: home,   img: fason/ev-tekstili.jpg }
-  - { key: hotel,  img: fason/otel-banyo.jpg }
-  - { key: baby,   img: fason/bebek-musl.jpg }
-  - { key: hoodie, img: fason/hoodie.jpg }
-  - { key: bags,   img: fason/canta-kalemlik.jpg }
-  - { key: spa,    img: fason/deniz-spa.jpg }
+  - { key: home,   img: kapak/ev-tekstili.jpg }
+  - { key: hotel,  img: kapak/otel-banyo.jpg }
+  - { key: baby,   img: kapak/bebek.jpg }
+  - { key: hoodie, img: kapak/hoodie.jpg }
+  - { key: bags,   img: kapak/canta-kalemlik.jpg }
+  - { key: spa,    img: kapak/deniz-spa.jpg }
 # açılış: sırayla geçen görseller (file yoksa fallback; ikisi de yoksa sahne atlanır)
 hero_slides:
   - { file: hero/01-el-iscilik,      fallback: "" }
