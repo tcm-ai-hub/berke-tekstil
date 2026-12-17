@@ -283,6 +283,9 @@ products:
     - - Poncho
       - Hooded towel ponchos.
       - tiles/03-04-bebek-pancosu.webp
+    - - Baby bib
+      - Terry bib with bias binding, embroidered or plain.
+      - tiles/03-05-bebek-onlugu.webp
     care_h: What we pay attention to in babywear
     care:
     - - Fabric

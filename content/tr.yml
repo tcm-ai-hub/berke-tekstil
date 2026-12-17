@@ -283,6 +283,9 @@ products:
     - - Panço
       - Kapüşonlu havlu panço.
       - tiles/03-04-bebek-pancosu.webp
+    - - Bebek önlüğü
+      - Havlu önlük; biye kenarlı, nakışlı ya da düz.
+      - tiles/03-05-bebek-onlugu.webp
     care_h: Bebek tekstilinde dikkat ettiklerimiz
     care:
     - - Kumaş
