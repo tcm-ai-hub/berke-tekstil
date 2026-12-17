@@ -893,3 +893,28 @@ picture.bh-s img{width:100%;height:100%;object-fit:cover;object-position:inherit
 @media (max-width:900px){.bh-copy{padding-bottom:150px}}
 .coll-grid .ci-spa{grid-column:8 / span 5;grid-row:3;align-self:end}
 .ci-spa .ci-cap{margin-top:20px;padding:20px 0 0;border-bottom:0}
+
+/* v19 — collections: 55/45 alternating rows (overrides earlier .coll-grid layers) */
+.coll-rows{--cg:clamp(40px,3.6vw,56px);--rg:clamp(72px,6.6vw,96px);--off:clamp(60px,5.6vw,80px);display:flex;flex-direction:column;gap:var(--rg)}
+.coll-rows .cr{display:grid;column-gap:var(--cg);align-items:start}
+.coll-rows .cr-a{grid-template-columns:minmax(0,11fr) minmax(0,9fr)}
+.coll-rows .cr-b{grid-template-columns:minmax(0,9fr) minmax(0,11fr)}
+.coll-rows .cr>.ci{grid-column:auto;grid-row:auto;margin:0;align-self:start;width:auto}
+.coll-rows .cr-a>.ci:nth-child(2),.coll-rows .cr-b>.ci:nth-child(1){margin-top:var(--off)}
+.coll-rows .ci-img{aspect-ratio:5/4;background:var(--photo)}
+.coll-rows .ci-img img{width:100%;height:100%;object-fit:cover;transition:transform 400ms cubic-bezier(.22,.61,.36,1)}
+.coll-rows .ci:hover .ci-img img,.coll-rows .ci:focus-visible .ci-img img{transform:scale(1.025)}
+.coll-rows .ci-cap{margin-top:20px;padding:20px 0 0;border-top:1px solid var(--line-d);border-bottom:0}
+.coll-rows .ci-go{transition:transform 400ms cubic-bezier(.22,.61,.36,1),color 400ms cubic-bezier(.22,.61,.36,1)}
+.coll-rows>.ci-own{margin:0;grid-column:auto;grid-row:auto;align-self:auto;border:1px solid var(--line-d);padding:0 28px;transition:border-color 400ms,background 400ms}
+.coll-rows>.ci-own .ci-cap{border-top:0;margin-top:0;padding:28px 0}
+@media (min-width:768px) and (max-width:1023px){
+  .coll-rows{--cg:clamp(24px,3.2vw,32px);--rg:64px;--off:32px}
+  .coll-rows .cr-a,.coll-rows .cr-b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:767px){
+  .coll-rows{--rg:clamp(40px,11vw,48px);--off:0px}
+  .coll-rows .cr{grid-template-columns:minmax(0,1fr) !important;row-gap:var(--rg)}
+  .coll-rows .ci-cap{margin-top:16px;padding-top:16px}
+}
+@media (prefers-reduced-motion:reduce){.coll-rows .ci:hover .ci-img img,.coll-rows .ci:focus-visible .ci-img img{transform:none}}

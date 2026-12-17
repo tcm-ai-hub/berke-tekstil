@@ -43,12 +43,18 @@
 <section class="coll" id="products">
 <div class="wrap">
 <div class="coll-head"><p class="eyebrow">{{ X.coll_e }}</p><h2 class="h2 serif">{{ X.coll_h }}</h2><p class="coll-p">{{ X.coll_p }}</p></div>
-<div class="coll-grid">
-{% for p in S.products %}{% set P = L.products[p.key] %}
-<a href="{{ purl(lang, p.key) }}" class="ci ci-{{ p.key }}{% if not p.img %} ci-text{% endif %}">
-{% if p.img %}<span class="ci-img"><img src="/assets/media/{{ p.img }}" alt="{{ P.name }}" loading="lazy"></span>{% endif %}
-<span class="ci-cap"><span class="ci-n">{{ '%02d' % loop.index }}</span><b>{{ P.name }}</b><span class="ci-d">{{ P.short }}</span><span class="ci-go" aria-hidden="true">→</span></span>
+<div class="coll-rows">
+{% set rows = [('home','hotel','cr-a'), ('baby','hoodie','cr-b'), ('spa','bags','cr-a')] %}
+{% set imgs = {} %}{% for p in S.products %}{% set _ = imgs.update({p.key: p.img}) %}{% endfor %}
+{% for a, b, side in rows %}{% set row = loop.index0 %}
+<div class="cr {{ side }}">
+{% for key in [a, b] %}{% set P = L.products[key] %}
+<a href="{{ purl(lang, key) }}" class="ci ci-{{ key }}">
+<span class="ci-img"><img src="/assets/media/{{ imgs[key] }}" alt="{{ P.name }}" width="1200" height="960" loading="lazy" decoding="async"></span>
+<span class="ci-cap"><span class="ci-n">{{ '%02d' % (row * 2 + loop.index) }}</span><b>{{ P.name }}</b><span class="ci-d">{{ P.short }}</span><span class="ci-go" aria-hidden="true">→</span></span>
 </a>
+{% endfor %}
+</div>
 {% endfor %}
 <a href="#rfq" class="ci ci-own"><span class="ci-cap"><span class="ci-n">+</span><b>{{ X.coll_own_t }}</b><span class="ci-d">{{ X.coll_own_d }}</span><span class="ci-go" aria-hidden="true">→</span></span></a>
 </div>
