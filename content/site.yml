@@ -2,7 +2,7 @@
 # Bu dosyadaki bir alanı değiştirip main'e kaydettiğinizde site 1-2 dakika içinde güncellenir.
 
 brand: Berke Tekstil
-base_url: "https://berketekstil.com"
+base_url: "https://berketextile.com"
 languages: [tr, en]          # Almanca için content/de.yml ekleyip buraya "de" yazın
 
 company:
