@@ -237,16 +237,16 @@ products:
     tiles:
     - - Yatak tekstili
       - Nevresim, çarşaf ve yastık kılıfı.
-      - ''
+      - tiles/01-01-yatak-tekstili.webp
     - - Banyo
       - Havlu ve bornoz, nakışlı ya da düz.
-      - monogram.jpg
+      - tiles/01-02-banyo.webp
     - - Masa ve mutfak
       - Masa örtüsü, peçete ve mutfak tekstili.
-      - ''
+      - tiles/01-03-masa-ve-mutfak.webp
     - - Dekoratif
       - Yastık, örtü ve tamamlayıcı parçalar.
-      - ''
+      - tiles/01-04-dekoratif.webp
     options:
     - - Kumaş
       - Koleksiyonunuza göre seçilir, numuneyle onaylanır.
@@ -273,16 +273,16 @@ products:
     tiles:
     - - Müslin ve kundak
       - Çok katlı müslin örtü ve kundak.
-      - baby-muslin-tile.jpg
+      - tiles/03-01-muslin-ve-kundak.webp
     - - Battaniye
       - Hafif müslin ve pamuk battaniye.
-      - ''
+      - tiles/03-02-bebek-battaniyesi.webp
     - - Kese
       - Bebek banyosu için yumuşak kese.
-      - ''
+      - tiles/03-03-bebek-banyo-kesesi.webp
     - - Panço
       - Kapüşonlu havlu panço.
-      - ''
+      - tiles/03-04-bebek-pancosu.webp
     care_h: Bebek tekstilinde dikkat ettiklerimiz
     care:
     - - Kumaş
@@ -317,16 +317,16 @@ products:
     tiles:
     - - Hoodie
       - Kapüşonlu, cepli ya da cepsiz, fermuarlı ya da kapalı.
-      - ''
+      - tiles/04-01-hoodie.webp
     - - Sweatshirt
       - Bisiklet yaka, yarım fermuar ve oversize kalıplar.
-      - ''
+      - tiles/04-02-sweatshirt.webp
     - - Eşofman takımı
       - Üst ve alt aynı kumaş ve renkte.
-      - ''
+      - tiles/04-03-esofman-takimi.webp
     - - Kurumsal ve ekip serisi
       - Logolu ekip, etkinlik ve kulüp giyimi.
-      - ''
+      - tiles/04-04-kurumsal-ekip.webp
     options:
     - - Kalıp
       - Sizin kalıbınız ya da birlikte geliştirdiğimiz kalıp.
@@ -353,16 +353,16 @@ products:
     tiles:
     - - Bez çanta
       - Perakende, mağaza ve etkinlik çantaları.
-      - ''
+      - tiles/05-01-bez-canta.webp
     - - Kalemlik
       - Okul, ofis ve kırtasiye markaları için.
-      - ''
+      - tiles/05-02-kalemlik.webp
     - - Pouch ve necessaire
       - Makyaj, seyahat ve hediye setleri.
-      - ''
+      - tiles/05-03-pouch-necessaire.webp
     - - Kurumsal promosyon
       - Logolu set ve etkinlik serileri.
-      - ''
+      - tiles/05-04-kurumsal-promosyon.webp
     options:
     - - Kumaş
       - Bez, kanvas ve astarlı seçenekler; numuneyle onay.
@@ -389,16 +389,16 @@ products:
     tiles:
     - - Havlu seti
       - El, yüz, banyo ve havuz havlusu.
-      - towel.jpg
+      - tiles/02-01-otel-havlu-seti.webp
     - - Bornoz
       - Waffle ve havlu bornoz, logolu ya da düz.
-      - monogram.jpg
+      - tiles/02-02-otel-bornozu.webp
     - - Nevresim takımı
       - Nevresim, çarşaf ve yastık kılıfı.
-      - ''
+      - tiles/02-03-otel-nevresim-takimi.webp
     - - Terlik
       - Otel terliği, logolu ya da düz.
-      - ''
+      - tiles/02-04-otel-terligi.webp
     options:
     - - Nakış
       - Logo, monogram ve bordür; kendi atölyemizde.
@@ -423,16 +423,16 @@ products:
     tiles:
     - - Havlu panço
       - Kapüşonlu, çocuk ve yetişkin bedenleri; baskılı ya da düz.
-      - ''
+      - tiles/06-01-havlu-panco.webp
     - - Sauna eteği
       - Cepli, nakışlı ya da düz; farklı renklerde.
-      - ''
+      - tiles/06-02-sauna-etegi.webp
     - - Baskı
       - Karakter ve desen baskısı.
-      - ''
+      - tiles/06-03-desen-baski.webp
     - - Nakış
       - İsim, logo ve yazı nakışı.
-      - ''
+      - tiles/06-04-nakis.webp
     options:
     - - Nakış
       - Logo, monogram ve bordür; kendi atölyemizde.

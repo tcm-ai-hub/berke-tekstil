@@ -237,16 +237,16 @@ products:
     tiles:
     - - Bed linen
       - Duvet covers, sheets and pillowcases.
-      - ''
+      - tiles/01-01-yatak-tekstili.webp
     - - Bath
       - Towels and bathrobes, embroidered or plain.
-      - monogram.jpg
+      - tiles/01-02-banyo.webp
     - - Table & kitchen
       - Tablecloths, napkins and kitchen textiles.
-      - ''
+      - tiles/01-03-masa-ve-mutfak.webp
     - - Decorative
       - Cushions, throws and finishing pieces.
-      - ''
+      - tiles/01-04-dekoratif.webp
     options:
     - - Fabric
       - Chosen for your collection, approved with a sample.
@@ -273,16 +273,16 @@ products:
     tiles:
     - - Muslin & swaddle
       - Multi-layer muslin wraps and swaddles.
-      - baby-muslin-tile.jpg
+      - tiles/03-01-muslin-ve-kundak.webp
     - - Blanket
       - Light muslin and cotton blankets.
-      - ''
+      - tiles/03-02-bebek-battaniyesi.webp
     - - Bath mitt
       - Soft mitts for baby bath time.
-      - ''
+      - tiles/03-03-bebek-banyo-kesesi.webp
     - - Poncho
       - Hooded towel ponchos.
-      - ''
+      - tiles/03-04-bebek-pancosu.webp
     care_h: What we pay attention to in babywear
     care:
     - - Fabric
@@ -317,16 +317,16 @@ products:
     tiles:
     - - Hoodies
       - Pocket or no pocket, zip-up or pullover.
-      - ''
+      - tiles/04-01-hoodie.webp
     - - Sweatshirts
       - Crew neck, half-zip and oversized fits.
-      - ''
+      - tiles/04-02-sweatshirt.webp
     - - Tracksuits
       - Top and bottom in matching fabric and colour.
-      - ''
+      - tiles/04-03-esofman-takimi.webp
     - - Corporate & teamwear
       - Logo team, event and club wear.
-      - ''
+      - tiles/04-04-kurumsal-ekip.webp
     options:
     - - Pattern
       - Your own pattern or one we develop together.
@@ -353,16 +353,16 @@ products:
     tiles:
     - - Tote bags
       - Retail, store and event bags.
-      - ''
+      - tiles/05-01-bez-canta.webp
     - - Pencil cases
       - For school, office and stationery brands.
-      - ''
+      - tiles/05-02-kalemlik.webp
     - - Pouches
       - Make-up, travel and gift sets.
-      - ''
+      - tiles/05-03-pouch-necessaire.webp
     - - Corporate promotional
       - Logo sets and event series.
-      - ''
+      - tiles/05-04-kurumsal-promosyon.webp
     options:
     - - Fabric
       - Cotton, canvas and lined options; approved with a sample.
@@ -389,16 +389,16 @@ products:
     tiles:
     - - Towel set
       - Hand, face, bath and pool towels.
-      - towel.jpg
+      - tiles/02-01-otel-havlu-seti.webp
     - - Bathrobe
       - Waffle and terry robes, plain or with logo.
-      - monogram.jpg
+      - tiles/02-02-otel-bornozu.webp
     - - Duvet cover set
       - Duvet covers, sheets and pillowcases.
-      - ''
+      - tiles/02-03-otel-nevresim-takimi.webp
     - - Slippers
       - Hotel slippers, plain or with logo.
-      - ''
+      - tiles/02-04-otel-terligi.webp
     options:
     - - Embroidery
       - Logos, monograms and borders, in our own atelier.
@@ -423,16 +423,16 @@ products:
     tiles:
     - - Towel poncho
       - Hooded, kids and adult sizes; printed or plain.
-      - ''
+      - tiles/06-01-havlu-panco.webp
     - - Sauna wrap
       - With pocket, embroidered or plain; in several colours.
-      - ''
+      - tiles/06-02-sauna-etegi.webp
     - - Print
       - Character and pattern printing.
-      - ''
+      - tiles/06-03-desen-baski.webp
     - - Embroidery
       - Name, logo and lettering embroidery.
-      - ''
+      - tiles/06-04-nakis.webp
     options:
     - - Embroidery
       - Logos, monograms and borders, in our own atelier.
