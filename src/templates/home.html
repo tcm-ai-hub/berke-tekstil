@@ -1,57 +1,44 @@
 {% extends "base.html" %}
 {% from "_rfq.html" import rfq with context %}
-{% set F = L.film %}{% set X = L.lux %}
+{% from "_process.html" import process with context %}
+{% from "_media.html" import pic with context %}
+{% set X = L.lux %}
 {% block bodyclass %}home{% endblock %}
 {% block main %}
 {% set B = L.brand %}
+{# 01 · Hero #}
 <section id="top" class="bh">
 <div class="bh-in">
 <div class="bh-copy">
 <p class="eyebrow">{{ B.eyebrow }}</p>
-<h1 class="bh-h">{% for l in B.h %}<span>{{ l }}</span>{% endfor %}</h1>
+<h1 class="bh-h">{% for l in B.h %}<span>{{ l }}</span>{% if not loop.last %} {% endif %}{% endfor %}</h1>
 <p class="bh-lead">{{ B.lead }}</p>
-<div class="actions"><a href="#rfq" class="btn btn-red">{{ B.cta }}</a><a href="#services" class="u">{{ B.cta2 }}</a></div>
+<div class="actions"><a href="#rfq" class="btn btn-red">{{ B.cta }}</a><a href="#products" class="u">{{ B.cta2 }}</a></div>
 </div>
-<figure class="bh-img" data-slides>{% set ns = namespace(n=0) %}{% for sl in S.hero_slides %}{% set m = media(sl.file) %}{% set src = m.src if m else sl.fallback %}{% if src %}{% set ns.n = ns.n + 1 %}{% set mob = media(sl.file ~ "-m") %}<picture class="bh-s{% if ns.n == 1 %} on{% endif %}" data-cap="{{ B.slides[loop.index0] }}">{% if mob %}<source media="(max-width: 900px)" srcset="/assets/media/{{ mob.src }}">{% endif %}<img src="/assets/media/{{ src }}" alt="{{ B.slides[loop.index0] }}"{% if ns.n == 1 %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></picture>{% endif %}{% endfor %}
+<figure class="bh-img" data-slides>{% set ns = namespace(n=0) %}{% for sl in S.hero_slides %}{% set m = media(sl.file) %}{% set src = m.src if m else sl.fallback %}{% if src %}{% set ns.n = ns.n + 1 %}{% set mob = media(sl.file ~ "-m") %}<picture class="bh-s{% if ns.n == 1 %} on{% endif %}" data-cap="{{ B.slides[loop.index0] }}">{% if mob %}{% set mw = webp_srcset('media/' ~ mob.src) %}{% if mw %}<source media="(max-width: 900px)" type="image/webp" srcset="{{ mw }}">{% endif %}<source media="(max-width: 900px)" srcset="/assets/media/{{ mob.src }}">{% endif %}{% set dw = webp_srcset('media/' ~ src) %}{% if dw %}<source type="image/webp" srcset="{{ dw }}">{% endif %}<img src="/assets/media/{{ src }}" alt="{{ B.slides[loop.index0] }}" width="1920" height="1080"{% if ns.n == 1 %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async"></picture>{% endif %}{% endfor %}
 <figcaption class="bh-cap" aria-hidden="true"><span class="bh-cap-t">{{ B.slides[0] }}</span><span class="bh-dots"></span></figcaption></figure>
 </div>
 </section>
 
-<section class="lx-facts">
+{# 02 · Heritage — verified figures only #}
+<section class="x-facts" aria-label="{{ X.facts_h }}">
 <div class="wrap">
-<h2 class="serif">{{ X.facts_h }}</h2>
-<ul>{% for n, t in X.facts %}<li><span class="serif">{{ n }}</span>{{ t }}</li>{% endfor %}</ul>
+<p class="x-facts-l">{{ X.facts_h }}</p>
+<dl>{% for n, t in X.facts %}<div><dt>{{ n }}</dt><dd>{{ t }}</dd></div>{% endfor %}</dl>
 </div>
 </section>
 
-{% set V = L.services %}
-<section class="svc" id="services" aria-labelledby="svc-h">
+{# 03 · Collections #}
+<section class="coll" id="products" aria-labelledby="coll-h">
 <div class="wrap">
-<div class="svc-head"><div><p class="eyebrow">{{ V.eyebrow }}</p><h2 class="h2 serif" id="svc-h">{{ V.h }}</h2></div><p class="svc-note">{{ V.note }}</p></div>
-<ol class="svc-grid">{% for t, d in V['items'] %}<li><span class="svc-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ol>
-</div>
-</section>
-{% set R = L.process %}
-<section class="proc" id="about">
-<div class="wrap proc-in">
-<div class="proc-head"><p class="eyebrow">{{ R.eyebrow }}</p><h2 class="h2 serif">{{ R.h }}</h2><p class="lead">{{ R.lead }}</p></div>
-<ol class="proc-list">{% for t, o in L.quality.steps %}<li class="rv"><span class="proc-n">{{ '%02d' % loop.index }}</span><div><h3>{{ t }}</h3><p><b>{{ R.you_get }}</b> {{ o }}</p></div></li>{% endfor %}</ol>
-</div>
-</section>
-
-
-<section class="coll" id="products">
-<div class="wrap">
-<div class="coll-head"><p class="eyebrow">{{ X.coll_e }}</p><h2 class="h2 serif">{{ X.coll_h }}</h2><p class="coll-p">{{ X.coll_p }}</p></div>
+<div class="coll-head"><p class="eyebrow">{{ X.coll_e }}</p><h2 class="h2 serif" id="coll-h">{{ X.coll_h }}</h2><p class="coll-p">{{ X.coll_p }}</p></div>
 <div class="coll-rows">
-{% set rows = [('home','hotel','cr-a'), ('baby','hoodie','cr-b'), ('spa','bags','cr-a')] %}
-{% set imgs = {} %}{% for p in S.products %}{% set _ = imgs.update({p.key: p.img}) %}{% endfor %}
-{% for a, b, side in rows %}{% set row = loop.index0 %}
-<div class="cr {{ side }}">
-{% for key in [a, b] %}{% set P = L.products[key] %}
-<a href="{{ purl(lang, key) }}" class="ci ci-{{ key }}">
-<span class="ci-img"><img src="/assets/media/{{ imgs[key] }}" alt="{{ P.name }}" width="1200" height="960" loading="lazy" decoding="async"></span>
-<span class="ci-cap"><span class="ci-n">{{ '%02d' % (row * 2 + loop.index) }}</span><b>{{ P.name }}</b><span class="ci-d">{{ P.short }}</span><span class="ci-go" aria-hidden="true">→</span></span>
+{% for row in S.products|batch(2) %}{% set r = loop.index0 %}
+<div class="cr {{ 'cr-b' if r % 2 else 'cr-a' }}">
+{% for p in row %}{% set P = L.products[p.key] %}
+<a href="{{ purl(lang, p.key) }}" class="ci ci-{{ p.key }}">
+<span class="ci-img">{{ pic('media/' ~ p.img, P.name, '(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 50vw, 760px', 1200, 960) }}</span>
+<span class="ci-cap"><span class="ci-n">{{ '%02d' % (r * 2 + loop.index) }}</span><b>{{ P.name }}</b><span class="ci-d">{{ P.short }}</span><span class="ci-go" aria-hidden="true">→</span></span>
 </a>
 {% endfor %}
 </div>
@@ -61,19 +48,77 @@
 </div>
 </section>
 
-{% set O = L.own %}
-<section class="own" id="quality">
-<div class="wrap own-in"><p class="eyebrow">{{ O.eyebrow }}</p><h2 class="own-h">{{ O.h }}</h2><p class="lead">{{ O.p }}</p></div>
-</section>
-
-<section class="lx-close">
-<div class="wrap lx-close-c">
-<h2 class="serif">{{ X.close_h }}</h2>
-<p>{{ X.close_p }}</p>
-<a href="#rfq" class="btn btn-paper">{{ X.close_cta }}</a>
+{# 04 · Manufacturing capabilities #}
+{% set V = L.services %}
+<section class="x-cap" id="services" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="x-head x-head-split">
+<div><p class="eyebrow">{{ V.eyebrow }}</p><h2 class="x-h2" id="svc-h">{{ V.h }}</h2></div>
+<p class="x-lead">{{ V.note }}</p>
+</div>
+<ol class="x-cap-list">{% for t, d in V['items'] %}<li><span class="x-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ol>
+<div class="x-split">
+<div><h3 class="x-h3">{{ V.you_h }}</h3><ul class="x-list">{% for i in V.you %}<li>{{ i }}</li>{% endfor %}</ul></div>
+<div><h3 class="x-h3">{{ V.we_h }}</h3><ul class="x-list">{% for i in V.we %}<li>{{ i }}</li>{% endfor %}</ul></div>
+</div>
 </div>
 </section>
 
-<span id="planner"></span>
+{# 05 · Our story — text-only until authentic workshop photography is supplied #}
+{% set A = L.about %}
+<section class="x-about" id="about" aria-labelledby="about-h">
+<div class="wrap x-about-in">
+<div><p class="eyebrow">{{ A.eyebrow }}</p><h2 class="x-h2" id="about-h">{{ A.h }}</h2></div>
+<div class="x-about-body">{% for para in A.body %}<p{% if loop.first %} class="x-first"{% endif %}>{{ para }}</p>{% endfor %}</div>
+</div>
+</section>
+
+{# 06 · Production process #}
+{{ process() }}
+
+{# 07 · Quality assurance — verified practices; additional facts render only when filled in site.yml #}
+{% set Q = L.qa %}{% set VF = S.verified or {} %}
+<section class="x-qa" id="quality" aria-labelledby="qa-h">
+<div class="wrap">
+<div class="x-head x-head-split">
+<div><p class="eyebrow">{{ Q.eyebrow }}</p><h2 class="x-h2" id="qa-h">{{ Q.h }}</h2></div>
+<p class="x-lead">{{ Q.p }}</p>
+</div>
+<dl class="x-rows x-rows-2">{% for t, d in Q.points %}<div><dt>{{ t }}</dt><dd>{{ d }}</dd></div>{% endfor %}</dl>
+{% set vrows = [] %}{% for k, lab in [('capacity', Q.v_capacity), ('markets', Q.v_markets), ('equipment', Q.v_equipment), ('factory_size', Q.v_factory)] %}{% if VF[k] and VF[k][lang] %}{% set _ = vrows.append((lab, VF[k][lang])) %}{% endif %}{% endfor %}
+{% set certs = [] %}{% for c in (VF.certificates or []) %}{% if c.file and asset_exists(c.file) %}{% set _ = certs.append(c) %}{% endif %}{% endfor %}
+{% if vrows or certs %}<dl class="x-rows x-verified">{% for lab, val in vrows %}<div><dt>{{ lab }}</dt><dd>{{ val }}</dd></div>{% endfor %}{% if certs %}<div><dt>{{ Q.v_certs }}</dt><dd>{% for c in certs %}<a class="u" href="/assets/{{ c.file }}" target="_blank" rel="noopener">{{ c.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd></div>{% endif %}</dl>{% endif %}
+</div>
+</section>
+
+{# 08 · Selected projects — hidden until approved projects exist #}
+{% set PJ = (S.projects or [])|selectattr('img')|list %}{% if PJ %}
+<section class="x-proj" id="projects" aria-labelledby="proj-h">
+<div class="wrap">
+<div class="x-head"><p class="eyebrow">{{ L.projects.eyebrow }}</p><h2 class="x-h2" id="proj-h">{{ L.projects.h }}</h2></div>
+<ul class="x-proj-list">{% for pj in PJ %}<li><img src="/assets/media/{{ pj.img }}" alt="{{ pj[lang].t }}" loading="lazy" decoding="async" width="1200" height="960"><h3>{{ pj[lang].t }}</h3><p>{{ pj[lang].d }}</p></li>{% endfor %}</ul>
+</div>
+</section>
+{% endif %}
+
+{# 09 · Fronte Home — secondary to the B2B story #}
+{% set O = L.own %}
+<section class="x-own" id="fronte" aria-labelledby="own-h">
+<div class="wrap x-own-in">
+<div><p class="eyebrow">{{ O.eyebrow }}</p><p class="x-own-name">{{ O.name }}</p></div>
+<div><h2 class="x-h3 x-own-h" id="own-h">{{ O.h }}</h2><p>{{ O.p }}</p></div>
+</div>
+</section>
+
+{# 10 · FAQ #}
+{% set FQ = L.faq %}
+<section class="x-faq" id="faq" aria-labelledby="faq-h">
+<div class="wrap x-faq-in">
+<div><p class="eyebrow">{{ FQ.eyebrow }}</p><h2 class="x-h2" id="faq-h">{{ FQ.h }}</h2></div>
+<div class="x-faq-list">{% for q, a in FQ['items'] %}<details><summary><span>{{ q }}</span></summary><p>{{ a }}</p></details>{% endfor %}</div>
+</div>
+</section>
+
+{# 11 · Sample & quotation form #}
 {{ rfq() }}
 {% endblock %}

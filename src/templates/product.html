@@ -1,43 +1,46 @@
 {% extends "base.html" %}
 {% from "_rfq.html" import rfq with context %}
+{% from "_process.html" import process with context %}
+{% from "_media.html" import pic with context %}
 {% block main %}
+{# 1–2 · Category introduction and photography #}
 <section class="wrap p-top">
 <nav class="crumb" aria-label="Breadcrumb"><a href="{{ home }}">{{ L.ui.crumb_home }}</a><span aria-hidden="true">/</span><a href="{{ home }}#products">{{ L.nav.collections }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ P.name }}</span></nav>
 <div class="p-hero">
 <div class="p-copy">
-<p class="eyebrow">{{ L.ui.group }} 0{{ idx }}</p>
+<p class="eyebrow">{{ L.ui.group }} {{ '%02d' % idx }}</p>
 <h1 class="serif">{{ P.name }}</h1>
 <p class="lead">{{ P.lead }}</p>
-<div class="actions"><a href="#rfq" class="btn btn-ink">{{ L.nav.talk }}</a><a href="#options" class="u">{{ L.ui.see_options }}</a></div>
+<div class="actions"><a href="#rfq" class="btn btn-ink">{{ L.brand.cta }}</a><a href="#specs" class="u">{{ L.ui.see_options }}</a></div>
 </div>
-{% set himg = P.hero_img or prod.img %}{% if himg %}<img class="p-media" src="/assets/media/{{ himg }}" alt="{{ P.name }}">{% else %}<div class="p-media type-tile"><span class="serif">{{ P.name }}</span></div>{% endif %}
+{% set himg = P.hero_img or prod.img %}{% if himg %}{{ pic('media/' ~ himg, P.name, '(max-width: 900px) calc(100vw - 40px), 760px', 1200, 960, cls='p-media', lazy=False, high=True) }}{% endif %}
 </div>
 </section>
 
-<section class="sec paper2"><div class="wrap">
-<div class="sec-head"><h2 class="h2 serif">{{ L.ui.areas }}</h2></div>
-<div class="tiles{% if P.tiles|length == 5 %} t5{% endif %}">{% for t, d, img in P.tiles %}<div class="tile">{% if img %}<img src="/assets/media/{{ img }}" alt="{{ t }}" loading="lazy">{% else %}<div class="type-tile"><span class="serif">{{ t }}</span></div>{% endif %}<h3>{{ t }}</h3><p>{{ d }}</p></div>{% endfor %}</div>
-</div></section>
-
-{% if P.care %}<section class="sec"><div class="wrap">
-<img class="wide" src="/assets/media/baby-accessories-wide.jpg" alt="" loading="lazy">
-<div class="sec-head" style="margin-top:72px"><h2 class="h2 serif">{{ P.care_h }}</h2></div>
-<div class="care">{% for h, p in P.care %}<div><h3>{{ h }}</h3><p>{{ p }}</p></div>{% endfor %}</div>
+{# 3 · Available product types #}
+{% if P.tiles %}<section class="sec paper2 x-types" aria-labelledby="types-h"><div class="wrap">
+<div class="sec-head"><h2 class="h2 serif" id="types-h">{{ L.ui.areas }}</h2></div>
+<ul class="tiles{% if P.tiles|length == 5 %} t5{% endif %}">{% for t, d, img in P.tiles %}<li class="tile">{% if img %}<img src="/assets/media/{{ img }}" alt="{{ P.name }}: {{ t }}" width="800" height="1000" loading="lazy" decoding="async">{% endif %}<h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ul>
 </div></section>{% endif %}
 
-<section id="options" class="sec{% if not P.care %}{% endif %}"><div class="wrap opts-grid">
+{# 4–5 · Specifications and customisation — verified rows only; unknown values become inquiry rows #}
+{% set SF = L.spec_fields %}{% set SU = L.spec_ui %}
+{% if P.specs %}<section id="specs" class="sec x-specs" aria-labelledby="specs-h"><div class="wrap opts-grid">
 <div>
-<p class="eyebrow">{{ L.ui.options_e }}</p>
-<h2 class="h2 serif">{{ L.ui.options_h }}</h2>
-<dl class="opts">{% for k, v in P.options %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+<p class="eyebrow">{{ SU.eyebrow }}</p>
+<h2 class="h2 serif" id="specs-h">{{ SU.h }}</h2>
+<dl class="x-rows">{% for k, v in P.specs %}<div><dt>{{ SF[k] if k in SF else k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+<div><dt>{{ SF.quality_control }}</dt><dd>{{ SU.qc }}</dd></div>
+<div class="x-ask"><dt>{{ SF.moq }}</dt><dd><a href="#rfq">{{ SU.moq_cta }}</a></dd></div>
+<div class="x-ask"><dt>{{ SU.lead_label }}</dt><dd><a href="#rfq">{{ SU.lead_cta }}</a></dd></div>
+</dl>
 </div>
-<figure class="opts-media"><video data-loop src="/assets/media/stitch.mp4" poster="/assets/media/stitch-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video></figure>
-</div></section>
+<figure class="opts-media"><video data-loop src="/assets/media/stitch.mp4" poster="/assets/media/stitch-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure>
+</div></section>{% endif %}
 
-<section class="sec paper2" style="padding-top:72px;padding-bottom:72px"><div class="wrap">
-<p class="eyebrow">{{ L.process.eyebrow }}</p>
-<ol class="process compact">{% for t, d, g in L.process.steps %}<li><span class="n serif">{{ loop.index }}</span><h3>{{ t }}</h3></li>{% endfor %}</ol>
-</div></section>
+{# 6 · Production process (compact) #}
+{{ process(compact=True) }}
 
+{# 7 · Sample and quotation #}
 {{ rfq(prod.key) }}
 {% endblock %}

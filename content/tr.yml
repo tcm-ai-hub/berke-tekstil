@@ -1,7 +1,7 @@
 lang: tr
 meta:
   home_title: Berke Tekstil · Fason ve private label tekstil üretimi, Denizli
-  home_desc: 'Denizli’de private label ve fason tekstil üretimi: ev tekstili, bebek giyim, hoodie ve sweatshirt, çanta ve kalemlik, otel ve banyo. Fikirden numuneye, kumaştan bitmiş ürüne.'
+  home_desc: 'Denizli’de fason ve private label tekstil üretimi: ev tekstili, otel ve banyo, bebek tekstili, hoodie ve sweatshirt, deniz ve spa, çanta ve kalemlik. Kumaş seçiminden numuneye, dikimden sevkiyata.'
 ui:
   skip: İçeriğe geç
   menu: Menü
@@ -12,10 +12,8 @@ ui:
   crumb_home: Ana Sayfa
   crumb_products: Ürünler
   group: Ürün grubu
-  areas: Koleksiyon alanları
-  options_e: Kumaş, uygulama ve marka
-  options_h: Markanıza göre ayarlanan her detay.
-  see_options: Seçenekleri görün
+  areas: Ürün çeşitleri
+  see_options: Teknik bilgileri görün
   process: Süreç
   pause: Durdur
   play: Oynat
@@ -24,203 +22,60 @@ nav:
   products: Ürünler
   planner: Numune planla
   about: Hakkımızda
-  quality: Kalite ve süreç
+  quality: Kalite
   contact: İletişim
   collections: Koleksiyonlar
   production: Üretim
   talk: Projenizi konuşalım
-hero:
-  kicker: Ev tekstili · Bebek giyim · Hoodie & sweatshirt · Çanta & kalemlik · Otel tekstili
-  place: Denizli, Türkiye
-  h1: Markanız için, baştan sona.
-  lead: Fikirden numuneye, kumaştan bitmiş ürüne; markanız için tekstil koleksiyonları üretiyoruz.
-  cta_primary: Numune iste
-  cta_secondary: Ürünleri keşfet
-  chapters_title: Pamuktan ürüne
-  chapters:
-    cotton: Pamuk
-    fiber: Lif
-    yarn: İplik
-    weaving: Dokuma
-    fabric: Kumaş
-    cutting: Kesim
-    sewing: Dikim ve nakış
-    product: Ürün
-    packing: Paket
-  eyebrow: FASON VE PRIVATE LABEL TEKSTİL ÜRETİMİ · DENİZLİ
-  cta_collections: Koleksiyonları keşfet
-  cta_talk: Projenizi konuşalım
-  pause: Videoyu durdur
-  play: Videoyu oynat
-  tagline: Tasarım. Numune. Teslim.
+  faq: SSS
 quick:
   eyebrow: Hızlı numune talebi
-  h: Dosyanızı bırakın, sizi hemen arayalım.
-  p: Üç alan, bir dakika. Ar-Ge dosyanızı, çiziminizi ya da ürün fotoğrafınızı ekleyin; numune planı için en kısa sürede dönüş yapalım.
+  h: Kısa yoldan numune talebi
+  p: Ürün grubunu, adınızı ve telefonunuzu bırakın; numune planı için sizi arayalım.
   group: Ürün grubu
   name: Ad / Firma
-  phone: Telefon (WhatsApp)
+  phone: Telefon
   file: Dosya (isteğe bağlı)
-  send: Numunemi başlat
+  send: Talebi gönder
   or: ya da
-  wa: WhatsApp'tan gönder
+  wa: WhatsApp’tan gönder
   wa_text: Merhaba, numune için ürünümü/tasarımımı göndermek istiyorum.
-home:
-  products_eyebrow: Ürünler
-  products_h:
-  - 'Evden bebeğe, hoodie''den kalemliğe:'
-  - tek üretim ortağı.
-  products_intro: Tek bir ürün grubu yapmıyoruz. Markanızın koleksiyonunu aynı masada, aynı takvimle üretiyoruz.
-  custom_h: Aradığınız ürün listede yok mu?
-  custom_p: Tasarımınızı ya da örnek ürününüzü gönderin; üretilebilirliğini birlikte değerlendirip numunesini çıkaralım.
-  custom_cta: Tasarımımı göndereyim
-planner:
-  eyebrow: Numune planla
-  h:
-  - Ne üretmek istediğinizi seçin,
-  - gerisini birlikte planlayalım.
-  lead: Dört kısa seçim yapın; numune için sizden neye ihtiyacımız olduğunu hemen görün. Seçimleriniz teklif formuna otomatik aktarılır.
-  q_product: Ürün grubu
-  q_decor: Uygulama
-  q_qty: Tahmini adet
-  q_have: Elinizde ne var?
-  decor:
-  - Nakış
-  - Baskı
-  - Dokuma etiket
-  - Uygulama yok
-  qty:
-  - 100 – 500
-  - 500 – 2.000
-  - 2.000 +
-  - Henüz bilmiyorum
-  have:
-  - label: Tasarım / çizim
-    needs:
-    - Ön ve arka çizim ya da görsel
-    - Ölçü ya da beden bilgisi
-    - Renk ve kumaş tercihi
-  - label: Teknik föy
-    needs:
-    - Teknik föy (PDF)
-    - Beden tablosu
-    - Aksesuar ve etiket detayları
-  - label: Örnek ürün
-    needs:
-    - Örnek ürünün fotoğrafları
-    - Değişmesini istediğiniz noktalar
-    - Örneği kargoyla gönderme bilgisi
-  - label: Sadece fikir
-    needs:
-    - Referans görseller
-    - Hedef pazar ve fiyat aralığı
-    - Kullanım amacı
-  summary_h: Numune talebiniz
-  needs_h: Bizden istenecekler
-  cta: Bu bilgilerle numune iste
-  fine: Adet ve süreler ürüne göre değişir; kesin bilgi numune görüşmesinde verilir.
-heritage:
-  eyebrow: Hakkımızda
-  year_caption: yılından beri Denizli tekstilinde
-  h: Denizli'nin tekstil birikimi, bugünün markaları için.
-  story:
-  - Deneyimimizi 1995'ten bu yana Denizli'nin öncü tekstil firmalarında edindik; 2015'te Berke Tekstil adı altında birleştirdik.
-  - Bugün markalar için tasarımdan sevkiyata üretim yapıyor, kendi ev tekstili markamız Fronte Home'u da büyütüyoruz. Bir ürünü neyin sattırdığını bu yüzden biliyoruz.
-  timeline:
-  - - '1995'
-    - Başlangıç
-    - Denizli'nin öncü tekstil firmalarında üretim deneyimi.
-  - - '2015'
-    - Berke Tekstil
-    - Deneyim kendi markamız altında birleşti; fason ve private label üretim.
-  - - Bugün
-    - Fronte Home
-    - Kendi ev tekstili markamız; kumaşı ve bitişi gerçek müşteride test ettiğimiz alan.
-  - - '2027'
-    - Heimtextil, Frankfurt
-    - 12–15 Ocak 2027'de numunelerimizle fuardayız. Görüşme için bize yazın.
-  cta: Fuarda görüşelim
-quality:
-  eyebrow: Kalite ve süreç
-  h: Her adımı görürsünüz.
-  lead: Numune onayı, üretim ilerlemesi, kontrol sonuçları ve sevkiyat durumu size düzenli olarak raporlanır.
-  you_get: Size gelen
-  steps:
-  - - İhtiyaç ve numune
-    - Numune fotoğrafları ve onay
-  - - Kumaş ve aksesuar
-    - Malzeme listesi
-  - - Üretim planı
-    - Termin planı
-  - - Ara kontroller
-    - Ara kontrol sonuçları
-  - - Final kontrol ve paket
-    - Final kontrol raporu
-  - - Sevkiyat
-    - Sevk ve kargo takip bilgisi
-  report_label: Örnek müşteri raporu
-  report_title: Sipariş · Hoodie serisi
-  report_badge: Temsili
-  report_rows:
-  - - Numune onayı
-    - Tamamlandı
-    - done
-  - - Kumaş ve aksesuar
-    - Tamamlandı
-    - done
-  - - Üretim planı
-    - Tamamlandı
-    - done
-  - - Ara kontroller
-    - Devam ediyor
-    - active
-  - - Final kontrol ve paket
-    - Bekliyor
-    - wait
-  - - Sevkiyat
-    - Bekliyor
-    - wait
-  report_h: Siparişiniz hiçbir aşamada görünmez olmaz.
-  report_p: 'Her adım tamamlandığında fotoğraflar ve kontrol sonuçlarıyla bilgi alırsınız. Kesimde kumaşı kalıba göre planlıyor, boşlukları aynı müşterinin diğer ürünleriyle değerlendiriyoruz: daha az fire, daha düşük maliyet.'
-sectors:
-  eyebrow: Kimlerle çalışıyoruz
-  h:
-  - Markadan otele,
-  - aynı özen.
-  lead: İstanbul'dan Almanya'ya, kendi koleksiyonunu üretecek bir ortak arayan markalarla çalışıyoruz.
-  items:
-  - - Ev tekstili markaları
-    - Yatak, banyo, masa ve dekoratif koleksiyonlar.
-  - - Bebek giyim markaları
-    - Müslin, body, tulum ve aksesuar.
-  - - Moda ve streetwear markaları
-    - Hoodie, sweatshirt ve takım.
-  - - Oteller ve konaklama
-    - Logolu havlu, bornoz ve yatak tekstili.
-  - - Kurumsal ve promosyon
-    - Çanta, kalemlik ve ekip giyimi.
-  - - E-ticaret markaları
-    - Tekli paket ve kargoya hazır sevkiyat.
-  markets: İstanbul · Almanya · Avrupa · Dünya
 rfq:
-  eyebrow: Numune iste
-  h: Tasarımınızı gönderin.
+  eyebrow: Numune ve teklif
+  h: Projenizi paylaşın.
   p: 'Elinizde ne varsa yeterli: çizim, teknik föy, örnek ürün fotoğrafı ya da sadece fikir. Size numune ve fiyat için dönelim.'
   title: Numune ve teklif formu
   company: Firma
   email: E-posta
-  phone: Telefon / WhatsApp
+  phone: Telefon
   group: Ürün grubu
   other: Diğer
   qty: Tahmini adet
   date: Hedef teslim tarihi
   file: Tasarım dosyası
-  file_note: PDF, AI, JPG, PNG ya da ZIP. Büyük dosyalar için WhatsApp veya e-posta da kullanabilirsiniz.
+  file_note: PDF, AI, JPG, PNG ya da ZIP; toplam en fazla 10 MB. Daha büyük dosyalar için e-posta kullanabilirsiniz.
   note: Proje notu
-  send: Numune talebini gönder
+  send: Talebi gönder
   l_phone: Telefon
   l_mail: E-posta
   l_addr: Adres
+  name: Ad soyad
+  req_note: '* ile işaretli alanlar zorunludur.'
+  optional: İsteğe bağlı
+  l_wa: WhatsApp
+  wa_link: WhatsApp’tan yazın
+  sending: Gönderiliyor…
+  ok: Teşekkürler. Talebiniz bize ulaştı; en kısa sürede dönüş yapacağız.
+  err: Talebiniz gönderilemedi. Lütfen tekrar deneyin ya da bize e-posta veya WhatsApp üzerinden ulaşın.
+  err_fix: Lütfen işaretli alanları kontrol edin.
+  err_required: Bu alan zorunludur.
+  err_email: Geçerli bir e-posta adresi girin.
+  err_phone: Geçerli bir telefon numarası girin.
+  err_size: Dosyaların toplam boyutu 10 MB’ı geçmemelidir.
+  err_type: 'Desteklenen dosya türleri: PDF, AI, JPG, PNG, ZIP.'
+  offline: Çevrimiçi form şu anda bağlı değil; talebiniz otomatik olarak iletilemez. Bilgilerinizi e-posta ile gönderebilir ya da WhatsApp’tan yazabilirsiniz.
+  offline_mail: E-posta ile gönder
+  mail_subject: Numune ve teklif talebi
 products:
   home:
     slug: ev-tekstili
@@ -247,28 +102,31 @@ products:
     - - Dekoratif
       - Yastık, örtü ve tamamlayıcı parçalar.
       - tiles/01-04-dekoratif.webp
-    options:
-    - - Kumaş
+    specs:
+    - - material
       - Koleksiyonunuza göre seçilir, numuneyle onaylanır.
-    - - Uygulama
+    - - colors
+      - Koleksiyon paletinize göre.
+    - - dimensions
+      - Ölçülerinize göre.
+    - - Nakış, baskı ve etiket
       - Nakış, baskı ve dokuma etiket; logo, monogram ve bordür.
-    - - Renk ve ölçü
-      - Koleksiyon paletinize ve ölçülerinize göre.
-    - - Ambalaj ve sevk
-      - Perakende ya da e-ticarete uygun paket, anlaşmalı kargo.
+    - - packaging
+      - Perakende ya da e-ticarete uygun paket; anlaşmalı kargo ile sevk.
   baby:
     slug: bebek-giyim
-    name: Bebek Giyim
-    short: Müslin, kundak, battaniye, kese ve panço. Kumaş, aksesuar ve etiket markanızla birlikte seçilir.
+    name: Bebek Tekstili
+    short: Müslin, kundak, battaniye, kese, panço ve önlük. Kumaş, aksesuar ve etiket markanızla birlikte seçilir.
     chips:
     - Müslin
     - Kundak
     - Battaniye
     - Kese
     - Panço
+    - Önlük
     title: Bebek Tekstili Üreticisi · Private Label · Berke Tekstil
-    desc: 'Türkiye''de private label bebek tekstili üretimi: müslin, kundak, battaniye, kese ve panço; markaya özel etiket ve ambalaj.'
-    lead: Bebek markaları için müslin, kundak, battaniye, kese ve panço üretimi. Cilde temas eden ürünlerde kumaş ve aksesuarı sizinle birlikte seçer, temiz dikiş ve markanıza özel etiketle teslim ederiz.
+    desc: 'Türkiye’de private label bebek tekstili üretimi: müslin, kundak, battaniye, kese, panço ve önlük; markaya özel etiket ve ambalaj.'
+    lead: Bebek markaları için müslin, kundak, battaniye, kese, panço ve önlük üretimi. Cilde temas eden ürünlerde kumaş ve aksesuarı sizinle birlikte seçer, temiz dikiş ve markanıza özel etiketle teslim ederiz.
     tiles:
     - - Müslin ve kundak
       - Çok katlı müslin örtü ve kundak.
@@ -283,27 +141,23 @@ products:
       - Kapüşonlu havlu panço.
       - tiles/03-04-bebek-pancosu.webp
     - - Bebek önlüğü
-      - Havlu önlük; biye kenarlı, nakışlı ya da düz.
+      - Yumuşak havlu dokulu, bağcıklı ve markanıza özel nakışlı bebek önlüğü.
       - tiles/03-05-bebek-onlugu.webp
-    care_h: Bebek tekstilinde dikkat ettiklerimiz
-    care:
-    - - Kumaş
-      - Pazarınızın istediği test ve belge taleplerini üretim planına baştan dahil ederiz.
+    specs:
+    - - material
+      - Kumaş ve aksesuar markanızla birlikte seçilir; pazarınızın test ve belge talepleri üretim planına baştan dahil edilir.
     - - Dikiş
       - Yumuşak ve düz dikiş bitişleri; iç etiketin yeri markanızla belirlenir.
     - - Aksesuar
       - Çıtçıt, düğme ve şeritlerin tedariki ve üretim içi kontrolü.
-    - - Nakış
+    - - embroidery
       - Müslin ve pamukta isim, monogram ve küçük motif.
-    options:
-    - - Set ve hediye
-      - Koleksiyon setleri ve kutulu hediye ambalajı.
-    - - Etiket
+    - - Renk ve desen
+      - Koleksiyon paletinize göre.
+    - - labeling
       - Marka, beden ve bakım etiketleri.
-    - - Renk ve baskı
-      - Koleksiyon paletinize göre renk ve desen.
-    - - E-ticaret
-      - Tekli paket ve kargoya hazır sevkiyat.
+    - - packaging
+      - Koleksiyon setleri, kutulu hediye ambalajı ya da e-ticaret için tekli paket.
   hoodie:
     slug: hoodie-sweatshirt
     name: Hoodie & Sweatshirt
@@ -329,17 +183,19 @@ products:
     - - Kurumsal ve ekip serisi
       - Logolu ekip, etkinlik ve kulüp giyimi.
       - tiles/04-04-kurumsal-ekip.webp
-    options:
+    specs:
     - - Kalıp
       - Sizin kalıbınız ya da birlikte geliştirdiğimiz kalıp.
-    - - Kumaş
-      - Tip ve gramaj tasarımınıza göre, numuneyle onaylanır.
-    - - Uygulama
+    - - material
+      - Kumaş tipi ve gramajı tasarımınıza göre belirlenir, numuneyle onaylanır.
+    - - Nakış, baskı ve yama
       - Nakış, baskı, yama ve dokuma etiket.
     - - Beden seti
       - Beden tablonuza göre seri; beden bazında kontrol.
-    - - Etiket ve ambalaj
-      - Marka etiketi, askılık etiket ve tekli paket.
+    - - labeling
+      - Marka etiketi ve askılık etiket.
+    - - packaging
+      - Tekli paket.
   bags:
     slug: canta-kalemlik
     name: Çanta & Kalemlik
@@ -365,14 +221,14 @@ products:
     - - Kurumsal promosyon
       - Logolu set ve etkinlik serileri.
       - tiles/05-04-kurumsal-promosyon.webp
-    options:
-    - - Kumaş
-      - Bez, kanvas ve astarlı seçenekler; numuneyle onay.
+    specs:
+    - - material
+      - Bez, kanvas ve astarlı seçenekler; numuneyle onaylanır.
     - - Fermuar ve aksesuar
       - Fermuar, sap ve aksesuar tedariki.
-    - - Uygulama
+    - - Nakış, baskı ve etiket
       - Nakış, baskı ve dokuma etiket.
-    - - Ambalaj
+    - - packaging
       - Tekli ya da set halinde paketleme.
   hotel:
     slug: otel-banyo
@@ -403,19 +259,19 @@ products:
     - - Nakışlı nevresim takımı
       - Kenar nakışlı nevresim, çarşaf ve yastık kılıfı.
       - tiles/02-05-nakisli-nevresim-takimi.webp
-    options:
-    - - Nakış
+    specs:
+    - - embroidery
       - Logo, monogram ve bordür; kendi atölyemizde.
-    - - Renk ve ölçü
-      - Otel standardınıza göre ölçü ve renk.
-    - - Etiket
+    - - Ölçü ve renk
+      - Otel standardınıza göre.
+    - - labeling
       - Otel ya da tedarikçi etiketi.
-    - - Sevkiyat
+    - - packaging
       - Oda ya da kat bazında paketleme seçeneği.
   spa:
     slug: deniz-spa
     name: Deniz & Spa
-    short: Kapüşonlu havlu panço ve sauna eteği; markanıza özel etiket, baskı ve nakışla.
+    short: Kapüşonlu havlu panço, sauna eteği ve saç bonesi; markanıza özel etiket, baskı ve nakışla.
     chips:
     - Panço
     - Sauna eteği
@@ -423,7 +279,7 @@ products:
     - Nakış
     title: Panço ve Sauna Eteği Üretimi · Private Label · Berke Tekstil
     desc: Çocuk ve yetişkin havlu panço, sauna eteği için private label üretim; baskı, nakış, markaya özel etiket ve ambalaj.
-    lead: Plaj, havuz ve spa markaları için kapüşonlu havlu panço ve sauna eteği. Desen, renk, ölçü ve logo sizden; numune onayıyla seri üretime geçiyoruz.
+    lead: Plaj, havuz ve spa markaları için kapüşonlu havlu panço, sauna eteği ve saç bonesi. Desen, renk, ölçü ve logo sizden; numune onayıyla seri üretime geçiyoruz.
     tiles:
     - - Havlu panço
       - Kapüşonlu, çocuk ve yetişkin bedenleri; baskılı ya da düz.
@@ -440,226 +296,197 @@ products:
     - - Saç bonesi
       - Havlu saç bonesi ve saç bandı, logolu ya da düz.
       - tiles/06-05-sac-bonesi.webp
-    options:
-    - - Nakış
-      - Logo, monogram ve bordür; kendi atölyemizde.
-    - - Renk ve ölçü
-      - Otel standardınıza göre ölçü ve renk.
-    - - Etiket
-      - Otel ya da tedarikçi etiketi.
-    - - Sevkiyat
-      - Oda ya da kat bazında paketleme seçeneği.
-collections:
-  eyebrow: Koleksiyonlar
-  h: Altı ürün grubu, tek üretim ortağı.
-  intro: Ev tekstilinden bebek giyime, hoodie’den kalemliğe. Her grup kendi kumaşı, kalıbı ve bitişiyle; hepsi aynı masada, aynı takvimle.
-  more: Koleksiyonu gör
-  custom: Listede olmayan bir ürün mü? Tasarımınızı gönderin.
-craft:
-  eyebrow: Üretim
-  h: Kalite, detayda görünür.
-  intro: Kumaşın seçiminden son dikişe kadar her adımı numuneyle onaylıyor, aynı standartta seriye taşıyoruz.
-  items:
-  - - Kumaş
-    - Koleksiyonunuza göre seçilir, numuneyle onaylanır.
-  - - Nakış
-    - Logo, monogram ve bordür, kendi atölyemizde işlenir.
-  - - Dikiş ve detay
-    - Onaylı numunenin standardı, her parçada aynı.
-  - - Bitmiş ürün
-    - Markanızın etiketiyle, sevkiyata hazır.
+    specs:
+    - - material
+      - Havlu; numuneyle onaylanır.
+    - - Desen, renk ve ölçü
+      - Desen, renk, ölçü ve logo sizden.
+    - - printing
+      - Karakter ve desen baskısı.
+    - - embroidery
+      - İsim, logo ve yazı nakışı.
+    - - labeling
+      - Markanıza özel etiket.
+    - - packaging
+      - Markanıza özel ambalaj.
 process:
   eyebrow: Süreç
   h: Numuneden sevkiyata, her adım görünür.
   lead: Numune onayı, üretim ilerlemesi, kontrol sonuçları ve sevkiyat durumu size düzenli olarak raporlanır.
+  does: Biz
   you_get: Size gelen
-about_extra:
-  markets: İstanbul’dan Almanya’ya, kendi koleksiyonunu üretecek bir ortak arayan markalarla çalışıyoruz.
-request:
-  eyebrow: Proje talebi
-  h: Projenizi konuşalım.
-  lead: Ne üretmek istediğinizi seçin; numune için neye ihtiyacımız olduğunu hemen görün. Seçimleriniz forma aktarılır.
-closing:
-  h: Bir sonraki koleksiyonunuz burada başlar.
-  cta: Projenizi konuşalım
-story:
-- key: cotton
-  label: Pamuk
-  h: Her şey bir lifle başlar.
-  p: Ege’nin pamuğu, Denizli’nin tekstil birikimi. Ürettiğimiz her parçanın hikâyesi doğru lifle başlar.
-- key: yarn
-  label: İplik
-  h: Lif, ipliğe dönüşür.
-  p: Kumaşın tutumu ipliğin inceliğinde saklıdır. Koleksiyonunuz için doğru iplik ve kumaşı birlikte seçeriz.
-- key: fabric
-  label: Kumaş
-  h: İplik, kumaşa.
-  p: Havlu, müslin, penye, kanvas. Ürününüzün kumaşını numuneyle onaylarız.
-- key: sewing
-  label: Kesim ve dikim
-  h: Kalıp, kesim, dikiş.
-  p: Kumaş kalıba göre planlanır, boşluklar değerlendirilir; her dikiş onaylı numunenin standardında.
-- key: embroidery
-  label: Nakış
-  h: İmzanız, iplikle.
-  p: Logo, monogram ve bordür kendi atölyemizde işlenir.
-- key: product
-  label: Ürün
-  h: Ve markanızın ürünü.
-  p: Etiketiniz, ambalajınız, sevkiyata hazır. Ev tekstilinden bebek giyime, hoodie’den kalemliğe.
-- key: brand
-  label: Sıra sizde
-  h: Sıra sizin tasarımınızda.
-  p: Ar-Ge dosyanızı, çiziminizi ya da örnek ürününüzü gönderin; numunesini en kısa sürede çıkaralım.
-story_ui:
-  scroll: Kaydırın
-  from: Pamuktan ürüne
-film:
-  loading: Açılış filmi hazırlanıyor…
-  skip: Siteye geç
-  scenes:
-  - - Pamuk
-    - Her şey bir lifle başlar.
-  - - Lif
-    - Taranır, inceltilir.
-  - - İplik
-    - Lif, ipliğe dönüşür.
-  - - Kumaş
-    - İplik, kumaşa.
-  - - Depo
-    - Koleksiyonunuz için seçilir.
-  - - Dikiş ve nakış
-    - Atölyemizde işlenir.
-  - - Ürün
-    - Markanızın etiketiyle.
+  approval: Onay
+  all: Sürecin tamamı
+  steps:
+  - - İhtiyaç ve numune
+    - Tasarımınızı, teknik föyünüzü ya da örnek ürününüzü inceler, numuneyi çıkarırız.
+    - Numune fotoğrafları
+    - Seri üretim, numune onayınızla başlar.
+  - - Kumaş ve aksesuar
+    - Kumaşı, aksesuarı ve rengi sizinle birlikte seçeriz.
+    - Malzeme listesi
+    - Kumaş numuneyle onaylanır.
+  - - Üretim planı
+    - Kumaşı kalıba göre planlar, üretim takvimini çıkarırız.
+    - Termin planı
+    - ''
+  - - Ara kontroller
+    - Üretim sırasında parçaları onaylı numunenin standardına göre kontrol ederiz.
+    - Ara kontrol sonuçları
+    - ''
+  - - Final kontrol ve paketleme
+    - Bitmiş ürünü kontrol eder, markanızın etiket ve ambalajıyla paketleriz.
+    - Final kontrol raporu
+    - ''
+  - - Sevkiyat
+    - Anlaşmalı kargo ile sevk ederiz.
+    - Sevk ve kargo takip bilgisi
+    - ''
 lux:
-  statement: Markanız için fason üretim.
-  tagline: Tasarım sizden, üretim bizden.
-  intro: Berke Tekstil, Denizli’de markalar için fason ve private label tekstil üretimi yapar. Kumaşı birlikte seçer; numuneyi çıkarır, kesim, dikim, nakış ve paketlemeyi üstlenir, markanızın etiketiyle teslim ederiz.
-  facts_h: Denizli’de, 1995’ten beri.
+  facts_h: Denizli, Türkiye
   facts:
   - - '1995'
     - Denizli tekstilinde başlayan deneyim
   - - '2015'
-    - Berke Tekstil
+    - Berke Tekstil kuruldu
   - - '6'
     - Ürün grubu, tek üretim ortağı
-  fibres_h: Kumaş ve uygulama
-  fibres_p: Her ürün doğru kumaşla başlar. Koleksiyonunuz için kumaşı birlikte seçer, numuneyle onaylarız.
-  fibres:
-  - - Müslin
-    - Hafif, katmanlı, bebek tekstilinin vazgeçilmezi.
-    - gauze.jpg
-  - - Havlu
-    - Emici ilmekler, nakışa hazır yüzey.
-    - towel.jpg
-  - - Nakış
-    - Logo, monogram ve bordür kendi atölyemizde.
-    - monogram.jpg
-  proof_e: Atölye
-  proof_h: İmzanız, iplikle.
-  proof_p: Logo, monogram ve bordür kendi atölyemizde işlenir. Her parça onaylı numunenin standardında; kumaşı kalıba göre planlar, boşlukları değerlendiririz.
-  feat_e: Private label
-  feat_h: Fikirden kapınıza.
-  feat:
-  - Ar-Ge dosyanızdan ya da örnek ürününüzden numune
-  - Kumaş, aksesuar ve renk seçimi birlikte
-  - Nakış, baskı ve dokuma etiket
-  - Markanıza özel etiket ve ambalaj
-  - Her adımda fotoğraflı bilgilendirme
-  - Anlaşmalı kargo ile sevkiyat
   coll_e: Ne üretiyoruz
   coll_h: Koleksiyonlarımız.
   coll_p: Altı ürün grubu, markanıza özel üretim. Kumaştan son dikişe kadar her detayı birlikte şekillendiriyoruz.
   coll_own_t: Sizin ürününüz
   coll_own_d: Tasarımınızı ya da örnek ürününüzü gönderin, numuneyle başlayalım.
-  close_h: Sıra sizin tasarımınızda.
-  close_p: Ar-Ge dosyanızı, çiziminizi ya da örnek ürününüzü gönderin; numunesini en kısa sürede çıkaralım. İstanbul’dan Almanya’ya, markalarla çalışıyoruz.
-  close_cta: Projenizi konuşalım
-scroll:
-- 'Özenle yetişir.
-
-  Sabırla toplanır.
-
-  Ürettiğimiz her parça
-
-  bir pamuk lifiyle başlar.'
-- 'Lif taranır, inceltilir
-
-  ve ipliğe dönüşür.
-
-  Kumaşın tutumu
-
-  ipliğin inceliğinde saklıdır.'
-- 'İplik kumaşa dönüşür.
-
-  Havlu, müslin, penye, kanvas;
-
-  koleksiyonunuz için seçilir.'
-- 'Kesilir, dikilir, işlenir.
-
-  Logo ve monogram
-
-  kendi atölyemizde.'
-- 'Ve markanızın etiketiyle
-
-  size ulaşır.
-
-  Pamuktan markanıza.'
-journey:
-  scenes:
-  - label: Fason üretim
-    text: 'Tasarım sizden,
-
-      üretim bizden.'
-  - label: Kesim ve dikim
-    text: 'Kumaşınız, markanız için
-
-      şekillenir.'
-  - label: Teslim
-    text: 'Markanızın etiketiyle,
-
-      numuneden seriye.'
-  final: Markanız için fason üretim.
-  cta: Projenizi konuşalım
-  scroll: Kaydırın
 services:
-  eyebrow: Fason üretim
-  h: İhtiyacınıza göre üretim.
-  note: Üretim süreçlerini uçtan uca tamamlıyoruz. Numune, kesim, dikim, nakış, baskı, etiket ve paketleme tek elden; tasarımınızı numuneden seri üretime taşırız.
+  eyebrow: Üretim
+  h: Markanıza özel üretim.
+  note: Numune, kesim, dikim, nakış, baskı, etiket ve paketleme tek elden. Tasarımınızı numuneden seri üretime taşırız.
   items:
   - - Numune ve Ar-Ge
-    - Ar-Ge dosyanızdan, çiziminizden ya da örnek ürününüzden numune çıkarır, onayınıza sunarız.
+    - Çiziminizden, teknik föyünüzden ya da örnek ürününüzden numune çıkarır, onayınıza sunarız.
   - - Kesim ve dikim
     - Kumaşı kalıba göre planlar, her parçayı onaylı numunenin standardında üretiriz.
   - - Nakış, baskı ve etiket
     - Logo, monogram ve bordür kendi atölyemizde işlenir; baskı ve dokuma etiket uygulanır.
-  - - Paket ve sevkiyat
+  - - Paketleme ve sevkiyat
     - Markanıza özel etiket ve ambalajla paketler, anlaşmalı kargo ile sevk ederiz.
-  steps_h: Numuneden sevkiyata
+  you_h: Siz belirlersiniz
+  you:
+  - 'Ürün ve tasarım: çizim, teknik föy ya da örnek ürün'
+  - Kumaş, renk ve ölçü
+  - Nakış, baskı ve etiket detayları
+  - Ambalaj ve marka sunumu
+  we_h: Biz yönetiriz
+  we:
+  - Numune ve kalıp
+  - Kumaş ve aksesuar tedariki
+  - Kesim, dikim ve nakış
+  - Ara ve final kontrol
+  - Paketleme ve sevkiyat
 brand:
   eyebrow: Fason ve private label tekstil üretimi · Denizli
   h:
   - Sizin markanız.
   - Bizim üretimimiz.
-  lead: Berke Tekstil, Denizli’de markalar için fason ve private label tekstil üretir. Numuneden sevkiyata üretimi biz üstleniriz; ürünün üzerinde yalnızca sizin markanız yer alır.
-  label:
-  - MARKANIZ
-  - YOUR BRAND
-  - IHRE MARKE
-  label_sub: Made in Türkiye
-  img_alt: Gri bir kapüşonlunun yakasına boş vişne dokuma etiket dikiliyor
+  lead: Berke Tekstil, Denizli’de markalar için fason ve private label tekstil üretir. Kumaş seçiminden numuneye, dikimden sevkiyata kadar tüm üretim sürecini üstleniyoruz.
   slides:
   - El işçiliği
   - Made in Türkiye
   - Sizin etiketiniz
-  cta: Numune iste
-  cta2: Hizmetleri görün
+  cta: Numune İste
+  cta2: Koleksiyonları Keşfedin
 own:
   eyebrow: Kendi markamız
-  h: Fronte Home
-  p: Markalar için üretirken kendi ev tekstili markamız Fronte Home’u da büyütüyoruz. Bir ürünü neyin sattırdığını bu yüzden biliyoruz.
+  name: Fronte Home
+  h: Üretici olmanın yanında marka sahibiyiz.
+  p: Kendi ev tekstili markamız Fronte Home ile ürün geliştirmenin, koleksiyon oluşturmanın ve müşteriye ulaşmanın sorumluluğunu biz de taşıyoruz. Bu deneyimi sizin markanız için yürüttüğümüz üretim süreçlerine aktarıyoruz.
 social:
   ig: Instagram'da takip edin
   map: Haritada aç
-  wa: WhatsApp'tan yazın
+  wa: WhatsApp’tan yazın
+spec_fields:
+  material: Kumaş
+  composition: Kumaş içeriği
+  gsm: Gramaj (GSM)
+  dimensions: Ölçüler
+  colors: Renkler
+  embroidery: Nakış
+  printing: Baskı
+  labeling: Etiket
+  packaging: Ambalaj
+  moq: Minimum sipariş
+  sampling_lead: Numune süresi
+  production_lead: Üretim süresi
+  quality_control: Kalite kontrol
+spec_ui:
+  eyebrow: Teknik bilgiler
+  h: Teknik bilgiler ve özelleştirme.
+  qc: Ara kontrol ve final kontrol; sonuçlar size raporlanır.
+  moq_cta: Minimum sipariş miktarı için bilgi alın.
+  lead_cta: Numune ve üretim süresi için bilgi alın.
+  lead_label: Numune ve üretim süresi
+about:
+  eyebrow: Hakkımızda
+  h: Denizli’de başlayan bir üretim hikâyesi.
+  body:
+  - Tekstil yolculuğumuz 1995 yılında Denizli’de başladı. Yıllar içinde edindiğimiz üretim deneyimini 2015 yılında Berke Tekstil çatısı altında bir araya getirdik.
+  - Bugün ev tekstilinden giyime, otel ürünlerinden tekstil aksesuarlarına kadar farklı koleksiyonları markalar için üretiyoruz.
+  - Her siparişe kumaş seçimiyle başlıyor, son etiketi dikene kadar süreci takip ediyoruz.
+qa:
+  eyebrow: Kalite
+  h: Kontrol, üretimin içinde.
+  p: Kaliteyi son aşamaya bırakmıyoruz. Her adım tamamlandığında fotoğraflar ve kontrol sonuçlarıyla bilgi alırsınız.
+  points:
+  - - Numune onayı
+    - Seri üretim, onayladığınız numuneyle başlar.
+  - - Kumaş seçimi
+    - Kumaş koleksiyonunuza göre seçilir ve numuneyle onaylanır.
+  - - Ara kontroller
+    - Üretim sırasında parçalar onaylı numunenin standardına göre kontrol edilir.
+  - - Final kontrol
+    - Bitmiş ürünler paketlemeden önce kontrol edilir; sonuçlar raporlanır.
+  - - Paketleme
+    - Etiket ve ambalaj markanızın talimatına göre hazırlanır.
+  - - Sevkiyat bilgisi
+    - Sevk ve kargo takip bilgisi sizinle paylaşılır.
+  v_capacity: Aylık üretim kapasitesi
+  v_markets: İhracat pazarları
+  v_equipment: Makine parkı
+  v_factory: Tesis alanı
+  v_certs: Sertifikalar
+projects:
+  eyebrow: Seçili projeler
+  h: Ürettiğimiz işlerden.
+faq:
+  eyebrow: Sık sorulanlar
+  h: Sık sorulan sorular.
+  items:
+  - - Minimum sipariş miktarınız nedir?
+    - Minimum adet ürün grubuna, kumaşa ve uygulamaya göre değişir. Ürününüzü ve tahmini adedinizi teklif formunda belirtin; projenize özel bilgiyi numune görüşmesinde netleştirelim.
+  - - Numune üretimi yapıyor musunuz?
+    - Evet. Çiziminizden, teknik föyünüzden ya da örnek ürününüzden numune çıkarır, fotoğraflarıyla onayınıza sunarız. Seri üretim, numune onayınızla başlar.
+  - - Üretim süresi ne kadar?
+    - Süre ürüne, kumaşa ve adede göre değişir. Numune onayından sonra size termin planı iletiriz.
+  - - Kendi markam ve etiketimle üretim yaptırabilir miyim?
+    - Evet. Fason ve private label üretimde ürünün üzerinde yalnızca sizin markanız yer alır; marka, beden ve bakım etiketleri ile ambalaj markanıza özel hazırlanır.
+  - - Kendi tasarımımı gönderebilir miyim?
+    - Evet. Çizim, teknik föy, örnek ürün fotoğrafı ya da yalnızca referans görseller yeterli. Listede olmayan ürünler için de üretilebilirliği numuneyle birlikte değerlendiririz.
+  - - Hangi kumaşlarla çalışıyorsunuz?
+    - Ürün grubuna göre havlu, müslin, penye ve kanvas gibi kumaşlarla çalışıyoruz. Kumaşı koleksiyonunuza göre birlikte seçer, numuneyle onaylarız.
+  - - Nakış ve baskı seçenekleriniz nelerdir?
+    - Logo, monogram, isim ve bordür nakışı kendi atölyemizde işlenir. Desen ve logo baskısı, yama ve dokuma etiket de uygulanabilir.
+  - - Yurt dışına sevkiyat yapıyor musunuz?
+    - Almanya dahil farklı pazarlardaki markalarla çalışıyoruz. Teslim yeri ve sevkiyat şekli projeye göre planlanır; hedef ülkenizi teklif talebinizde belirtin.
+  - - Fiyat teklifi almak için ne göndermeliyim?
+    - Ürün grubu, tahmini adet ve elinizdeki tasarım ya da örnek ürün yeterli. Kumaş ve renk tercihi, ölçü veya beden bilgisi ve hedef teslim tarihi teklifi netleştirir.
+profile:
+  cta: Kurumsal Kataloğu İndir
+  note: PDF · İngilizce
+wa:
+  text: Merhaba, Berke Tekstil web sitesinden yazıyorum. Numune ve teklif hakkında bilgi almak istiyorum.
+  label: WhatsApp’tan yazın
+footer:
+  collections: Koleksiyonlar
+  company: Şirket
+  contact: İletişim
+  language: Dil
+  rights: Tüm hakları saklıdır.

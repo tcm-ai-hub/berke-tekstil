@@ -1,0 +1,4 @@
+{#- Responsive picture: WebP variants from assets/media/variants.json, original file as fallback. -#}
+{% macro pic(rel, alt, sizes, w, h, cls='', lazy=True, high=False) -%}
+{% set ss = webp_srcset(rel) %}<picture{% if cls %} class="{{ cls }}"{% endif %}>{% if ss %}<source type="image/webp" srcset="{{ ss }}" sizes="{{ sizes }}">{% endif %}<img src="/assets/{{ rel }}" alt="{{ alt }}" width="{{ w }}" height="{{ h }}"{% if lazy %} loading="lazy"{% endif %}{% if high %} fetchpriority="high"{% endif %} decoding="async"></picture>
+{%- endmacro %}

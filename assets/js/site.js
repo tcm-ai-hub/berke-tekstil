@@ -185,13 +185,75 @@
     });
   }
 
-  // forms: without an endpoint show a thank-you note
+  // forms: validate inline, submit with fetch, report only what the server confirmed
+  var MAX = 10 * 1024 * 1024, EXT = /\.(pdf|ai|jpe?g|png|zip)$/i, EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, PHONE = /^[+()\d\s.-]{7,}$/;
   $$("form.form, form.form-lite").forEach(function (f) {
+    var d = f.dataset, btn = $("button[type=submit]", f), st = $(".f-status", f), busy = false, label = btn ? btn.textContent : "";
+    var setErr = function (el, msg) {
+      var e = document.getElementById(el.id + "-e");
+      if (msg) { el.setAttribute("aria-invalid", "true"); if (e) e.textContent = msg; }
+      else { el.removeAttribute("aria-invalid"); if (e) e.textContent = ""; }
+      return !msg;
+    };
+    var check = function (el) {
+      var v = (el.value || "").trim();
+      if (el.type === "file") {
+        var tot = 0, bad = false;
+        Array.prototype.forEach.call(el.files || [], function (x) { tot += x.size; if (!EXT.test(x.name)) bad = true; });
+        return setErr(el, bad ? d.mType : tot > MAX ? d.mSize : "");
+      }
+      if (el.required && !v) return setErr(el, d.mRequired);
+      if (v && el.type === "email" && !EMAIL.test(v)) return setErr(el, d.mEmail);
+      if (v && el.type === "tel" && !PHONE.test(v)) return setErr(el, d.mPhone);
+      return setErr(el, "");
+    };
+    var fields = $$("input[id]:not([type=hidden]):not([name=_gotcha]), textarea[id]", f);
+    fields.forEach(function (el) {
+      el.addEventListener(el.type === "file" ? "change" : "blur", function () { check(el); });
+      el.addEventListener("input", function () { if (el.getAttribute("aria-invalid")) check(el); });
+    });
+    var say = function (kind, html) { if (!st) return; st.className = "f-status is-" + kind; st.innerHTML = html; };
+    var esc = function (t) { var x = document.createElement("div"); x.textContent = t; return x.innerHTML; };
+    var mailto = function () {
+      var lines = [];
+      $$("input, select, textarea", f).forEach(function (el) {
+        if (el.type === "hidden" || el.type === "file" || el.name === "_gotcha" || (el.type === "radio" && !el.checked) || !el.value) return;
+        var lab = el.type === "radio" ? $("legend", f) : f.querySelector("label[for='" + el.id + "']");
+        var val = el.type === "radio" ? $("span", el.parentNode).textContent : el.tagName === "SELECT" ? el.options[el.selectedIndex].text : el.value;
+        lines.push((lab ? lab.childNodes[0].textContent.trim() : el.name) + ": " + val);
+      });
+      return "mailto:" + d.mail + "?subject=" + encodeURIComponent(d.subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    };
     f.addEventListener("submit", function (e) {
-      var a = f.getAttribute("action");
-      if (a && a !== "#") return;
       e.preventDefault();
-      var ok = $(".form-ok", f); if (ok) ok.style.display = "block";
+      if (busy) return;
+      var ok = true, first = null;
+      fields.forEach(function (el) { if (!check(el)) { ok = false; first = first || el; } });
+      if (!ok) { say("err", esc(d.mFix)); first.focus(); return; }
+      if (!d.endpoint) {
+        say("warn", esc(d.mOffline) + ' <span class="f-alt"><a href="' + mailto() + '">' + esc(d.mOfflineMail) + '</a> · <a href="' + d.wa + '" target="_blank" rel="noopener">' + esc(d.mWa) + "</a></span>");
+        return;
+      }
+      busy = true; f.setAttribute("aria-busy", "true");
+      if (btn) { btn.disabled = true; btn.textContent = d.mSending; }
+      say("info", esc(d.mSending));
+      fetch(d.endpoint, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json().catch(function () { return {}; }); })
+        .then(function (j) {
+          if (j && (j.ok === false || j.error || j.errors)) throw new Error("rejected");
+          say("ok", esc(d.mOk)); f.reset(); fields.forEach(function (el) { setErr(el, ""); });
+        })
+        .catch(function () {
+          say("err", esc(d.mErr) + ' <span class="f-alt"><a href="' + mailto() + '">' + esc(d.mOfflineMail) + '</a> · <a href="' + d.wa + '" target="_blank" rel="noopener">' + esc(d.mWa) + "</a></span>");
+        })
+        .then(function () { busy = false; f.removeAttribute("aria-busy"); if (btn) { btn.disabled = false; btn.textContent = label; } });
     });
   });
+
+  // FAQ: keep one answer open at a time (native <details>, works without JS)
+  var fq = $$(".x-faq-list details");
+  fq.forEach(function (x) { x.addEventListener("toggle", function () { if (x.open) fq.forEach(function (o) { if (o !== x) o.open = false; }); }); });
+
+  // mobile menu: close on Escape
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav && nav.classList.contains("open")) { nav.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); mb.focus(); } });
 })();

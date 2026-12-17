@@ -1,0 +1,22 @@
+{#- Shared production process. Full on the homepage, compact on category pages. Renders nothing when steps are missing. -#}
+{% macro process(compact=False) -%}
+{% set R = L.process %}{% if R and R.steps %}
+<section class="x-proc{% if compact %} is-compact{% endif %}" id="process" aria-labelledby="proc-h">
+<div class="wrap">
+<div class="x-head">
+<p class="eyebrow">{{ R.eyebrow }}</p>
+<h2 class="x-h2" id="proc-h">{{ R.h }}</h2>
+{% if not compact %}<p class="x-lead">{{ R.lead }}</p>{% endif %}
+</div>
+<ol class="x-steps">{% for t, does, get, appr in R.steps %}
+<li><span class="x-n">{{ '%02d' % loop.index }}</span>
+<h3>{{ t }}</h3>
+{% if not compact %}<p class="x-does">{{ does }}</p>{% endif %}
+<p class="x-get"><span>{{ R.you_get }}</span>{{ get }}</p>
+{% if appr and not compact %}<p class="x-appr"><span>{{ R.approval }}</span>{{ appr }}</p>{% endif %}
+</li>{% endfor %}</ol>
+{% if compact %}<p class="x-more"><a class="u" href="{{ home }}#process">{{ R.all }} →</a></p>{% endif %}
+</div>
+</section>
+{% endif %}
+{%- endmacro %}

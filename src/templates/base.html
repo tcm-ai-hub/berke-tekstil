@@ -9,18 +9,21 @@
 {% for l, p in alts.items() %}<link rel="alternate" hreflang="{{ l }}" href="{{ S.base_url }}{{ p }}">
 {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ S.base_url }}{{ alts['en'] }}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ S.brand }}">
+<meta property="og:locale" content="{{ 'tr_TR' if lang == 'tr' else 'en_GB' }}">
+<meta property="og:url" content="{{ S.base_url }}{{ path }}">
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ desc }}">
-<meta property="og:image" content="{{ S.base_url }}/assets/media/{{ og_img or 'fabric-poster.jpg' }}">
+<meta property="og:image" content="{{ S.base_url }}/assets/media/{{ og_img or 'kapak/ev-tekstili.jpg' }}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#101B30">
 {% if S.google_site_verification %}<meta name="google-site-verification" content="{{ S.google_site_verification }}">
-{% endif %}
-<link rel="icon" href="/favicon.ico" sizes="48x48">
+{% endif %}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+{% for f in ['jost-latin-400-normal', 'jost-latin-500-normal'] + (['jost-latin-ext-400-normal', 'jost-latin-ext-500-normal'] if lang == 'tr' else []) %}<link rel="preload" href="/assets/fonts/{{ f }}.woff2" as="font" type="font/woff2" crossorigin>
+{% endfor %}
 <link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">{{ org_ld|safe }}</script>
@@ -30,16 +33,16 @@
 <a class="skip" href="#main">{{ L.ui.skip }}</a>
 <header class="site-h">
 <div class="wrap bar">
-<a class="logo logo-img" href="{{ home }}"><img src="/assets/brand/logo-light.png" alt="Berke Tekstil" width="1042" height="366"></a>
-<nav class="nav" id="nav" aria-label="Main">
+<a class="logo logo-img" href="{{ home }}"><picture><source type="image/webp" srcset="/assets/brand/logo-light-480.webp"><img src="/assets/brand/logo-light-480.png" alt="Berke Tekstil" width="1042" height="366"></picture></a>
+<nav class="nav" id="nav" aria-label="{{ 'Ana menü' if lang == 'tr' else 'Main' }}">
 <a href="{{ home }}#products"{% if is_product %} aria-current="page"{% endif %}>{{ L.nav.collections }}</a>
 <a href="{{ home }}#services">{{ L.nav.production }}</a>
-<a href="{{ home }}#top">{{ L.nav.about }}</a>
+<a href="{{ home }}#about">{{ L.nav.about }}</a>
 <a href="#rfq">{{ L.nav.contact }}</a>
 <a href="#rfq" class="nav-talk-m">{{ L.nav.talk }}</a>
 </nav>
 <div class="h-right">
-<div class="langs" aria-label="Language">{% for l in S.languages %}<a href="{{ alts[l] }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == lang %} class="on" aria-current="true"{% endif %}>{{ l|upper }}</a>{% endfor %}{% if 'de' not in S.languages %}<span title="Deutsch — in Vorbereitung" aria-disabled="true">DE</span>{% endif %}</div>
+<div class="langs" role="group" aria-label="{{ 'Dil' if lang == 'tr' else 'Language' }}">{% for l in S.languages %}<a href="{{ alts[l] }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == lang %} class="on" aria-current="true"{% endif %}>{{ l|upper }}</a>{% endfor %}</div>
 <a href="#rfq" class="talk">{{ L.nav.talk }}</a>
 <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">{{ L.ui.menu }}</button>
 </div>
@@ -48,23 +51,38 @@
 <main id="main">
 {% block main %}{% endblock %}
 </main>
-<footer class="site-f">
-<div class="wrap foot">
-<div>
-<div class="logo logo-img"><img src="/assets/brand/logo-light.png" alt="Berke Tekstil" width="1042" height="366" loading="lazy"></div>
-<p><a href="https://www.google.com/maps/search/?api=1&query={{ S.company.maps_q|urlencode }}" target="_blank" rel="noopener">{{ S.company.address }}</a></p>
+{% set FT = L.footer %}{% set wa_url = 'https://wa.me/' ~ S.company.whatsapp ~ '?text=' ~ (L.wa.text|urlencode) %}
+<footer class="site-f ft">
+<div class="wrap ft-grid">
+<div class="ft-brand">
+<a class="logo logo-img" href="{{ home }}"><picture><source type="image/webp" srcset="/assets/brand/logo-light-480.webp"><img src="/assets/brand/logo-light-480.png" alt="Berke Tekstil" width="1042" height="366" loading="lazy"></picture></a>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query={{ S.company.maps_q|urlencode }}" target="_blank" rel="noopener">{{ S.company.address }}</a></p>
 </div>
-<nav aria-label="Collections">{% for k in S.products %}<a href="{{ purl(lang, k.key) }}">{{ L.products[k.key].name }}</a>{% endfor %}</nav>
-<div>
-<a href="tel:{{ S.company.phone|replace(' ', '') }}">{{ S.company.phone }}</a>
-<a href="mailto:{{ S.company.email }}">{{ S.company.email }}</a>
-<a class="ig" href="{{ S.company.instagram }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="dot"/></svg>{{ L.social.ig }}</a>
+<nav class="ft-col" aria-label="{{ FT.collections }}"><p class="ft-h">{{ FT.collections }}</p>{% for k in S.products %}<a href="{{ purl(lang, k.key) }}">{{ L.products[k.key].name }}</a>{% endfor %}</nav>
+<nav class="ft-col" aria-label="{{ FT.company }}"><p class="ft-h">{{ FT.company }}</p>
+<a href="{{ home }}#services">{{ L.nav.production }}</a>
+<a href="{{ home }}#about">{{ L.nav.about }}</a>
+<a href="{{ home }}#quality">{{ L.nav.quality }}</a>
+<a href="{{ home }}#faq">{{ L.nav.faq }}</a>
+<a href="#rfq">{{ L.nav.contact }}</a>
+</nav>
+<div class="ft-col"><p class="ft-h">{{ FT.contact }}</p>
+<dl class="ft-dl">
+<div><dt>{{ L.rfq.l_phone }}</dt><dd><a href="tel:{{ S.company.phone|replace(' ', '') }}">{{ S.company.phone }}</a></dd></div>
+<div><dt>{{ L.rfq.l_wa }}</dt><dd><a href="{{ wa_url }}" target="_blank" rel="noopener">{{ L.rfq.wa_link }}</a></dd></div>
+<div><dt>{{ L.rfq.l_mail }}</dt><dd><a href="mailto:{{ S.company.email }}">{{ S.company.email }}</a></dd></div>
+<div><dt>Instagram</dt><dd><a href="{{ S.company.instagram }}" target="_blank" rel="noopener">{{ S.company.instagram_handle }}</a></dd></div>
+</dl>
 </div>
 </div>
-<div class="wrap fine-foot">© 2026 Berke Tekstil</div>
+<div class="wrap ft-fine">
+<p>© 2026 {{ S.company_legal_name or S.brand }}. {{ FT.rights }}</p>
+{% set legal = S.legal|selectattr('url')|list %}{% if legal %}<nav class="ft-legal" aria-label="Legal">{% for d in legal %}<a href="{{ d.url }}">{{ d[lang] }}</a>{% endfor %}</nav>{% endif %}
+<nav class="ft-langs" aria-label="{{ FT.language }}">{% for l in S.languages %}<a href="{{ alts[l] }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ 'Türkçe' if l == 'tr' else 'English' }}</a>{% endfor %}</nav>
+</div>
 </footer>
-<nav class="mcta" aria-label="Quick contact"><a class="r" href="#rfq">{{ L.nav.talk }}</a></nav>
-<a class="wa-float" href="https://wa.me/{{ S.company.whatsapp }}" target="_blank" rel="noopener" aria-label="{{ L.social.wa }}"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<nav class="mcta" aria-label="{{ 'Hızlı iletişim' if lang == 'tr' else 'Quick contact' }}"><a class="r" href="#rfq">{{ L.brand.cta }}</a><a class="w" href="{{ wa_url }}" target="_blank" rel="noopener" aria-label="{{ L.wa.label }}"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a></nav>
+<a class="wa-float" href="{{ wa_url }}" target="_blank" rel="noopener" aria-label="{{ L.wa.label }}"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

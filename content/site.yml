@@ -21,6 +21,8 @@ company:
 
 # Teklif formunun gideceği adres (ör. Formspree). Boşsa form gönderimde teşekkür mesajı gösterir ama e-posta iletmez.
 form_endpoint: ""
+# Örn. Formspree: "https://formspree.io/f/XXXXXXXX". Boşken form "çevrimiçi bağlı değil" uyarısı verir ve e-posta taslağı önerir;
+# hiçbir durumda gerçekten iletilmeyen bir talep için "ulaştı" mesajı gösterilmez.
 
 # Açılış yolculuğu (7 sahne). Gerçek çekimleri assets/media/story/ klasörüne bu adlarla koyun:
 #   01-tarla · 02-hasat · 03-lif · 04-iplik · 05-kumas · 06-uretim · 07-urun
@@ -34,16 +36,44 @@ journey:
   - { file: story/f02, fallback: "" }
   - { file: story/f03, fallback: "" }
 
-# Ürün grupları: sıralama burada. img boşsa doku yer tutucusu görünür.
+# Ürün grupları: sıralama ve numaralar (01–06) buradan gelir; ana sayfa, ürün sayfaları, menü ve form aynı sırayı kullanır.
 products:
   - { key: home,   img: kapak/ev-tekstili.jpg }
   - { key: hotel,  img: kapak/otel-banyo.jpg }
   - { key: baby,   img: kapak/bebek.jpg }
   - { key: hoodie, img: kapak/hoodie.jpg }
-  - { key: bags,   img: kapak/canta-kalemlik.jpg }
   - { key: spa,    img: kapak/deniz-spa.jpg }
+  - { key: bags,   img: kapak/canta-kalemlik.jpg }
 # açılış: sırayla geçen görseller (file yoksa fallback; ikisi de yoksa sahne atlanır)
 hero_slides:
   - { file: hero/01-el-iscilik,      fallback: "" }
   - { file: hero/02-made-in-turkiye, fallback: "" }
   - { file: hero/03-etiket,          fallback: "" }
+
+# ─────────────────────────────────────────────────────────────
+# Doğrulanmış bilgi alanları. Boş bırakılan hiçbir alan sitede görünmez.
+# Yalnızca Berke Tekstil'in onayladığı ve belgesi olan bilgileri girin.
+# ─────────────────────────────────────────────────────────────
+company_legal_name: ""        # tam ticari unvan (ör. "… Tekstil San. ve Tic. Ltd. Şti.")
+
+verified:
+  capacity:     { tr: "", en: "" }   # aylık üretim kapasitesi
+  markets:      { tr: "", en: "" }   # ihracat pazarları
+  equipment:    { tr: "", en: "" }   # makine parkı
+  factory_size: { tr: "", en: "" }   # tesis alanı
+  # Sertifikalar: yalnızca belgesi olanlar. file: assets/docs/ altındaki PDF (yoksa gösterilmez)
+  certificates: []
+  #  - { name: "OEKO-TEX STANDARD 100", file: "docs/oeko-tex.pdf" }
+
+# Seçili üretim projeleri: yalnızca müşteri onayı alınmış işler. Liste boşken bölüm gizlidir.
+projects: []
+#  - { img: "projects/otel-x.jpg", tr: { t: "…", d: "…" }, en: { t: "…", d: "…" } }
+
+# Kurumsal katalog (PDF). Dosya assets/ altında yoksa indirme düğmesi gösterilmez.
+company_profile: "docs/berke-textile-company-profile.pdf"
+
+# Yasal metinler: yalnızca onaylanmış metinler. url boşsa bağlantı gösterilmez.
+legal:
+  - { key: privacy, tr: "Gizlilik politikası", en: "Privacy policy", url: "" }
+  - { key: kvkk,    tr: "KVKK aydınlatma metni", en: "Personal data notice", url: "" }
+  - { key: cookies, tr: "Çerez politikası", en: "Cookie policy", url: "" }

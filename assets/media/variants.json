@@ -1,0 +1,156 @@
+{
+ "media/kapak/bebek.jpg": {
+  "w": 1200,
+  "h": 960,
+  "webp": [
+   [
+    "media/kapak/bebek-800.webp",
+    800
+   ],
+   [
+    "media/kapak/bebek-1400.webp",
+    1200
+   ]
+  ]
+ },
+ "media/kapak/canta-kalemlik.jpg": {
+  "w": 1402,
+  "h": 1122,
+  "webp": [
+   [
+    "media/kapak/canta-kalemlik-800.webp",
+    800
+   ],
+   [
+    "media/kapak/canta-kalemlik-1400.webp",
+    1400
+   ]
+  ]
+ },
+ "media/kapak/deniz-spa.jpg": {
+  "w": 1402,
+  "h": 1122,
+  "webp": [
+   [
+    "media/kapak/deniz-spa-800.webp",
+    800
+   ],
+   [
+    "media/kapak/deniz-spa-1400.webp",
+    1400
+   ]
+  ]
+ },
+ "media/kapak/ev-tekstili.jpg": {
+  "w": 1200,
+  "h": 960,
+  "webp": [
+   [
+    "media/kapak/ev-tekstili-800.webp",
+    800
+   ],
+   [
+    "media/kapak/ev-tekstili-1400.webp",
+    1200
+   ]
+  ]
+ },
+ "media/kapak/hoodie.jpg": {
+  "w": 1200,
+  "h": 960,
+  "webp": [
+   [
+    "media/kapak/hoodie-800.webp",
+    800
+   ],
+   [
+    "media/kapak/hoodie-1400.webp",
+    1200
+   ]
+  ]
+ },
+ "media/kapak/otel-banyo.jpg": {
+  "w": 1200,
+  "h": 960,
+  "webp": [
+   [
+    "media/kapak/otel-banyo-800.webp",
+    800
+   ],
+   [
+    "media/kapak/otel-banyo-1400.webp",
+    1200
+   ]
+  ]
+ },
+ "media/hero/01-el-iscilik-m.jpg": {
+  "w": 735,
+  "h": 1306,
+  "webp": [
+   [
+    "media/hero/01-el-iscilik-m.webp",
+    735
+   ]
+  ]
+ },
+ "media/hero/01-el-iscilik.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "webp": [
+   [
+    "media/hero/01-el-iscilik.webp",
+    1920
+   ]
+  ]
+ },
+ "media/hero/02-made-in-turkiye-m.jpg": {
+  "w": 760,
+  "h": 1351,
+  "webp": [
+   [
+    "media/hero/02-made-in-turkiye-m.webp",
+    760
+   ]
+  ]
+ },
+ "media/hero/02-made-in-turkiye.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "webp": [
+   [
+    "media/hero/02-made-in-turkiye.webp",
+    1920
+   ]
+  ]
+ },
+ "media/hero/03-etiket-m.jpg": {
+  "w": 730,
+  "h": 1297,
+  "webp": [
+   [
+    "media/hero/03-etiket-m.webp",
+    730
+   ]
+  ]
+ },
+ "media/hero/03-etiket.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "webp": [
+   [
+    "media/hero/03-etiket.webp",
+    1920
+   ]
+  ]
+ },
+ "brand/logo-light.png": {
+  "w": 1042,
+  "h": 366,
+  "webp": [
+   [
+    "brand/logo-light-480.webp",
+    480
+   ]
+  ]
+ }
+}
