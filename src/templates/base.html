@@ -13,6 +13,8 @@
 <meta property="og:description" content="{{ desc }}">
 <meta property="og:image" content="{{ S.base_url }}/assets/media/{{ og_img or 'fabric-poster.jpg' }}">
 <meta name="theme-color" content="#101B30">
+{% if S.google_site_verification %}<meta name="google-site-verification" content="{{ S.google_site_verification }}">
+{% endif %}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">

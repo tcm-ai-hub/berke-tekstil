@@ -3,6 +3,8 @@
 
 brand: Berke Tekstil
 base_url: "https://berketextile.com"
+# Google Search Console doğrulama kodu (HTML etiketi yöntemi). Doğrulamadan sonra silmeyin.
+google_site_verification: "mVS-BBukRhEXSB6Cl9OaOcy6pAUbBHdwnDv9qqgqMGE"
 languages: [tr, en]          # Almanca için content/de.yml ekleyip buraya "de" yazın
 
 company:
