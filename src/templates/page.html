@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% from "_rfq.html" import rfq with context %}
+{% from "_process.html" import process with context %}
+{% from "_media.html" import pic with context %}
+{% block bodyclass %}pg pg-{{ key }}{% endblock %}
+{% block main %}
+{# Intro #}
+<section class="wrap p-top">
+<nav class="crumb" aria-label="Breadcrumb"><a href="{{ home }}">{{ L.ui.crumb_home }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ G.name }}</span></nav>
+<div class="p-hero">
+<div class="p-copy">
+<p class="eyebrow">{{ G.eyebrow }}</p>
+<h1 class="serif">{{ G.h }}</h1>
+<p class="lead">{{ G.lead }}</p>
+<div class="actions"><a href="#rfq" class="btn btn-ink">{{ G.cta }}</a>{% if G.blocks %}<a href="#{{ G.blocks[0].id if key == 'sustainability' else (G.blocks[1].id if G.blocks|length > 1 else G.blocks[0].id) }}" class="u">{{ G.cta2 }}</a>{% endif %}</div>
+</div>
+{% if G.img %}{{ pic('media/' ~ G.img, G.name, '(max-width: 900px) calc(100vw - 40px), 760px', 1200, 960, cls='p-media', lazy=False, high=True) }}{% endif %}
+</div>
+</section>
+
+{# Content blocks — only verified copy from content/*.yml #}
+{% for b in G.blocks %}
+<section class="x-blk x-blk-{{ b.kind }}{% if loop.index is even %} is-alt{% endif %}" id="{{ b.id }}" aria-labelledby="{{ b.id }}-h">
+<div class="wrap">
+<div class="x-head x-head-split">
+<div><p class="eyebrow">{{ b.eyebrow }}</p><h2 class="x-h2" id="{{ b.id }}-h">{{ b.h }}</h2></div>
+{% if b.p %}<p class="x-lead">{{ b.p }}</p>{% endif %}
+</div>
+{% if b.kind == 'rows' %}
+<dl class="x-rows x-rows-2">{% for t, d in b['items'] %}<div{% if d.startswith('<ask>') %} class="x-ask"{% endif %}><dt>{{ t }}</dt><dd>{% if d.startswith('<ask>') %}<a href="#rfq">{{ d[5:] }}</a>{% else %}{{ d }}{% endif %}</dd></div>{% endfor %}</dl>
+{% elif b.kind == 'numbered' %}
+<ol class="x-cap-list x-cap-3">{% for t, d in b['items'] %}<li><span class="x-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ol>
+{% elif b.kind == 'steps' %}
+<ol class="x-steps x-steps-5">{% for t, d in b['items'] %}<li><span class="x-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p class="x-does">{{ d }}</p></li>{% endfor %}</ol>
+{% elif b.kind == 'tiles' %}
+<ul class="tiles">{% for t, d, img in b['items'] %}<li class="tile"><img src="/assets/media/{{ img }}" alt="{{ G.name }}: {{ t }}" width="800" height="1000" loading="lazy" decoding="async"><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ul>
+{% if b.note %}<p class="x-note">{{ b.note }}</p>{% endif %}
+{% elif b.kind == 'certs' %}
+{% set certs = [] %}{% for c in ((S.verified or {}).certificates or []) %}{% if c.file and asset_exists(c.file) %}{% set _ = certs.append(c) %}{% endif %}{% endfor %}
+{% if certs %}<dl class="x-rows">{% for c in certs %}<div><dt>{{ c.name }}</dt><dd><a class="u" href="/assets/{{ c.file }}" target="_blank" rel="noopener">PDF ↗</a></dd></div>{% endfor %}</dl>
+{% else %}<p class="x-cert-empty">{{ b.empty }}</p>{% endif %}
+{% endif %}
+</div>
+</section>
+{% endfor %}
+
+{% if key != 'sustainability' %}{{ process(compact=True) }}{% endif %}
+
+{# FAQ #}
+{% if G.faq %}
+<section class="x-faq" id="faq" aria-labelledby="faq-h">
+<div class="wrap x-faq-in">
+<div><p class="eyebrow">{{ L.faq.eyebrow }}</p><h2 class="x-h2" id="faq-h">{{ L.faq.h }}</h2></div>
+<div class="x-faq-list">{% for q, a in G.faq %}<details><summary><span>{{ q }}</span></summary><p>{{ a }}</p></details>{% endfor %}</div>
+</div>
+</section>
+{% endif %}
+
+{# Related pages — internal links #}
+<nav class="x-related" aria-label="{{ L.footer.solutions }}"><div class="wrap">
+{% for k in S.pages if k != key %}<a href="{{ page_url(lang, k) }}"><span class="x-n">→</span>{{ L.pages[k].name }}</a>{% endfor %}
+<a href="{{ home }}#products"><span class="x-n">→</span>{{ L.nav.collections }}</a>
+</div></nav>
+
+{{ rfq(G.pg, G.interest) }}
+{% endblock %}

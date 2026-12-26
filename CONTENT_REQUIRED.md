@@ -3,7 +3,7 @@
 Sitede yalnızca doğrulanmış bilgi yayınlanıyor. Aşağıdaki bilgiler gelene kadar ilgili alanlar gizli kalır ya da ziyaretçiyi teklif formuna yönlendirir.
 Bilgilerin girileceği yer her maddenin yanında yazıyor. Değiştirdikten sonra `python3 build.py` çalıştırıp commit edin.
 
-Son güncelleme: 17 Aralık 2026
+Son güncelleme: 26 Aralık 2026
 
 ---
 
@@ -88,6 +88,26 @@ Hepsi `content/site.yml` → `verified` altına girilir. Boş alanlar sitede gö
 - Dosya bu yolda olduğunda "Kurumsal Kataloğu İndir / Download Company Profile" düğmesi teklif bölümünde kendiliğinden görünür. Dosya yokken düğme gizli.
 - İçerik önerisi (8–12 sayfa, İngilizce): kapak · şirket özeti · üretim yetkinlikleri · koleksiyonlar · kumaş ve özelleştirme · üretim süreci · kalite güvencesi · doğrulanmış sertifikalar · atölye fotoğrafları · numune ve sipariş koşulları · iletişim.
 - Yalnızca bu dosyada listelenen ve doğrulanmış bilgiler kullanılmalı.
+
+## Yeni sayfalar (Aralık 2026) · teyit edilecekler
+
+### Kurumsal paketler (`/kurumsal-paketler/`)
+- Kurumsal paketler için minimum adet ve tipik teslim süresi.
+- **Tişört** artık sitede kurumsal paket ürünü olarak geçiyor; ürün grubu listesinde (01–06) değil. Tişört ana ürün grubu olacaksa ayrı kategori açılabilir. Gerçek bir tişört fotoğrafı da gerekiyor (4:5).
+- Restoran ve kafeler için **önlük** de üretiliyorsa eklenebilir; teyit gelmediği için eklenmedi.
+- Onaylı kurumsal referanslar (logo veya proje), ancak yazılı izinle.
+
+### Yeni markalar (`/yeni-markalar/`)
+- "Proje tasarım hizmeti" kapsamı: teknik föy, kalıp, etiket veya ambalaj tasarımı dahil mi? Sitede yalnızca "ürün fikrini kalıp, ölçü ve uygulama detaylarına dönüştürme" olarak geçiyor.
+- Ar-Ge veya tasarım hizmeti ücretli mi, üretime mahsup ediliyor mu? Sitede fiyat ya da koşul yazılmadı.
+- Yeni markalar için başlangıç adedi (MOQ).
+
+### Sürdürülebilirlik ve sertifikalar (`/surdurulebilirlik/`)
+Bu sayfa yalnızca mevcut üretim pratiğini anlatıyor. Aşağıdakiler gelirse eklenir:
+- Sertifikalar (PDF): `content/site.yml` → `verified.certificates`. Belge eklenince sayfadaki "doğrulandıkça yayınlanır" cümlesinin yerini liste alır.
+- Kumaş tedarikçilerinin sertifikaları (ör. organik veya geri dönüştürülmüş elyaf), yalnızca belgesiyle.
+- Fire ve atık yönetimi (kesim artıklarının değerlendirilmesi), enerji ve su kullanımı, kimyasal yönetimi: yalnızca gerçekten uygulanan ve ölçülen pratikler.
+- Çalışma koşulları ve sosyal uygunluk denetimleri (varsa rapor).
 
 ## Diğer
 - Almanca sürüm: `content/de.yml` hazırlanıp `site.yml` → `languages` listesine `de` eklenince menüde görünür. Pasif "DE" bağlantısı kaldırıldı.

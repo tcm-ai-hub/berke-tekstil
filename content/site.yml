@@ -44,6 +44,9 @@ products:
   - { key: hoodie, img: kapak/hoodie.jpg }
   - { key: spa,    img: kapak/deniz-spa.jpg }
   - { key: bags,   img: kapak/canta-kalemlik.jpg }
+# Çözüm ve bilgi sayfaları (sıra menü/footer sırasıdır). İçerik: content/*.yml → pages.<key>
+pages: [corporate, newbrands, sustainability]
+
 # açılış: sırayla geçen görseller (file yoksa fallback; ikisi de yoksa sahne atlanır)
 hero_slides:
   - { file: hero/01-el-iscilik,      fallback: "" }

@@ -48,6 +48,15 @@
 </div>
 </section>
 
+{# 03b · Who we work with — links to solution pages #}
+{% set AU = L.audience %}
+<section class="x-aud" aria-labelledby="aud-h">
+<div class="wrap">
+<div class="x-head"><p class="eyebrow">{{ AU.eyebrow }}</p><h2 class="x-h2" id="aud-h">{{ AU.h }}</h2></div>
+<ul class="x-aud-list">{% for t, d, target, cta in AU['items'] %}<li><a href="{{ link(lang, target) }}"><span class="x-n">{{ '%02d' % loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p><span class="x-go">{{ cta }} →</span></a></li>{% endfor %}</ul>
+</div>
+</section>
+
 {# 04 · Manufacturing capabilities #}
 {% set V = L.services %}
 <section class="x-cap" id="services" aria-labelledby="svc-h">
@@ -87,6 +96,7 @@
 <dl class="x-rows x-rows-2">{% for t, d in Q.points %}<div><dt>{{ t }}</dt><dd>{{ d }}</dd></div>{% endfor %}</dl>
 {% set vrows = [] %}{% for k, lab in [('capacity', Q.v_capacity), ('markets', Q.v_markets), ('equipment', Q.v_equipment), ('factory_size', Q.v_factory)] %}{% if VF[k] and VF[k][lang] %}{% set _ = vrows.append((lab, VF[k][lang])) %}{% endif %}{% endfor %}
 {% set certs = [] %}{% for c in (VF.certificates or []) %}{% if c.file and asset_exists(c.file) %}{% set _ = certs.append(c) %}{% endif %}{% endfor %}
+<p class="x-more"><a class="u" href="{{ page_url(lang, 'sustainability') }}">{{ Q.more }} →</a></p>
 {% if vrows or certs %}<dl class="x-rows x-verified">{% for lab, val in vrows %}<div><dt>{{ lab }}</dt><dd>{{ val }}</dd></div>{% endfor %}{% if certs %}<div><dt>{{ Q.v_certs }}</dt><dd>{% for c in certs %}<a class="u" href="/assets/{{ c.file }}" target="_blank" rel="noopener">{{ c.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd></div>{% endif %}</dl>{% endif %}
 </div>
 </section>

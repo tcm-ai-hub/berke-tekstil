@@ -1,4 +1,4 @@
-{% macro rfq(pg=None) -%}
+{% macro rfq(pg=None, interest=None) -%}
 {% set F = L.rfq %}{% set wa_url = 'https://wa.me/' ~ S.company.whatsapp ~ '?text=' ~ (L.wa.text|urlencode) %}
 {% set ep = S.form_endpoint or '' %}
 {% set msgs %} data-endpoint="{{ ep }}" data-mail="{{ S.company.email }}" data-subject="{{ F.mail_subject }}" data-m-sending="{{ F.sending }}" data-m-ok="{{ F.ok }}" data-m-err="{{ F.err }}" data-m-fix="{{ F.err_fix }}" data-m-required="{{ F.err_required }}" data-m-email="{{ F.err_email }}" data-m-phone="{{ F.err_phone }}" data-m-size="{{ F.err_size }}" data-m-type="{{ F.err_type }}" data-m-offline="{{ F.offline }}" data-m-offline-mail="{{ F.offline_mail }}" data-wa="{{ wa_url }}" data-m-wa="{{ F.wa_link }}"{% endset %}
@@ -41,6 +41,7 @@
 <input type="hidden" name="source" value="rfq-{{ lang }}">
 <input type="hidden" name="language" value="{{ lang }}">
 <input type="hidden" name="page" value="{{ path }}">
+{% if interest %}<input type="hidden" name="interest" value="{{ interest }}">{% endif %}
 <div class="hp" aria-hidden="true"><label for="f-hp">Website</label><input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
 <div class="row2">
 <div class="field"><label for="f-co">{{ F.company }} <span class="req" aria-hidden="true">*</span></label><input id="f-co" name="company" type="text" autocomplete="organization" required aria-describedby="f-co-e"><p class="f-err" id="f-co-e"></p></div>

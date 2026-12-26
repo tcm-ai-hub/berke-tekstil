@@ -21,6 +21,7 @@
 {% if P.tiles %}<section class="sec paper2 x-types" aria-labelledby="types-h"><div class="wrap">
 <div class="sec-head"><h2 class="h2 serif" id="types-h">{{ L.ui.areas }}</h2></div>
 <ul class="tiles{% if P.tiles|length == 5 %} t5{% endif %}">{% for t, d, img in P.tiles %}<li class="tile">{% if img %}<img src="/assets/media/{{ img }}" alt="{{ P.name }}: {{ t }}" width="800" height="1000" loading="lazy" decoding="async">{% endif %}<h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}</ul>
+{% if prod.key in ['hoodie', 'bags'] %}<p class="x-more"><a class="u" href="{{ page_url(lang, 'corporate') }}">{{ L.pages.corporate.name }} →</a></p>{% endif %}
 </div></section>{% endif %}
 
 {# 4–5 · Specifications and customisation — verified rows only; unknown values become inquiry rows #}

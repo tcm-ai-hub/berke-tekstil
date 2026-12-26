@@ -36,6 +36,8 @@
 <a class="logo logo-img" href="{{ home }}"><picture><source type="image/webp" srcset="/assets/brand/logo-light-480.webp"><img src="/assets/brand/logo-light-480.png" alt="Berke Tekstil" width="1042" height="366"></picture></a>
 <nav class="nav" id="nav" aria-label="{{ 'Ana menü' if lang == 'tr' else 'Main' }}">
 <a href="{{ home }}#products"{% if is_product %} aria-current="page"{% endif %}>{{ L.nav.collections }}</a>
+<a href="{{ page_url(lang, 'corporate') }}"{% if key == 'corporate' %} aria-current="page"{% endif %}>{{ L.nav.corporate }}</a>
+<a href="{{ page_url(lang, 'newbrands') }}"{% if key == 'newbrands' %} aria-current="page"{% endif %}>{{ L.nav.newbrands }}</a>
 <a href="{{ home }}#services">{{ L.nav.production }}</a>
 <a href="{{ home }}#about">{{ L.nav.about }}</a>
 <a href="#rfq">{{ L.nav.contact }}</a>
@@ -59,6 +61,7 @@
 <p><a href="https://www.google.com/maps/search/?api=1&amp;query={{ S.company.maps_q|urlencode }}" target="_blank" rel="noopener">{{ S.company.address }}</a></p>
 </div>
 <nav class="ft-col" aria-label="{{ FT.collections }}"><p class="ft-h">{{ FT.collections }}</p>{% for k in S.products %}<a href="{{ purl(lang, k.key) }}">{{ L.products[k.key].name }}</a>{% endfor %}</nav>
+<nav class="ft-col" aria-label="{{ FT.solutions }}"><p class="ft-h">{{ FT.solutions }}</p>{% for k in S.pages %}<a href="{{ page_url(lang, k) }}">{{ L.pages[k].name }}</a>{% endfor %}</nav>
 <nav class="ft-col" aria-label="{{ FT.company }}"><p class="ft-h">{{ FT.company }}</p>
 <a href="{{ home }}#services">{{ L.nav.production }}</a>
 <a href="{{ home }}#about">{{ L.nav.about }}</a>

@@ -1,7 +1,7 @@
 lang: tr
 meta:
-  home_title: Berke Tekstil · Fason ve private label tekstil üretimi, Denizli
-  home_desc: 'Denizli’de fason ve private label tekstil üretimi: ev tekstili, otel ve banyo, bebek tekstili, hoodie ve sweatshirt, deniz ve spa, çanta ve kalemlik. Kumaş seçiminden numuneye, dikimden sevkiyata.'
+  home_title: Fason ve Private Label Tekstil Üretimi, Denizli · Berke Tekstil
+  home_desc: 'Denizli’de markalar için fason ve private label tekstil üretimi: ev tekstili, otel tekstili, bebek tekstili, hoodie, sweatshirt, çanta ve kurumsal paketler. Numuneden sevkiyata tek elden.'
 ui:
   skip: İçeriğe geç
   menu: Menü
@@ -28,6 +28,9 @@ nav:
   production: Üretim
   talk: Projenizi konuşalım
   faq: SSS
+  corporate: Kurumsal
+  newbrands: Yeni markalar
+  sustainability: Sürdürülebilirlik
 quick:
   eyebrow: Hızlı numune talebi
   h: Kısa yoldan numune talebi
@@ -199,23 +202,23 @@ products:
   bags:
     slug: canta-kalemlik
     name: Çanta & Kalemlik
-    short: Bez çanta, kalemlik ve pouch; perakende, okul ve kurumsal promosyon serileri.
+    short: Bez çanta, kalemlik ve neseser; perakende, okul ve kurumsal promosyon serileri.
     chips:
     - Bez çanta
     - Kalemlik
-    - Pouch
+    - Neseser
     - Promosyon
-    title: Bez Çanta ve Kalemlik Üreticisi · Private Label · Berke Tekstil
-    desc: 'Türkiye''de bez çanta, kalemlik ve pouch üretimi: perakende ve kurumsal promosyon için markaya özel nakış, baskı ve etiket.'
+    title: Bez Çanta, Kalemlik ve Neseser Üretimi · Berke Tekstil
+    desc: 'Türkiye’de bez çanta, kalemlik ve neseser üretimi: perakende ve kurumsal promosyon için markaya özel nakış, baskı ve etiket.'
     lead: Bez çanta, kalemlik ve küçük aksesuar çantalarını markanız ya da kurumunuz için üretiyoruz. Kumaş, fermuar, nakış ya da baskı ve etiket sizin seçiminizle.
     tiles:
     - - Bez çanta
       - Perakende, mağaza ve etkinlik çantaları.
-      - tiles/05-01-bez-canta.webp
+      - tiles/05-01-bez-canta-v3.webp
     - - Kalemlik
       - Okul, ofis ve kırtasiye markaları için.
       - tiles/05-02-kalemlik.webp
-    - - Pouch ve necessaire
+    - - Neseser ve makyaj çantası
       - Makyaj, seyahat ve hediye setleri.
       - tiles/05-03-pouch-necessaire.webp
     - - Kurumsal promosyon
@@ -453,6 +456,7 @@ qa:
   v_equipment: Makine parkı
   v_factory: Tesis alanı
   v_certs: Sertifikalar
+  more: Sürdürülebilirlik ve sertifikalar
 projects:
   eyebrow: Seçili projeler
   h: Ürettiğimiz işlerden.
@@ -490,3 +494,206 @@ footer:
   contact: İletişim
   language: Dil
   rights: Tüm hakları saklıdır.
+  solutions: Çözümler
+audience:
+  eyebrow: Kimler için
+  h: Markalar, şirketler ve yeni girişimler için.
+  items:
+  - - Markalar ve perakende
+    - Ev tekstilinden bebek tekstiline, koleksiyonunuzu kendi markanızla üretiyoruz.
+    - '#products'
+    - Koleksiyonlar
+  - - Kurumsal paketler
+    - Firmalar, start-up’lar, restoran ve kafeler için logolu tişört, hoodie ve çanta.
+    - corporate
+    - Kurumsal paketler
+  - - Yeni markalar
+    - Girişimciler için Ar-Ge çalışması, proje tasarımı ve ilk koleksiyon üretimi.
+    - newbrands
+    - Yeni markalar
+pages:
+  corporate:
+    slug: kurumsal-paketler
+    name: Kurumsal paketler
+    title: Kurumsal Tişört, Hoodie ve Çanta Üretimi · Logolu Kurumsal Paketler · Berke Tekstil
+    desc: 'Firmalar, start-up’lar, restoran ve kafeler için logolu tişört, hoodie, sweatshirt ve çanta: nakış, baskı ve markaya özel ambalajla kurumsal paket üretimi, Denizli.'
+    eyebrow: Kurumsal paketler
+    h: Şirketiniz için logolu tişört, hoodie ve çanta.
+    lead: Firmalar, start-up’lar, restoran ve kafeler için markanıza özel kurumsal paketler hazırlıyoruz. Ürünleri, logo uygulamasını ve ambalajı birlikte seçiyor, numune onayınızla üretime geçiyoruz.
+    cta: Kurumsal teklif isteyin
+    cta2: Paket içeriğini görün
+    img: kapak/hoodie.jpg
+    interest: corporate
+    pg: hoodie
+    blocks:
+    - kind: rows
+      id: who
+      eyebrow: Kimler için
+      h: Ekibinizin ve markanızın günlük görünümü.
+      items:
+      - - Şirketler ve ekipler
+        - Ekip giyimi, yeni çalışan karşılama paketleri, etkinlik ve fuar ürünleri.
+      - - Start-up’lar
+        - 'Ekibinizle birlikte büyüyen bir marka dili: logolu hoodie, tişört ve çantayla ilk günden tutarlı bir görünüm.'
+      - - Restoran ve kafeler
+        - Servis ve mutfak ekipleri için logolu tişört, sweatshirt ve hoodie; markanızın renklerinde.
+      - - Etkinlik ve kulüpler
+        - Lansman, konferans ve kulüp etkinlikleri için set halinde ürünler.
+    - kind: tiles
+      id: items
+      eyebrow: Paket içeriği
+      h: Paketinizi oluşturan ürünler.
+      items:
+      - - Hoodie
+        - Kapüşonlu, fermuarlı ya da kapalı; logolu nakış ya da baskı.
+        - tiles/04-01-hoodie.webp
+      - - Ekip serisi
+        - Tişört, sweatshirt ve hoodie aynı renk ve logo diliyle.
+        - tiles/04-04-kurumsal-ekip.webp
+      - - Bez çanta
+        - Etkinlik, mağaza ve karşılama paketleri için.
+        - tiles/05-01-bez-canta-v3.webp
+      - - Promosyon setleri
+        - Çanta, kalemlik ve neseser bir arada.
+        - tiles/05-04-kurumsal-promosyon.webp
+      note: 'Paketlere eklenebilecek ürünler: tişört, hoodie, sweatshirt, eşofman takımı, bez çanta, kalemlik, neseser ve logolu havlu.'
+    - kind: rows
+      id: custom
+      eyebrow: Özelleştirme
+      h: Logodan ambalaja, markanıza göre.
+      items:
+      - - Logo uygulaması
+        - Nakış, baskı, yama ya da dokuma etiket; ürüne ve kumaşa göre birlikte seçilir.
+      - - Renk
+        - Kurumsal renklerinize göre kumaş ve aksesuar.
+      - - Beden
+        - Ekibinizin beden dağılımına göre seri; beden bazında kontrol.
+      - - Ambalaj
+        - Kişiye özel ya da set halinde paketleme.
+      - - Adet ve süre
+        - <ask>Adet ve teslim süresi için teklif isteyin.
+    faq:
+    - - Kurumsal paket için minimum adet nedir?
+      - Adet ürüne ve logo uygulamasına göre değişir. Ürünleri ve tahmini adedi teklif formunda belirtin; size özel bilgiyi teklifle birlikte iletelim.
+    - - Farklı ürünleri tek pakette toplayabilir misiniz?
+      - Evet. Tişört, hoodie, çanta gibi ürünleri aynı logo ve renk diliyle tek bir paket olarak planlayabiliriz.
+    - - Logomuzu hangi yöntemle uygulayabilirsiniz?
+      - Nakış, baskı, yama ya da dokuma etiket. Logo kendi atölyemizde işlenir; yöntemi ürüne ve kumaşa göre birlikte seçeriz.
+    - - Restoran ekibimiz için giyim ürünleri yapıyor musunuz?
+      - Evet. Servis ve mutfak ekipleri için logolu tişört, sweatshirt ve hoodie üretiyoruz.
+    - - Önce numune görebilir miyiz?
+      - Evet. Seri üretim, numune onayınızla başlar.
+  newbrands:
+    slug: yeni-markalar
+    name: Yeni markalar
+    title: Yeni Markalar ve Start-up’lar için Tekstil Üretimi · Ar-Ge ve Proje Tasarımı · Berke Tekstil
+    desc: Yeni kurulan şirketler, start-up’lar ve girişimciler için tekstil Ar-Ge çalışması, proje tasarım hizmeti ve ilk koleksiyon üretimi. Fikirden numuneye, numuneden üretime, Denizli.
+    eyebrow: Yeni markalar ve girişimciler
+    h: Yeni markanız için Ar‑Ge, tasarım ve ilk koleksiyon.
+    lead: Yeni kurulan şirketler, start-up’lar ve kendi markasını kuran girişimciler için Ar-Ge çalışması, proje tasarımı ve koleksiyon üretimi. Fikrinizi birlikte üretilebilir bir ürüne dönüştürüyoruz.
+    cta: Projenizi paylaşın
+    cta2: Nasıl çalışıyoruz
+    img: kapak/deniz-spa.jpg
+    interest: new-brand
+    pg: null
+    blocks:
+    - kind: numbered
+      id: services
+      eyebrow: Hizmetler
+      h: Fikirden koleksiyona üç adım.
+      items:
+      - - Ar-Ge çalışması
+        - Kumaş, aksesuar ve uygulama seçeneklerini araştırır; ürününüz için doğru kombinasyonu numuneyle deneriz.
+      - - Proje tasarımı
+        - Ürün fikrinizi, çiziminizi ya da referans görsellerinizi üretim detaylarına dönüştürür; kalıp, ölçü ve uygulama kararlarını birlikte veririz.
+      - - Girişimciler için koleksiyonlar
+        - Markanızın ilk koleksiyonunu ürün grubu, adet ve hedef pazarınıza göre birlikte planlar; etiket ve ambalajıyla teslim ederiz.
+    - kind: steps
+      id: how
+      eyebrow: Nasıl çalışıyoruz
+      h: İlk görüşmeden ilk üretime.
+      items:
+      - - Fikir ve brief
+        - Ürün fikrinizi, hedef kitlenizi ve tahmini adedinizi konuşuruz.
+      - - Ar-Ge ve tasarım
+        - Kumaş, aksesuar, kalıp ve uygulama seçeneklerini birlikte belirleriz.
+      - - Numune
+        - Numuneyi çıkarır, fotoğraflarıyla onayınıza sunarız.
+      - - İlk üretim
+        - Onaylı numunenin standardında üretir, markanızın etiket ve ambalajıyla paketleriz.
+      - - Yeni ürünler
+        - Koleksiyonunuz büyüdükçe yeni ürünleri aynı standartla ekleriz.
+    - kind: rows
+      id: why
+      eyebrow: Neden Berke Tekstil
+      h: Yeni bir marka için güvenilir bir başlangıç.
+      items:
+      - - Tek elden üretim
+        - Numune, kesim, dikim, nakış, baskı, etiket ve paketleme tek elden.
+      - - Kendi atölyemizde nakış
+        - Logo, monogram ve bordür kendi atölyemizde işlenir.
+      - - Marka deneyimi
+        - Kendi ev tekstili markamız Fronte Home ile ürün geliştirmenin ve koleksiyon kurmanın ne demek olduğunu biliyoruz.
+      - - Altı ürün grubu
+        - Ev tekstili, otel ve banyo, bebek tekstili, hoodie ve sweatshirt, deniz ve spa, çanta ve kalemlik.
+    faq:
+    - - Yeni bir markayım, nereden başlamalıyım?
+      - Elinizdeki fikir, çizim ya da referans görseller yeterli. Ürün grubunu ve tahmini adedinizi paylaşın; Ar-Ge ve numune planını birlikte çıkaralım.
+    - - Tasarımcım yok, yardımcı olur musunuz?
+      - Evet. Proje tasarım hizmetimizle ürün fikrinizi kalıp, ölçü ve uygulama detaylarına dönüştürüyoruz.
+    - - İlk koleksiyon için hangi adetle başlayabilirim?
+      - Başlangıç adedi ürüne ve kumaşa göre değişir; ilk koleksiyonunuz için uygun adedi numune aşamasında birlikte netleştiririz.
+    - - Ürünlerde kendi markam mı yer alır?
+      - Evet. Ürünlerin üzerinde yalnızca sizin markanız yer alır; etiket ve ambalaj markanıza özel hazırlanır.
+  sustainability:
+    slug: surdurulebilirlik
+    name: Sürdürülebilirlik ve sertifikalar
+    title: Sürdürülebilirlik ve Sertifikalar · Sorumlu Tekstil Üretimi · Berke Tekstil
+    desc: 'Berke Tekstil’in sorumlu üretim yaklaşımı: numune onaylı üretim, kumaş planlaması, malzeme ve belge talepleri, kontrol raporları ve doğrulanmış sertifikalar.'
+    eyebrow: Sürdürülebilirlik ve sertifikalar
+    h: Vaatle değil, belgeyle.
+    lead: Sürdürülebilirliği genel vaatlerle değil, üretimde gerçekten uyguladığımız adımlar ve paylaşabildiğimiz belgelerle anlatıyoruz. Bu sayfa, belgeler doğrulandıkça güncellenir.
+    cta: Belge talebinizi iletin
+    cta2: Uygulamalarımız
+    img: kapak/otel-banyo.jpg
+    interest: sustainability
+    pg: null
+    blocks:
+    - kind: rows
+      id: practice
+      eyebrow: Bugün uyguladıklarımız
+      h: Üretimin içinde sorumluluk.
+      items:
+      - - Numune onaylı üretim
+        - Seri üretim, onayladığınız numuneyle başlar. Beklentiler baştan netleştiği için hatalı üretim ve tekrar üretim riski azalır.
+      - - Kumaş planlaması
+        - Kumaşı kalıba göre planlar, kesim planını üretimden önce çıkarırız.
+      - - Tek elden süreç
+        - Numune, kesim, dikim, nakış, etiket ve paketleme tek elden yönetilir; süreç baştan sona izlenir.
+      - - Denizli’de üretim
+        - Türkiye’nin köklü tekstil merkezlerinden Denizli’de üretiyoruz.
+      - - Kontrol ve raporlama
+        - Ara ve final kontrol sonuçları, fotoğraflarla birlikte size raporlanır.
+    - kind: rows
+      id: materials
+      eyebrow: Malzeme ve belge talepleri
+      h: Pazarınızın istediği belgeler, baştan planda.
+      items:
+      - - Kumaş seçimi
+        - Kumaş koleksiyonunuza göre seçilir ve numuneyle onaylanır.
+      - - Sertifikalı malzeme talepleri
+        - Organik, geri dönüştürülmüş ya da sertifikalı kumaş talebinizi teklif aşamasında belirtin; tedarik ve belge durumunu kumaş bazında netleştirir, teklifle birlikte paylaşırız.
+      - - Test ve belge
+        - Pazarınızın test ve belge talepleri üretim planına baştan dahil edilir.
+    - kind: certs
+      id: certificates
+      eyebrow: Sertifikalar
+      h: Doğrulanmış belgeler.
+      empty: Sertifika ve test belgelerimiz, doğrulandıkça bu sayfada belgeleriyle birlikte yayınlanır. Projeniz için gereken belge veya test raporunu teklif talebinizde belirtin.
+    faq:
+    - - Sertifikalı kumaşla üretim yapabilir misiniz?
+      - Talebinize göre kumaşın sertifika ve belge durumunu tedarikçi bazında değerlendiririz. Belgelenebilen seçenekleri teklifle birlikte paylaşırız.
+    - - Test raporu talep edebilir miyim?
+      - Evet. Pazarınızın istediği test ve belge taleplerini teklif aşamasında belirtin; üretim planına baştan dahil edilir.
+    - - Üretim sürecini nasıl takip ederim?
+      - Numune onayı, ara kontroller, final kontrol ve sevkiyat bilgisi fotoğraflar ve kontrol sonuçlarıyla size iletilir.

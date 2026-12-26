@@ -1,7 +1,7 @@
 lang: en
 meta:
-  home_title: Berke Tekstil · Private label & contract textile manufacturing, Denizli, Türkiye
-  home_desc: 'Private label and contract textile manufacturing in Denizli, Türkiye: home textiles, hospitality textiles, baby textiles, hoodies and sweatshirts, beach and spa, bags and pencil cases. From fabric selection and sampling to shipment.'
+  home_title: Private Label & Contract Textile Manufacturer in Türkiye · Berke Tekstil
+  home_desc: 'Private label and contract textile manufacturing in Denizli, Türkiye: home, hospitality and baby textiles, hoodies, sweatshirts, bags and corporate packages. From sampling to shipment under one roof.'
 ui:
   skip: Skip to content
   menu: Menu
@@ -28,6 +28,9 @@ nav:
   production: Manufacturing
   talk: Discuss your project
   faq: FAQ
+  corporate: Corporate
+  newbrands: New brands
+  sustainability: Sustainability
 quick:
   eyebrow: Quick request
   h: Quick sample request
@@ -211,11 +214,11 @@ products:
     tiles:
     - - Tote bags
       - Retail, store and event bags.
-      - tiles/05-01-bez-canta.webp
+      - tiles/05-01-bez-canta-v3.webp
     - - Pencil cases
       - For school, office and stationery brands.
       - tiles/05-02-kalemlik.webp
-    - - Pouches
+    - - Pouches & toiletry bags
       - Make-up, travel and gift sets.
       - tiles/05-03-pouch-necessaire.webp
     - - Corporate promotional
@@ -453,6 +456,7 @@ qa:
   v_equipment: Equipment
   v_factory: Facility size
   v_certs: Certifications
+  more: Sustainability & certifications
 projects:
   eyebrow: Selected projects
   h: From our production.
@@ -490,3 +494,206 @@ footer:
   contact: Contact
   language: Language
   rights: All rights reserved.
+  solutions: Solutions
+audience:
+  eyebrow: Who we work with
+  h: For brands, companies and new ventures.
+  items:
+  - - Brands & retail
+    - From home textiles to baby textiles, we manufacture your collection under your own brand.
+    - '#products'
+    - Collections
+  - - Corporate packages
+    - Branded T-shirts, hoodies and bags for companies, start-ups, restaurants and cafés.
+    - corporate
+    - Corporate packages
+  - - New brands
+    - Product development, design support and first collections for founders.
+    - newbrands
+    - New brands
+pages:
+  corporate:
+    slug: corporate-packages
+    name: Corporate packages
+    title: Branded T-shirts, Hoodies & Bags for Companies · Corporate Packages · Berke Tekstil
+    desc: 'Branded T-shirts, hoodies, sweatshirts and tote bags for companies, start-ups, restaurants and cafés: embroidery, printing and branded packaging, made in Denizli, Türkiye.'
+    eyebrow: Corporate packages
+    h: Branded T-shirts, hoodies and bags for your company.
+    lead: We put together branded packages for companies, start-ups, restaurants and cafés. We choose the products, logo application and packaging with you and start production once you approve the sample.
+    cta: Request a corporate quote
+    cta2: See what’s included
+    img: kapak/hoodie.jpg
+    interest: corporate
+    pg: hoodie
+    blocks:
+    - kind: rows
+      id: who
+      eyebrow: Who it’s for
+      h: How your team and brand show up every day.
+      items:
+      - - Companies & teams
+        - Team wear, onboarding kits for new hires, event and trade-fair merchandise.
+      - - Start-ups
+        - 'A brand look that grows with your team: branded hoodies, T-shirts and bags from day one.'
+      - - Restaurants & cafés
+        - Branded T-shirts, sweatshirts and hoodies for front-of-house and kitchen teams, in your brand colours.
+      - - Events & clubs
+        - Product sets for launches, conferences and club events.
+    - kind: tiles
+      id: items
+      eyebrow: What’s included
+      h: Products for your package.
+      items:
+      - - Hoodies
+        - Hooded, zipped or pullover; embroidered or printed logo.
+        - tiles/04-01-hoodie.webp
+      - - Team range
+        - T-shirts, sweatshirts and hoodies in one colour and logo language.
+        - tiles/04-04-kurumsal-ekip.webp
+      - - Tote bags
+        - For events, retail and welcome kits.
+        - tiles/05-01-bez-canta-v3.webp
+      - - Promotional sets
+        - Tote, pencil case and pouch together.
+        - tiles/05-04-kurumsal-promosyon.webp
+      note: 'Products you can add: T-shirts, hoodies, sweatshirts, tracksuits, tote bags, pencil cases, pouches and branded towels.'
+    - kind: rows
+      id: custom
+      eyebrow: Customisation
+      h: From logo to packaging, made for your brand.
+      items:
+      - - Logo application
+        - Embroidery, printing, patches or woven labels, chosen with you for each product and fabric.
+      - - Colour
+        - Fabric and trims in your brand colours.
+      - - Sizes
+        - Graded to your team’s size split; checked size by size.
+      - - Packaging
+        - Individual or set packing.
+      - - Quantity & lead time
+        - <ask>Request a quote for quantities and lead times.
+    faq:
+    - - What is the minimum quantity for a corporate package?
+      - It depends on the products and logo application. List the products and estimated quantity in the quote form and we will reply with details for your order.
+    - - Can you combine different products in one package?
+      - Yes. T-shirts, hoodies, bags and more can be planned as one package with the same logo and colour language.
+    - - How can you apply our logo?
+      - Embroidery, printing, patches or woven labels. Logos are embroidered in our own workshop; we choose the method together for each product and fabric.
+    - - Do you make apparel for restaurant teams?
+      - Yes. We make branded T-shirts, sweatshirts and hoodies for front-of-house and kitchen teams.
+    - - Can we see a sample first?
+      - Yes. Bulk production starts once you approve the sample.
+  newbrands:
+    slug: new-brands
+    name: New brands
+    title: Textile Manufacturing for Start-ups & New Brands · Product Development · Berke Tekstil
+    desc: Textile product development, design support and first-collection manufacturing for start-ups, new companies and founders. From idea to sample to production, in Denizli, Türkiye.
+    eyebrow: New brands & founders
+    h: Development, design and a first collection for your new brand.
+    lead: Product development, design support and collection manufacturing for new companies, start-ups and founders building their own brand. Together, we turn your idea into a product that can be made.
+    cta: Share your project brief
+    cta2: How we work
+    img: kapak/deniz-spa.jpg
+    interest: new-brand
+    pg: null
+    blocks:
+    - kind: numbered
+      id: services
+      eyebrow: Services
+      h: From idea to collection in three steps.
+      items:
+      - - Product development
+        - We research fabric, trim and finishing options and test the right combination for your product with a sample.
+      - - Design support
+        - We turn your product idea, sketch or reference images into production details and make pattern, size and finishing decisions with you.
+      - - First collections for founders
+        - We plan your brand’s first collection around product group, quantity and target market, and deliver it with your labels and packaging.
+    - kind: steps
+      id: how
+      eyebrow: How we work
+      h: From first call to first production run.
+      items:
+      - - Idea & brief
+        - We talk through your product idea, audience and estimated quantity.
+      - - Development & design
+        - We decide fabric, trims, pattern and finishing together.
+      - - Sample
+        - We make the sample and send photos for your approval.
+      - - First production
+        - We produce to the approved sample and pack with your labels and packaging.
+      - - New products
+        - As your collection grows, we add new products to the same standard.
+    - kind: rows
+      id: why
+      eyebrow: Why Berke Tekstil
+      h: A reliable start for a new brand.
+      items:
+      - - One partner, every step
+        - Sampling, cutting, sewing, embroidery, printing, labelling and packing under one roof.
+      - - Embroidery in our own workshop
+        - Logos, monograms and borders are stitched in-house.
+      - - Brand experience
+        - Through Fronte Home, our own home textiles brand, we know what developing products and building a collection involves.
+      - - Six product groups
+        - Home, hospitality and baby textiles, hoodies and sweatshirts, beach and spa, bags and pencil cases.
+    faq:
+    - - I’m a new brand. Where do I start?
+      - Your idea, a sketch or reference images are enough. Share your product group and estimated quantity and we will plan development and sampling together.
+    - - I don’t have a designer. Can you help?
+      - Yes. Our design support turns your product idea into pattern, size and finishing details.
+    - - What quantity can I start with?
+      - Starting quantities depend on the product and fabric; we confirm the right quantity for your first collection during sampling.
+    - - Will my own brand appear on the products?
+      - Yes. Only your brand appears on the products; labels and packaging are made for your brand.
+  sustainability:
+    slug: sustainability
+    name: Sustainability & certifications
+    title: Sustainability & Certifications · Responsible Textile Manufacturing · Berke Tekstil
+    desc: 'Berke Tekstil’s approach to responsible manufacturing: sample-approved production, fabric planning, material and documentation requests, inspection reports and verified certifications.'
+    eyebrow: Sustainability & certifications
+    h: We claim only what we can document.
+    lead: We describe sustainability through the steps we actually take in production and the documents we can share, not through general promises. This page is updated as documents are verified.
+    cta: Send your documentation request
+    cta2: Our practices
+    img: kapak/otel-banyo.jpg
+    interest: sustainability
+    pg: null
+    blocks:
+    - kind: rows
+      id: practice
+      eyebrow: What we do today
+      h: Responsibility built into production.
+      items:
+      - - Sample-approved production
+        - Bulk production starts from the sample you approve. With expectations agreed up front, the risk of faulty runs and re-production is lower.
+      - - Fabric planning
+        - We plan fabric to the pattern and prepare the cutting plan before production.
+      - - One managed process
+        - Sampling, cutting, sewing, embroidery, labelling and packing are managed by one team and tracked from start to finish.
+      - - Made in Denizli
+        - We manufacture in Denizli, one of Türkiye’s long-established textile centres.
+      - - Inspection & reporting
+        - In-line and final inspection results are reported to you with photos.
+    - kind: rows
+      id: materials
+      eyebrow: Materials & documentation
+      h: Your market’s requirements, planned from the start.
+      items:
+      - - Fabric selection
+        - Fabric is chosen for your collection and approved with a sample.
+      - - Certified material requests
+        - Tell us at the quote stage if you need organic, recycled or certified fabric; we confirm sourcing and documentation fabric by fabric and share it with the quote.
+      - - Testing & documentation
+        - Your market’s testing and documentation requirements are built into the production plan from the start.
+    - kind: certs
+      id: certificates
+      eyebrow: Certifications
+      h: Verified documents.
+      empty: Our certificates and test documents are published here, with the documents, as they are verified. Please list any certificate or test report your project requires in your quote request.
+    faq:
+    - - Can you produce with certified fabric?
+      - We assess the certification and documentation status of fabric supplier by supplier on request, and share the options we can document with the quote.
+    - - Can I request test reports?
+      - Yes. List your market’s testing and documentation requirements at the quote stage; they are built into the production plan from the start.
+    - - How do I follow production?
+      - Sample approval, in-line inspection, final inspection and shipment details are shared with you, with photos and inspection results.
